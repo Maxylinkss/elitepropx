@@ -1,15 +1,15 @@
 ---
-title: "Micro NQ Point Value: $2 per Point, $0.50 per Tick"
-desc: One MNQ point is worth $2 and one tick is $0.50. The per-contract arithmetic on the Micro E-mini Nasdaq-100, and how many points a prop drawdown allows.
+title: "How Much Is One Micro NQ Point Worth? $2 a Point"
+desc: One MNQ point is worth $2 and a tick $0.50, so 40 points is $80 on one contract. The multiplier against NQ and how many points a prop drawdown allows.
 path: /blog/how-much-is-one-micro-nq-point-worth.html
 type: article
-h1: What one Micro NQ point is worth
+h1: How much is one Micro NQ point worth?
 kicker: Micro futures
 crumb: Micro NQ point value
 section: Rules
 sectionUrl: /blog/
 date: 2026-11-12
-updated: 2026-11-12
+updated: 2026-12-05
 priority: 0.7
 schemaService: true
 ---
@@ -17,7 +17,7 @@ schemaService: true
 <section class="page-head">
   <div class="wrap narrow">
     <p class="kicker">Micro futures · reviewed November 2026</p>
-    <h1>What one Micro NQ point is worth</h1>
+    <h1>How much is one Micro NQ point worth?</h1>
     <p class="lede">One point on the Micro E-mini Nasdaq-100 (MNQ) is worth <strong>$2</strong> per contract, and one tick is worth <strong>$0.50</strong>. The contract tracks the same Nasdaq-100 index as the full-size NQ at one tenth the size, which is why this single number decides whether a position fits an account. This page sets out the multiplier, the tick arithmetic, what a round turn costs in points, what a normal session covers, and how many points a funded account's drawdown actually allows.</p>
   </div>
 </section>
@@ -40,6 +40,7 @@ schemaService: true
       <ol>
         <li><a href="#point">One point is $2</a></li>
         <li><a href="#tick">One tick is $0.50</a></li>
+        <li><a href="#forty">Forty points, and other round numbers</a></li>
         <li><a href="#compare">MNQ against NQ and MES</a></li>
         <li><a href="#contracts">What ten contracts equal</a></li>
         <li><a href="#level">What the index level does</a></li>
@@ -82,6 +83,24 @@ schemaService: true
 <p>Ticks are the unit most platforms display in the order ticket, so the conversion matters when a stop is set in ticks rather than points. A 20-tick stop is 5 points, which is $10 on one contract. An 80-tick stop is 20 points, which is $40. A trader who reads "80 ticks" and assumes it is a wide stop is really looking at a 20-point stop, and the dollar risk follows from the point figure rather than the tick count.</p>
 <p>Because the tick is $0.50, the granularity is fine enough to size precisely. A plan that risks $37 is expressible as 74 ticks on one contract, or as a 37-point stop. That precision is the practical reason micros are used for evaluation accounts: the position can be matched to the dollar risk instead of rounded up to a size the account cannot carry.</p>
 <p>One consequence is easy to miss. A one-tick move is a real move on MNQ, so a position held through a wide spread pays half a dollar per contract in friction before the market has done anything. The tighter the target, the larger the share of the profit that single tick represents — which is why scalping micros requires counting ticks rather than points, and why the <a href="/blog/best-micro-futures-for-small-accounts.html">comparison of micro contracts</a> ranks instruments by tick value before anything else.</p>
+
+<h2 id="forty">Forty points, and other round numbers</h2>
+<p>Forty points is the figure traders arrive with most often, because it is a common stop distance on a five-minute Nasdaq chart. On one MNQ it is $80. On five contracts it is $400, and on ten it is $800. Nothing about the move changed between those three answers; only the contract count did.</p>
+<div class="table-scroll">
+  <table>
+    <thead>
+      <tr><th>Points</th><th>1 MNQ</th><th>5 MNQ</th><th>10 MNQ</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>10</td><td>$20</td><td>$100</td><td>$200</td></tr>
+      <tr><td>20</td><td>$40</td><td>$200</td><td>$400</td></tr>
+      <tr><td>40</td><td>$80</td><td>$400</td><td>$800</td></tr>
+      <tr><td>60</td><td>$120</td><td>$600</td><td>$1,200</td></tr>
+      <tr><td>100</td><td>$200</td><td>$1,000</td><td>$2,000</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>Round numbers are useful on an evaluation because the daily loss limit is a dollar figure that has to be divided twice: by $2 to reach points, and by the contract count to reach room per contract. On a $50,000 account with a 5% daily limit of $2,500, a 40-point stop at ten contracts spends $800 — a third of the day's budget on a single trade. The same 40-point stop at one contract spends $80, which is 3% of the budget. Identical chart, identical stop, very different account survival.</p>
 
 <h2 id="compare">MNQ against NQ and MES</h2>
 <figure>
@@ -196,7 +215,7 @@ schemaService: true
 <h2 id="futures">Micros on a futures evaluation</h2>
 <p>Futures evaluations are where the MNQ point value earns its keep, because the accounts are sized in dollars of drawdown and the micro is the smallest increment that can be matched to them.</p>
 <p>On a $50,000 futures account with a $2,500 maximum loss and a $1,250 daily limit, one MNQ can absorb 1,250 points against the daily limit — more than most sessions travel — while five contracts absorb 250. The same evaluation written for a full-size NQ would offer 125 points of daily room at one contract, which is a normal hour's range. That gap is why micros dominate futures evaluations, and why the contract list a firm supports is a practical question rather than a detail.</p>
-<p>Most futures prop firms support MNQ, MES, MGC and MCL, and the platform usually determines execution: Tradovate and NinjaTrader both handle micros, and the firm's data feed must include the exchange. Confirm the instrument list before buying, and confirm it for the funded stage as well as the evaluation, because a firm that allows micros in the challenge does not always allow them afterwards.</p>
+<p>Most futures prop firms support MNQ, MES, MGC and MCL, and the platform usually determines execution: Tradovate and NinjaTrader both handle micros, and the firm's data feed must include the exchange. The <a href="/blog/topstep-challenge-passing.html">Topstep Combine rulebook</a> is a worked example of the dollar-based version of this, where the drawdown is a fixed figure rather than a percentage and the contract count does the sizing. Confirm the instrument list before buying, and confirm it for the funded stage as well as the evaluation, because a firm that allows micros in the challenge does not always allow them afterwards.</p>
 <p>The micro's granularity is also what makes a funded account's scaling rule workable. A firm that permits a fixed number of contracts can be traded at one, three and five micros as the buffer grows, rather than jumping between full-size contracts that double the risk at each step. The <a href="/blog/futures-prop-firm-passing-service.html">futures evaluation guide</a> covers the contract thresholds, and the <a href="/blog/best-futures-prop-firms-2026.html">futures firm comparison</a> lists which rules apply to each.</p>
 
 <h2 id="mistakes">Where the arithmetic goes wrong</h2>
@@ -212,6 +231,10 @@ schemaService: true
 <details class="faq"><summary>How much is one point on Micro Nasdaq?</summary><div class="faq-a"><p>$2 per MNQ contract. The multiplier is $2 against the Nasdaq-100 index, so a 10-point move is $20 on one contract and $200 on ten.</p></div></details>
 
 <details class="faq"><summary>How much is one tick on MNQ?</summary><div class="faq-a"><p>$0.50. The tick size is 0.25 index points, and four ticks make one point worth $2.</p></div></details>
+
+<details class="faq"><summary>How much is 40 points on one MNQ?</summary><div class="faq-a"><p>$80 on a single contract, $400 on five and $800 on ten, because a point is $2 per contract. On a prop account the same 40 points is a different share of the daily budget at each size — about 3% of a $2,500 daily limit at one contract, and roughly a third of it at ten.</p></div></details>
+
+<details class="faq"><summary>How much is a tick on a full NQ versus a micro NQ?</summary><div class="faq-a"><p>A full-size NQ tick is $5.00 and an MNQ tick is $0.50: the same quarter-point price increment at one tenth the size. In dollar terms one NQ contract therefore equals ten MNQ contracts, but the commission and the spread are charged on each of the ten micros separately.</p></div></details>
 
 <details class="faq"><summary>Is one MNQ the same as one NQ?</summary><div class="faq-a"><p>No. One NQ is worth $20 a point, exactly ten times one MNQ. Ten MNQ contracts produce the same dollar move as a single NQ, but they are ten separate positions with their own fills, margin and fees.</p></div></details>
 

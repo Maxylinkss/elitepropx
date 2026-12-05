@@ -9,7 +9,7 @@ crumb: Topstep challenge
 section: Firm guides
 sectionUrl: /blog/
 date: 2026-10-14
-updated: 2026-10-18
+updated: 2026-12-05
 priority: 0.8
 ---
 
@@ -38,6 +38,7 @@ priority: 0.8
         <li><a href="#rules">The rules, laid out</a></li>
         <li><a href="#trailing">Two loss rules at once</a></li>
         <li><a href="#consistency">The best-day consistency expectation</a></li>
+        <li><a href="#difficulty">How easy is it to pass?</a></li>
         <li><a href="#plan">A risk plan that satisfies all three</a></li>
         <li><a href="#pacing">Pacing a 10–18 day pass</a></li>
         <li><a href="#mistakes">Where Combine attempts fail</a></li>
@@ -91,6 +92,24 @@ priority: 0.8
   <img src="/assets/img/risk-budget.svg" alt="Diagram dividing a drawdown budget into per-trade risk, session risk and an untouched reserve" width="940" height="520" loading="lazy">
   <figcaption>Two loss rules and an end-of-day threshold consume one budget, so they must be sized together.</figcaption>
 </figure>
+    <h2 id="difficulty">How easy is it to pass a Topstep Combine?</h2>
+    <p>Moderately hard, and hard for mechanical reasons rather than analytical ones. The target, the floor and the best-day line interact, so attempts are usually decided by how the account was sized in the final third rather than by the quality of the market read. On a $100,000 account the arithmetic is a $6,000 target, a $3,000 floor trailing the closing balance, a best day capped at $3,300, and an optional $2,000 daily limit if it was bought at checkout.</p>
+    <p>That leaves a narrow band of acceptable sessions. A day big enough to matter has to stay under $3,300 or the target rises to best day divided by 0.55, and a session that gives back an open profit has already lifted the floor with the peak. Two ordinary winning sessions and one flat one make a better week than a single strong session, even though the strong session looks like the faster route to funding.</p>
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr><th>Factor</th><th>Makes it easier</th><th>Makes it harder</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Daily loss limit</td><td>Bought at checkout, so a bad session ends the day instead of the account</td><td>Not bought, leaving the trailing floor as the only stop</td></tr>
+          <tr><td>Method</td><td>Winners closed at a planned level</td><td>Held for a runner and given back at the peak</td></tr>
+          <tr><td>Account tier</td><td>Larger balance, where fixed commissions are a smaller share of the target</td><td>Smallest tier, where the same fees meet a smaller target</td></tr>
+          <tr><td>Session</td><td>One fixed window inside the cash session</td><td>Ad-hoc hours in the thin overnight book</td></tr>
+          <tr><td>Pace</td><td>Eleven to eighteen planned sessions</td><td>Three or four sessions, which ends in a best-day problem at payout</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>What can be said without guessing at probabilities is that the Combine pays a trader who is willing to be slow. The minimum day count is forgiving, a losing session does not move the floor, and the consistency line is a ceiling on profit rather than a floor under it. The attempts that fail are almost always the ones that tried to finish early, which is the one thing the rulebook does not reward.</p>
     <h2 id="plan">A risk plan that satisfies all three rules</h2>
     <p>Five numbers define a workable Combine plan, and each derives from one of the rules above.</p>
     <ol>
@@ -161,7 +180,7 @@ priority: 0.8
     </div>
     <h2>Account sizes and choosing where to start</h2>
     <p>Topstep's account tiers run from $50,000 to $150,000, and the target and the trailing distance both scale with size. Two practical observations follow from that.</p>
-    <p><strong>The smaller tiers are not proportionally easier.</strong> Because both the target and the threshold distance scale with the account, the evaluation difficulty is roughly constant across tiers — a $50,000 account needs a smaller dollar target and has less dollar room. What does not scale is the fixed cost per contract: commissions and slippage are identical in dollars, so on a smaller account they consume a larger share of the target. In practice, small accounts are marginally harder to pass than large ones at identical discipline, which is worth knowing before buying the cheapest tier and expecting a higher pass rate.</p>
+    <p><strong>The smaller tiers are not proportionally easier.</strong> Because both the target and the threshold distance scale with the account, the evaluation difficulty is roughly constant across tiers — a $50,000 account needs a smaller dollar target and has less dollar room. What does not scale is the fixed cost per contract: commissions and slippage are identical in dollars, so on a smaller account they consume a larger share of the target. In practice, small accounts are marginally harder to pass than large ones at identical discipline, which is worth knowing before buying the cheapest tier and expecting a higher pass rate. The tick and point arithmetic behind any contract choice is worked through in the <a href="/blog/how-much-is-one-micro-nq-point-worth.html">Micro NQ point value guide</a>.</p>
     <p><strong>The funded phase is where size pays.</strong> A funded account at a mid-tier size with a satisfied consistency record produces real income; a failed evaluation at the largest tier produces nothing. The efficient path for a trader new to futures is to prove the plan at a mid-tier size, then scale on the firm's own terms once a payout history exists. Firms increasingly tie additional accounts or larger balances to a record of completed payouts rather than to a single large profit month.</p>
     <p>A related point about sequencing: running two Combine attempts at the same time splits attention and creates correlated positions across accounts, which firms treat as a single exposure. Sequential funding — pass one, trade it, add a second — is slower to start and considerably faster to reach a first payout.</p>
     <h2>Session structure, news rules and permitted hours</h2>
@@ -173,6 +192,7 @@ priority: 0.8
     <p><strong>Holding overnight and over weekends.</strong> Policies differ and the fees or restrictions attached to them can convert a technically valid position into a rule breach. Where the plan permits holding, it accounts for the gap risk explicitly; where the firm restricts it, the position is flat before the close rather than left to chance.</p>
     <h2>Frequently asked about Topstep</h2>
     <details class="faq"><summary>What is the single most important rule in the Combine?</summary><div class="faq-a"><p>The trailing threshold, because it changes every other decision. It sets how much room remains, how size must fall as progress accumulates, and why a flat day costs far less than a day that gives back a peak. Read the daily limit second.</p></div></details>
+    <details class="faq"><summary>How easy is it to pass a Topstep Combine?</summary><div class="faq-a"><p>Harder than a static percentage evaluation and easier than an intraday trailing futures account, and hard for mechanical reasons rather than market ones. On a $100,000 account the attempt is a $6,000 target against a $3,000 end-of-day trailing floor, with the best day capped at 55% of the target. Most failures come from giving back a peak in the final third, not from a bad read on the market.</p></div></details>
     <details class="faq"><summary>How long does it take to pass a Topstep Combine?</summary><div class="faq-a"><p>Ten to eighteen trading days with disciplined pacing, depending on the account size, the target and the minimum day count. Faster passes are possible but usually create a consistency problem at payout.</p></div></details>
     <details class="faq"><summary>Does the Topstep threshold trail intraday?</summary><div class="faq-a"><p>No. The maximum loss limit trails the end-of-day balance, not unrealised profit, and it never moves back down. Once it reaches the starting balance it locks there permanently. That makes it gentler than an intraday threshold during a winning session, though a strong closing day still raises the floor for the next session.</p></div></details>
     <details class="faq"><summary>What is the best-day consistency rule?</summary><div class="faq-a"><p>In the Trading Combine the best day must stay at or below 55% of the profit target. If it exceeds that, the target rises rather than the account failing: on a $50,000 account, a $1,800 best day raises the target to about $3,273. At payout the stricter 40% limit applies, so the largest day cannot exceed 40% of total profit.</p></div></details>
