@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="500" viewBox="0 0 960 500" role="img" aria-label="Decision gate: whether the firm permits third-party trading decides between proceeding, asking in writing and stopping" font-family="Arial, Helvetica, 'Segoe UI', sans-serif">
+  <rect width="960" height="500" fill="#f4f7fc"/>
+  <text x="48" y="52" font-size="13" font-weight="800" letter-spacing="3" fill="#0e9f6e">THE FIRST QUESTION</text>
+  <text x="48" y="90" font-size="27" font-weight="800" fill="#0b1220">One clause decides whether the job starts</text>
+  <rect x="290" y="124" width="380" height="86" rx="14" fill="#fff" stroke="#243b5c" stroke-width="1.5"/>
+  <text x="480" y="158" font-size="14.5" font-weight="800" fill="#0b1220" text-anchor="middle">Does your firm permit</text>
+  <text x="480" y="182" font-size="14.5" font-weight="800" fill="#0b1220" text-anchor="middle">third-party trading?</text>
+  <path d="M480 210 L190 300" stroke="#c9d4e5" stroke-width="2" fill="none"/>
+  <path d="M480 210 L480 300" stroke="#c9d4e5" stroke-width="2" fill="none"/>
+  <path d="M480 210 L770 300" stroke="#c9d4e5" stroke-width="2" fill="none"/>
+  <g>
+    <rect x="40" y="300" width="280" height="140" rx="16" fill="#e7f7f0" stroke="#0e9f6e"/>
+    <text x="64" y="330" font-size="11.5" font-weight="800" letter-spacing="2" fill="#0e9f6e">PERMITTED</text>
+    <text x="64" y="360" font-size="20" font-weight="800" fill="#0b1220">Proceed</text>
+    <text x="64" y="386" font-size="12.5" fill="#3d4a61">Scope, retry policy and handover</text>
+    <text x="64" y="404" font-size="12.5" fill="#3d4a61">agreed in writing before payment.</text>
+  </g>
+  <g>
+    <rect x="340" y="300" width="280" height="140" rx="16" fill="#fdf6dd" stroke="#f2b705"/>
+    <text x="364" y="330" font-size="11.5" font-weight="800" letter-spacing="2" fill="#f2b705">SILENT</text>
+    <text x="364" y="360" font-size="20" font-weight="800" fill="#0b1220">Ask in writing</text>
+    <text x="364" y="386" font-size="12.5" fill="#3d4a61">Save the reply. An unanswered</text>
+    <text x="364" y="404" font-size="12.5" fill="#3d4a61">clause is your risk, not the</text>
+    <text x="364" y="422" font-size="12.5" fill="#3d4a61">firm’s.</text>
+  </g>
+  <g>
+    <rect x="640" y="300" width="280" height="140" rx="16" fill="#fbeeed" stroke="#d9534f"/>
+    <text x="664" y="330" font-size="11.5" font-weight="800" letter-spacing="2" fill="#d9534f">PROHIBITED</text>
+    <text x="664" y="360" font-size="20" font-weight="800" fill="#0b1220">Stop</text>
+    <text x="664" y="386" font-size="12.5" fill="#3d4a61">The route is unavailable at any</text>
+    <text x="664" y="404" font-size="12.5" fill="#3d4a61">price. A voided payout costs more</text>
+    <text x="664" y="422" font-size="12.5" fill="#3d4a61">than the fee.</text>
+  </g>
+  <text x="48" y="476" font-size="13" fill="#3d4a61">The answer is a clause, not a matter of provider confidence. Get it in writing and keep the copy.</text>
+</svg>

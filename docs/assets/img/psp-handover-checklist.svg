@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480" role="img" aria-label="Five-part handover checklist at the pass: access ends, funded login reaches the client, payout details are set by the client, funded terms are re-read and the evidence set is filed" font-family="Arial, Helvetica, 'Segoe UI', sans-serif">
+  <rect width="960" height="480" fill="#f4f7fc"/>
+  <text x="48" y="52" font-size="13" font-weight="800" letter-spacing="3" fill="#0e9f6e">THE HANDOVER</text>
+  <text x="48" y="90" font-size="27" font-weight="800" fill="#0b1220">Five things that happen at the same time</text>
+  <g>
+    <rect x="48" y="124" width="864" height="56" rx="12" fill="#fff" stroke="#dbe3ef"/>
+    <circle cx="78" cy="152" r="13" fill="#e7f7f0" stroke="#0e9f6e"/>
+    <path d="M72 152 l5 5 9 -10" fill="none" stroke="#0e9f6e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="104" y="148" font-size="14" font-weight="800" fill="#0b1220">Access ends</text>
+    <text x="104" y="168" font-size="12" fill="#6b7a92">Credentials rotated, provider confirms no residual access</text>
+  </g>
+  <g>
+    <rect x="48" y="190" width="864" height="56" rx="12" fill="#fff" stroke="#dbe3ef"/>
+    <circle cx="78" cy="218" r="13" fill="#e7f7f0" stroke="#0e9f6e"/>
+    <path d="M72 218 l5 5 9 -10" fill="none" stroke="#0e9f6e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="104" y="214" font-size="14" font-weight="800" fill="#0b1220">Funded login reaches you</text>
+    <text x="104" y="234" font-size="12" fill="#6b7a92">You log in, see the balance and the rules, and trade unassisted</text>
+  </g>
+  <g>
+    <rect x="48" y="256" width="864" height="56" rx="12" fill="#fff" stroke="#dbe3ef"/>
+    <circle cx="78" cy="284" r="13" fill="#e7f7f0" stroke="#0e9f6e"/>
+    <path d="M72 284 l5 5 9 -10" fill="none" stroke="#0e9f6e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="104" y="280" font-size="14" font-weight="800" fill="#0b1220">Payout details set by you</text>
+    <text x="104" y="300" font-size="12" fill="#6b7a92">Your method, your identity, your withdrawal destination</text>
+  </g>
+  <g>
+    <rect x="48" y="322" width="864" height="56" rx="12" fill="#fff" stroke="#dbe3ef"/>
+    <circle cx="78" cy="350" r="13" fill="#e7f7f0" stroke="#0e9f6e"/>
+    <path d="M72 350 l5 5 9 -10" fill="none" stroke="#0e9f6e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="104" y="346" font-size="14" font-weight="800" fill="#0b1220">Funded terms re-read</text>
+    <text x="104" y="366" font-size="12" fill="#6b7a92">Consistency, payout cycles and fees differ from the evaluation</text>
+  </g>
+  <g>
+    <rect x="48" y="388" width="864" height="56" rx="12" fill="#fff" stroke="#dbe3ef"/>
+    <circle cx="78" cy="416" r="13" fill="#e7f7f0" stroke="#0e9f6e"/>
+    <path d="M72 416 l5 5 9 -10" fill="none" stroke="#0e9f6e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="104" y="412" font-size="14" font-weight="800" fill="#0b1220">Evidence set filed</text>
+    <text x="104" y="432" font-size="12" fill="#6b7a92">Firm confirmation, scope, terms check and pass result together</text>
+  </g>
+  <text x="48" y="458" font-size="13" fill="#3d4a61">The fourth item is where funded accounts are lost: evaluation rules and funded rules are two different documents.</text>
+</svg>

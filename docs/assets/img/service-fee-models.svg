@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="500" viewBox="0 0 1000 500" role="img" aria-label="Three pricing models compared by what the provider is paid for: flat fee, profit share and per-attempt fee" font-family="Arial, Helvetica, 'Segoe UI', sans-serif">
+  <rect width="1000" height="500" fill="#fff"/>
+  <text x="50" y="52" font-size="13" font-weight="800" letter-spacing="3" fill="#0e9f6e">PRICING MODELS</text>
+  <text x="50" y="90" font-size="27" font-weight="800" fill="#0b1220">Each model pays the provider for something different</text>
+  <g>
+    <rect x="50" y="130" width="280" height="290" rx="16" fill="#fff" stroke="#dbe3ef"/>
+    <rect x="50" y="130" width="280" height="74" rx="16" fill="#e7f7f0"/>
+    <rect x="50" y="186" width="280" height="18" fill="#e7f7f0"/>
+    <text x="76" y="164" font-size="12" font-weight="800" letter-spacing="2" fill="#0e9f6e">FLAT FEE</text>
+    <text x="76" y="192" font-size="19" font-weight="800" fill="#0b1220">$220 once</text>
+    <text x="76" y="246" font-size="11.5" font-weight="700" letter-spacing="1" fill="#6b7a92">WHAT IT PAYS FOR</text>
+    <text x="76" y="270" font-size="13" fill="#3d4a61">Earns when the pass is quick</text>
+    <text x="76" y="318" font-size="11.5" font-weight="700" letter-spacing="1" fill="#6b7a92">RETRIES</text>
+    <text x="76" y="342" font-size="13" fill="#3d4a61">Retries absorbed by the fee</text>
+    <rect x="76" y="372" width="228" height="1" fill="#dbe3ef"/>
+    <text x="76" y="398" font-size="12" fill="#6b7a92">Choose on incentive, not headline</text>
+  </g>
+  <g>
+    <rect x="360" y="130" width="280" height="290" rx="16" fill="#fff" stroke="#dbe3ef"/>
+    <rect x="360" y="130" width="280" height="74" rx="16" fill="#fdf6dd"/>
+    <rect x="360" y="186" width="280" height="18" fill="#fdf6dd"/>
+    <text x="386" y="164" font-size="12" font-weight="800" letter-spacing="2" fill="#f2b705">PROFIT SHARE</text>
+    <text x="386" y="192" font-size="19" font-weight="800" fill="#0b1220">A share of payouts</text>
+    <text x="386" y="246" font-size="11.5" font-weight="700" letter-spacing="1" fill="#6b7a92">WHAT IT PAYS FOR</text>
+    <text x="386" y="270" font-size="13" fill="#3d4a61">Earns for staying in the account</text>
+    <text x="386" y="318" font-size="11.5" font-weight="700" letter-spacing="1" fill="#6b7a92">RETRIES</text>
+    <text x="386" y="342" font-size="13" fill="#3d4a61">Retries not addressed</text>
+    <rect x="386" y="372" width="228" height="1" fill="#dbe3ef"/>
+    <text x="386" y="398" font-size="12" fill="#6b7a92">Alignment ends at the pass</text>
+  </g>
+  <g>
+    <rect x="670" y="130" width="280" height="290" rx="16" fill="#fff" stroke="#dbe3ef"/>
+    <rect x="670" y="130" width="280" height="74" rx="16" fill="#fbeeed"/>
+    <rect x="670" y="186" width="280" height="18" fill="#fbeeed"/>
+    <text x="696" y="164" font-size="12" font-weight="800" letter-spacing="2" fill="#d9534f">PER ATTEMPT</text>
+    <text x="696" y="192" font-size="19" font-weight="800" fill="#0b1220">Fee × attempts</text>
+    <text x="696" y="246" font-size="11.5" font-weight="700" letter-spacing="1" fill="#6b7a92">WHAT IT PAYS FOR</text>
+    <text x="696" y="270" font-size="13" fill="#3d4a61">Earns every time you fail</text>
+    <text x="696" y="318" font-size="11.5" font-weight="700" letter-spacing="1" fill="#6b7a92">RETRIES</text>
+    <text x="696" y="342" font-size="13" fill="#3d4a61">Failure is billable by design</text>
+    <rect x="696" y="372" width="228" height="1" fill="#dbe3ef"/>
+    <text x="696" y="398" font-size="12" fill="#6b7a92">Three failures cost three fees</text>
+  </g>
+  <text x="50" y="466" font-size="13" fill="#3d4a61">A model that is paid more when an attempt fails is telling you what it is optimising for.</text>
+</svg>

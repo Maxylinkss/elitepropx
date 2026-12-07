@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="540" viewBox="0 0 1000 540" role="img" aria-label="Three archetypes compared: a static-floor futures evaluation, a trailing-floor futures evaluation and a forex evaluation with payout-stage consistency, each with an equity curve against its floor" font-family="Arial, Helvetica, 'Segoe UI', sans-serif">
+  <defs><pattern id="psa" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M 40 0 L 0 0 0 40" fill="none" stroke="#e8eef7" stroke-width="1"/></pattern></defs>
+  <rect width="1000" height="540" fill="#fff"/>
+  <text x="50" y="52" font-size="13" font-weight="800" letter-spacing="3" fill="#0e9f6e">THREE ARCHETYPES</text>
+  <text x="50" y="90" font-size="27" font-weight="800" fill="#0b1220">Same template, different plan</text>
+  <g>
+    <rect x="50" y="124" width="290" height="330" rx="16" fill="#f4f7fc" stroke="#dbe3ef"/>
+    <text x="72" y="158" font-size="16" font-weight="800" fill="#0b1220">Static floor</text>
+    <text x="72" y="178" font-size="11.5" fill="#6b7a92">Futures · fixed maximum loss</text>
+    <line x1="70" y1="192" x2="320" y2="192" stroke="#dbe3ef"/>
+    <line x1="60" y1="314" x2="312" y2="314" stroke="#c9d4e5" stroke-width="1" stroke-dasharray="4 4"/>
+    <polyline points="60,300 312,300" fill="none" stroke="#d9534f" stroke-width="2" stroke-dasharray="6 4"/>
+    <polyline points="60,270 96,258 132,262 168,238 204,244 240,222 276,228 312,206" fill="none" stroke="#0e9f6e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    
+    
+    <text x="72" y="348" font-size="10.5" fill="#6b7a92">Green: equity · Red: floor</text>
+    <text x="72" y="372" font-size="11.5" fill="#3d4a61">Budget is fixed, so risk per trade</text>
+    <text x="72" y="389" font-size="11.5" fill="#3d4a61">can be set and held. Pace binds.</text>
+  </g>
+  <g>
+    <rect x="360" y="124" width="290" height="330" rx="16" fill="#f4f7fc" stroke="#dbe3ef"/>
+    <text x="382" y="158" font-size="16" font-weight="800" fill="#0b1220">Trailing floor</text>
+    <text x="382" y="178" font-size="11.5" fill="#6b7a92">Futures · floor follows the peak</text>
+    <line x1="70" y1="192" x2="320" y2="192" stroke="#dbe3ef"/>
+    <line x1="60" y1="314" x2="312" y2="314" stroke="#c9d4e5" stroke-width="1" stroke-dasharray="4 4"/>
+    <polyline points="60,300 96,284 132,284 168,260 204,266 240,238 276,244 312,220" fill="none" stroke="#d9534f" stroke-width="2" stroke-dasharray="6 4"/>
+    <polyline points="60,270 96,254 132,258 168,230 204,236 240,208 276,214 312,190" fill="none" stroke="#0e9f6e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="312" cy="220" r="3.5" fill="#d9534f"/>
+    
+    <text x="382" y="348" font-size="10.5" fill="#6b7a92">Green: equity · Red: floor</text>
+    <text x="382" y="372" font-size="11.5" fill="#3d4a61">Room shrinks as the account gains.</text>
+    <text x="382" y="389" font-size="11.5" fill="#3d4a61">Close before giving the peak back.</text>
+  </g>
+  <g>
+    <rect x="670" y="124" width="290" height="330" rx="16" fill="#f4f7fc" stroke="#dbe3ef"/>
+    <text x="692" y="158" font-size="16" font-weight="800" fill="#0b1220">Payout consistency</text>
+    <text x="692" y="178" font-size="11.5" fill="#6b7a92">Forex · consistency at payout</text>
+    <line x1="70" y1="192" x2="320" y2="192" stroke="#dbe3ef"/>
+    <line x1="60" y1="314" x2="312" y2="314" stroke="#c9d4e5" stroke-width="1" stroke-dasharray="4 4"/>
+    <polyline points="60,300 312,300" fill="none" stroke="#d9534f" stroke-width="2" stroke-dasharray="6 4"/>
+    <polyline points="60,270 96,262 132,180 168,186 204,172 240,166 276,158 312,150" fill="none" stroke="#0e9f6e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    
+    <rect x="126" y="180" width="12" height="134" fill="#f2b705" opacity="0.25"/>
+    <text x="692" y="348" font-size="10.5" fill="#6b7a92">Green: equity · Red: floor</text>
+    <text x="692" y="372" font-size="11.5" fill="#3d4a61">One large day can block the first</text>
+    <text x="692" y="389" font-size="11.5" fill="#3d4a61">withdrawal. Plan the distribution.</text>
+  </g>
+  <text x="50" y="506" font-size="13" fill="#3d4a61">A plan copied from one archetype into another fails on mechanics, not on skill.</text>
+</svg>

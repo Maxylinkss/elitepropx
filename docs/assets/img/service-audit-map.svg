@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="540" viewBox="0 0 980 540" role="img" aria-label="Ten rulebook checks a passing service reads before trading: profit target, maximum loss, daily loss limit, trailing behaviour, consistency rule, minimum days, news windows, weekend holding, lot caps and the third-party clause" font-family="Arial, Helvetica, 'Segoe UI', sans-serif">
+  <defs><pattern id="sam" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M 40 0 L 0 0 0 40" fill="none" stroke="#e8eef7" stroke-width="1"/></pattern></defs>
+  <rect width="980" height="540" fill="#f4f7fc"/>
+  <rect width="980" height="540" fill="url(#sam)"/>
+  <text x="50" y="52" font-size="13" font-weight="800" letter-spacing="3" fill="#0e9f6e">RULE AUDIT</text>
+  <text x="50" y="90" font-size="28" font-weight="800" fill="#0b1220">Ten numbers that decide the attempt</text>
+  <g>
+    <rect x="50" y="130" width="430" height="60" rx="12" fill="#fff" stroke="#dbe3ef"/>
+    <rect x="50" y="130" width="4" height="60" rx="2" fill="#243b5c"/>
+    <text x="72" y="167" font-size="18" font-weight="800" fill="#243b5c">01</text>
+    <text x="108" y="156" font-size="14.5" font-weight="800" fill="#0b1220">Profit target</text>
+    <text x="108" y="175" font-size="12" fill="#6b7a92">Distance to completion</text>
+  </g>
+  <g>
+    <rect x="50" y="206" width="430" height="60" rx="12" fill="#fff" stroke="#dbe3ef"/>
+    <rect x="50" y="206" width="4" height="60" rx="2" fill="#243b5c"/>
+    <text x="72" y="243" font-size="18" font-weight="800" fill="#243b5c">02</text>
+    <text x="108" y="232" font-size="14.5" font-weight="800" fill="#0b1220">Maximum loss</text>
+    <text x="108" y="251" font-size="12" fill="#6b7a92">Total risk budget</text>
+  </g>
+  <g>
+    <rect x="50" y="282" width="430" height="60" rx="12" fill="#fff" stroke="#dbe3ef"/>
+    <rect x="50" y="282" width="4" height="60" rx="2" fill="#243b5c"/>
+    <text x="72" y="319" font-size="18" font-weight="800" fill="#243b5c">03</text>
+    <text x="108" y="308" font-size="14.5" font-weight="800" fill="#0b1220">Daily loss limit</text>
+    <text x="108" y="327" font-size="12" fill="#6b7a92">Per-session cap</text>
+  </g>
+  <g>
+    <rect x="50" y="358" width="430" height="60" rx="12" fill="#fff" stroke="#dbe3ef"/>
+    <rect x="50" y="358" width="4" height="60" rx="2" fill="#243b5c"/>
+    <text x="72" y="395" font-size="18" font-weight="800" fill="#243b5c">04</text>
+    <text x="108" y="384" font-size="14.5" font-weight="800" fill="#0b1220">Trailing or static</text>
+    <text x="108" y="403" font-size="12" fill="#6b7a92">Does the floor move</text>
+  </g>
+  <g>
+    <rect x="50" y="434" width="430" height="60" rx="12" fill="#fff" stroke="#dbe3ef"/>
+    <rect x="50" y="434" width="4" height="60" rx="2" fill="#243b5c"/>
+    <text x="72" y="471" font-size="18" font-weight="800" fill="#243b5c">05</text>
+    <text x="108" y="460" font-size="14.5" font-weight="800" fill="#0b1220">Consistency rule</text>
+    <text x="108" y="479" font-size="12" fill="#6b7a92">Best day as a share</text>
+  </g>
+  <g>
+    <rect x="510" y="130" width="430" height="60" rx="12" fill="#fff" stroke="#dbe3ef"/>
+    <rect x="510" y="130" width="4" height="60" rx="2" fill="#243b5c"/>
+    <text x="532" y="167" font-size="18" font-weight="800" fill="#243b5c">06</text>
+    <text x="568" y="156" font-size="14.5" font-weight="800" fill="#0b1220">Minimum days</text>
+    <text x="568" y="175" font-size="12" fill="#6b7a92">Pace floor</text>
+  </g>
+  <g>
+    <rect x="510" y="206" width="430" height="60" rx="12" fill="#fff" stroke="#dbe3ef"/>
+    <rect x="510" y="206" width="4" height="60" rx="2" fill="#243b5c"/>
+    <text x="532" y="243" font-size="18" font-weight="800" fill="#243b5c">07</text>
+    <text x="568" y="232" font-size="14.5" font-weight="800" fill="#0b1220">News windows</text>
+    <text x="568" y="251" font-size="12" fill="#6b7a92">Untradable periods</text>
+  </g>
+  <g>
+    <rect x="510" y="282" width="430" height="60" rx="12" fill="#fff" stroke="#dbe3ef"/>
+    <rect x="510" y="282" width="4" height="60" rx="2" fill="#243b5c"/>
+    <text x="532" y="319" font-size="18" font-weight="800" fill="#243b5c">08</text>
+    <text x="568" y="308" font-size="14.5" font-weight="800" fill="#0b1220">Weekend holding</text>
+    <text x="568" y="327" font-size="12" fill="#6b7a92">Carry or close</text>
+  </g>
+  <g>
+    <rect x="510" y="358" width="430" height="60" rx="12" fill="#fff" stroke="#dbe3ef"/>
+    <rect x="510" y="358" width="4" height="60" rx="2" fill="#243b5c"/>
+    <text x="532" y="395" font-size="18" font-weight="800" fill="#243b5c">09</text>
+    <text x="568" y="384" font-size="14.5" font-weight="800" fill="#0b1220">Lot and position caps</text>
+    <text x="568" y="403" font-size="12" fill="#6b7a92">Sizing ceiling</text>
+  </g>
+  <g>
+    <rect x="510" y="434" width="430" height="60" rx="12" fill="#fff" stroke="#0e9f6e"/>
+    <rect x="510" y="434" width="4" height="60" rx="2" fill="#0e9f6e"/>
+    <text x="532" y="471" font-size="18" font-weight="800" fill="#0e9f6e">10</text>
+    <text x="568" y="460" font-size="14.5" font-weight="800" fill="#0b1220">Third-party clause</text>
+    <text x="568" y="479" font-size="12" fill="#6b7a92">Go or no-go</text>
+  </g>
+  <text x="50" y="516" font-size="13" fill="#3d4a61">Nine of these shape the plan. The tenth decides whether the plan is allowed to exist.</text>
+</svg>

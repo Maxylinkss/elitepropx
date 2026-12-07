@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-label="The rule audit split into a single gate rule that decides whether the route exists and nine planning rules that shape execution" font-family="Arial, Helvetica, 'Segoe UI', sans-serif">
+  <defs><pattern id="pas" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M 40 0 L 0 0 0 40" fill="none" stroke="#e8eef7" stroke-width="1"/></pattern></defs>
+  <rect width="960" height="520" fill="#f4f7fc"/>
+  <rect width="960" height="520" fill="url(#pas)"/>
+  <text x="48" y="52" font-size="13" font-weight="800" letter-spacing="3" fill="#0e9f6e">RULE AUDIT</text>
+  <text x="48" y="90" font-size="27" font-weight="800" fill="#0b1220">One gate, nine planning rules</text>
+  <rect x="48" y="124" width="250" height="320" rx="16" fill="#fff" stroke="#0e9f6e" stroke-width="1.5"/>
+  <text x="72" y="160" font-size="11.5" font-weight="800" letter-spacing="2" fill="#0e9f6e">THE GATE</text>
+  <text x="72" y="192" font-size="17" font-weight="800" fill="#0b1220">Third-party</text>
+  <text x="72" y="224" font-size="17" font-weight="800" fill="#0b1220">trading clause</text>
+  <line x1="72" y1="236" x2="274" y2="236" stroke="#dbe3ef"/>
+  <text x="72" y="264" font-size="12.5" fill="#3d4a61">Permitted, silent or</text>
+  <text x="72" y="284" font-size="12.5" fill="#3d4a61">prohibited. Until it is</text>
+  <text x="72" y="304" font-size="12.5" fill="#3d4a61">answered in writing,</text>
+  <text x="72" y="324" font-size="12.5" fill="#3d4a61">nothing else on this</text>
+  <text x="72" y="344" font-size="12.5" fill="#3d4a61">page applies.</text>
+  <rect x="72" y="374" width="202" height="48" rx="10" fill="#e7f7f0"/>
+  <text x="88" y="396" font-size="11.5" font-weight="800" fill="#0e9f6e">1 RULE</text>
+  <text x="88" y="412" font-size="11.5" fill="#3d4a61">go / no-go</text>
+  <rect x="326" y="124" width="586" height="320" rx="16" fill="#fff" stroke="#dbe3ef"/>
+  <text x="350" y="160" font-size="11.5" font-weight="800" letter-spacing="2" fill="#6b7a92">THE PLAN</text>
+  <text x="350" y="192" font-size="17" font-weight="800" fill="#0b1220">Nine rules the attempt is built around</text>
+  <g>
+    <rect x="350" y="212" width="170" height="58" rx="10" fill="#f4f7fc" stroke="#dbe3ef"/>
+    <text x="366" y="236" font-size="11" font-weight="800" fill="#0e9f6e">01</text>
+    <text x="366" y="255" font-size="12.5" font-weight="700" fill="#0b1220">Profit target</text>
+  </g>
+  <g>
+    <rect x="536" y="212" width="170" height="58" rx="10" fill="#f4f7fc" stroke="#dbe3ef"/>
+    <text x="552" y="236" font-size="11" font-weight="800" fill="#0e9f6e">02</text>
+    <text x="552" y="255" font-size="12.5" font-weight="700" fill="#0b1220">Maximum loss</text>
+  </g>
+  <g>
+    <rect x="722" y="212" width="170" height="58" rx="10" fill="#f4f7fc" stroke="#dbe3ef"/>
+    <text x="738" y="236" font-size="11" font-weight="800" fill="#0e9f6e">03</text>
+    <text x="738" y="255" font-size="12.5" font-weight="700" fill="#0b1220">Daily limit</text>
+  </g>
+  <g>
+    <rect x="350" y="284" width="170" height="58" rx="10" fill="#f4f7fc" stroke="#dbe3ef"/>
+    <text x="366" y="308" font-size="11" font-weight="800" fill="#0e9f6e">04</text>
+    <text x="366" y="327" font-size="12.5" font-weight="700" fill="#0b1220">Trailing floor</text>
+  </g>
+  <g>
+    <rect x="536" y="284" width="170" height="58" rx="10" fill="#f4f7fc" stroke="#dbe3ef"/>
+    <text x="552" y="308" font-size="11" font-weight="800" fill="#0e9f6e">05</text>
+    <text x="552" y="327" font-size="12.5" font-weight="700" fill="#0b1220">Consistency</text>
+  </g>
+  <g>
+    <rect x="722" y="284" width="170" height="58" rx="10" fill="#f4f7fc" stroke="#dbe3ef"/>
+    <text x="738" y="308" font-size="11" font-weight="800" fill="#0e9f6e">06</text>
+    <text x="738" y="327" font-size="12.5" font-weight="700" fill="#0b1220">Minimum days</text>
+  </g>
+  <g>
+    <rect x="350" y="356" width="170" height="58" rx="10" fill="#f4f7fc" stroke="#dbe3ef"/>
+    <text x="366" y="380" font-size="11" font-weight="800" fill="#0e9f6e">07</text>
+    <text x="366" y="399" font-size="12.5" font-weight="700" fill="#0b1220">News windows</text>
+  </g>
+  <g>
+    <rect x="536" y="356" width="170" height="58" rx="10" fill="#f4f7fc" stroke="#dbe3ef"/>
+    <text x="552" y="380" font-size="11" font-weight="800" fill="#0e9f6e">08</text>
+    <text x="552" y="399" font-size="12.5" font-weight="700" fill="#0b1220">Weekend holding</text>
+  </g>
+  <g>
+    <rect x="722" y="356" width="170" height="58" rx="10" fill="#f4f7fc" stroke="#dbe3ef"/>
+    <text x="738" y="380" font-size="11" font-weight="800" fill="#0e9f6e">09</text>
+    <text x="738" y="399" font-size="12.5" font-weight="700" fill="#0b1220">Lot caps</text>
+  </g>
+  <text x="48" y="494" font-size="13" fill="#3d4a61">The gate is answered once. The nine planning rules are re-read every time the firm changes plan generation.</text>
+</svg>

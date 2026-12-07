@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="480" viewBox="0 0 1000 480" role="img" aria-label="Eight stages of a passing service: terms check, scope and quote, account issue, rule audit, risk plan, execution, pass and handover" font-family="Arial, Helvetica, 'Segoe UI', sans-serif">
+  <rect width="1000" height="480" fill="#fff"/>
+  <text x="50" y="52" font-size="13" font-weight="800" letter-spacing="3" fill="#0e9f6e">THE WORKFLOW</text>
+  <text x="50" y="90" font-size="27" font-weight="800" fill="#0b1220">Eight stages, and what each one is for</text>
+  <g>
+    <rect x="50" y="130" width="220" height="130" rx="14" fill="#f4f7fc" stroke="#dbe3ef"/>
+    <text x="70" y="166" font-size="22" font-weight="800" fill="#c9d4e5">01</text>
+    <text x="70" y="196" font-size="15" font-weight="800" fill="#0b1220">Terms check</text>
+    <text x="70" y="218" font-size="11.5" font-weight="700" fill="#0e9f6e">before payment</text>
+    <text x="70" y="240" font-size="12" fill="#6b7a92">Is the route allowed?</text>
+  </g>
+  <g>
+    <rect x="290" y="130" width="220" height="130" rx="14" fill="#f4f7fc" stroke="#dbe3ef"/>
+    <text x="310" y="166" font-size="22" font-weight="800" fill="#c9d4e5">02</text>
+    <text x="310" y="196" font-size="15" font-weight="800" fill="#0b1220">Scope and quote</text>
+    <text x="310" y="218" font-size="11.5" font-weight="700" fill="#0e9f6e">before payment</text>
+    <text x="310" y="240" font-size="12" fill="#6b7a92">Fee, retries, timeline</text>
+  </g>
+  <g>
+    <rect x="530" y="130" width="220" height="130" rx="14" fill="#f4f7fc" stroke="#dbe3ef"/>
+    <text x="550" y="166" font-size="22" font-weight="800" fill="#c9d4e5">03</text>
+    <text x="550" y="196" font-size="15" font-weight="800" fill="#0b1220">Account issue</text>
+    <text x="550" y="218" font-size="11.5" font-weight="700" fill="#0e9f6e">day 0</text>
+    <text x="550" y="240" font-size="12" fill="#6b7a92">You buy it in your name</text>
+  </g>
+  <g>
+    <rect x="770" y="130" width="220" height="130" rx="14" fill="#f4f7fc" stroke="#dbe3ef"/>
+    <text x="790" y="166" font-size="22" font-weight="800" fill="#c9d4e5">04</text>
+    <text x="790" y="196" font-size="15" font-weight="800" fill="#0b1220">Rule audit</text>
+    <text x="790" y="218" font-size="11.5" font-weight="700" fill="#0e9f6e">day 0-1</text>
+    <text x="790" y="240" font-size="12" fill="#6b7a92">The numbers that govern</text>
+  </g>
+  <g>
+    <rect x="50" y="290" width="220" height="130" rx="14" fill="#fff" stroke="#dbe3ef"/>
+    <text x="70" y="326" font-size="22" font-weight="800" fill="#c9d4e5">05</text>
+    <text x="70" y="356" font-size="15" font-weight="800" fill="#0b1220">Risk plan</text>
+    <text x="70" y="378" font-size="11.5" font-weight="700" fill="#0e9f6e">day 1</text>
+    <text x="70" y="400" font-size="12" fill="#6b7a92">Risk as a share of the floor</text>
+  </g>
+  <g>
+    <rect x="290" y="290" width="220" height="130" rx="14" fill="#fff" stroke="#dbe3ef"/>
+    <text x="310" y="326" font-size="22" font-weight="800" fill="#c9d4e5">06</text>
+    <text x="310" y="356" font-size="15" font-weight="800" fill="#0b1220">Execution</text>
+    <text x="310" y="378" font-size="11.5" font-weight="700" fill="#0e9f6e">day 1 onwards</text>
+    <text x="310" y="400" font-size="12" fill="#6b7a92">Positions inside the plan</text>
+  </g>
+  <g>
+    <rect x="530" y="290" width="220" height="130" rx="14" fill="#fff" stroke="#dbe3ef"/>
+    <text x="550" y="326" font-size="22" font-weight="800" fill="#c9d4e5">07</text>
+    <text x="550" y="356" font-size="15" font-weight="800" fill="#0b1220">Pass</text>
+    <text x="550" y="378" font-size="11.5" font-weight="700" fill="#0e9f6e">about two weeks</text>
+    <text x="550" y="400" font-size="12" fill="#6b7a92">Target reached, floor intact</text>
+  </g>
+  <g>
+    <rect x="770" y="290" width="220" height="130" rx="14" fill="#fff" stroke="#dbe3ef"/>
+    <text x="790" y="326" font-size="22" font-weight="800" fill="#c9d4e5">08</text>
+    <text x="790" y="356" font-size="15" font-weight="800" fill="#0b1220">Handover</text>
+    <text x="790" y="378" font-size="11.5" font-weight="700" fill="#0e9f6e">at the pass</text>
+    <text x="790" y="400" font-size="12" fill="#6b7a92">Access returns to you</text>
+  </g>
+  <text x="50" y="456" font-size="13" fill="#3d4a61">Stage one decides whether the arrangement exists; stage eight decides what you own when it ends.</text>
+</svg>
