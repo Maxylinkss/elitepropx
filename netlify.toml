@@ -6,3 +6,11 @@
 # between deploys. Skip the install step rather than running an empty npm install.
 [build.environment]
   NPM_FLAGS = "--no-audit --no-fund"
+
+# www and apex serve the same documents, so Google was holding two entries for
+# each URL. Send every www request to the apex host with a real 301.
+[[redirects]]
+  from = "https://www.elitepropx.com/*"
+  to = "https://elitepropx.com/:splat"
+  status = 301
+  force = true
