@@ -453,6 +453,392 @@ write(
 </svg>`
 );
 
+/* 13. Passing-service rule audit map */
+write(
+  'service-audit-map.svg',
+  `${svgOpen(980, 540, 'Ten rulebook checks a passing service reads before trading: profit target, maximum loss, daily loss limit, trailing behaviour, consistency rule, minimum days, news windows, weekend holding, lot caps and the third-party clause')}
+  <defs>${gridPattern('sam')}</defs>
+  <rect width="980" height="540" fill="${C.soft}"/>
+  <rect width="980" height="540" fill="url(#sam)"/>
+  <text x="50" y="52" font-size="13" font-weight="800" letter-spacing="3" fill="${C.green}">RULE AUDIT</text>
+  <text x="50" y="90" font-size="28" font-weight="800" fill="${C.ink}">Ten numbers that decide the attempt</text>
+  ${[
+    ['01', 'Profit target', 'Distance to completion'],
+    ['02', 'Maximum loss', 'Total risk budget'],
+    ['03', 'Daily loss limit', 'Per-session cap'],
+    ['04', 'Trailing or static', 'Does the floor move'],
+    ['05', 'Consistency rule', 'Best day as a share'],
+    ['06', 'Minimum days', 'Pace floor'],
+    ['07', 'News windows', 'Untradable periods'],
+    ['08', 'Weekend holding', 'Carry or close'],
+    ['09', 'Lot and position caps', 'Sizing ceiling'],
+    ['10', 'Third-party clause', 'Go or no-go'],
+  ]
+    .map(([n, name, note], i) => {
+      const col = Math.floor(i / 5);
+      const row = i % 5;
+      const x = 50 + col * 460;
+      const y = 130 + row * 76;
+      const gate = n === '10';
+      return `<g>
+    <rect x="${x}" y="${y}" width="430" height="60" rx="12" fill="#fff" stroke="${gate ? C.green : C.line}"/>
+    <rect x="${x}" y="${y}" width="4" height="60" rx="2" fill="${gate ? C.green : C.ink3}"/>
+    <text x="${x + 22}" y="${y + 37}" font-size="18" font-weight="800" fill="${gate ? C.green : C.ink3}">${n}</text>
+    <text x="${x + 58}" y="${y + 26}" font-size="14.5" font-weight="800" fill="${C.ink}">${esc(name)}</text>
+    <text x="${x + 58}" y="${y + 45}" font-size="12" fill="${C.muted}">${esc(note)}</text>
+  </g>`;
+    })
+    .join('\n  ')}
+  <text x="50" y="516" font-size="13" fill="${C.body}">Nine of these shape the plan. The tenth decides whether the plan is allowed to exist.</text>
+</svg>`
+);
+
+/* 14. Passing-service access map */
+write(
+  'service-access-map.svg',
+  `${svgOpen(980, 430, 'Who holds the trading login, the account email and the payout details during the evaluation, at the handover and on the funded account')}
+  <rect width="980" height="430" fill="#fff"/>
+  <text x="50" y="52" font-size="13" font-weight="800" letter-spacing="3" fill="${C.green}">WHO HOLDS WHAT</text>
+  <text x="50" y="90" font-size="27" font-weight="800" fill="${C.ink}">Access changes hands once, at the pass</text>
+  ${[
+    {
+      title: 'Evaluation',
+      sub: 'Provider trades, you own',
+      accent: C.ink3,
+      bg: '#fff',
+      rows: ['Trading login · provider', 'Email on account · yours', 'Payout details · not set yet', 'Provider access · for the test'],
+    },
+    {
+      title: 'At the handover',
+      sub: 'One transfer, fully written',
+      accent: C.green,
+      bg: C.greenSoft,
+      rows: ['Pass confirmed by the firm', 'Credentials rotated', 'Scope closed in writing', 'Funded terms re-read'],
+    },
+    {
+      title: 'Funded account',
+      sub: 'You trade, you withdraw',
+      accent: C.ink,
+      bg: '#fff',
+      rows: ['Trading login · you', 'Email on account · yours', 'Payout details · yours', 'Provider access · none'],
+    },
+  ]
+    .map(
+      (p, i) => `<g>
+    <rect x="${50 + i * 310}" y="124" width="280" height="240" rx="16" fill="${p.bg}" stroke="${C.line}"/>
+    <rect x="${50 + i * 310}" y="124" width="280" height="6" rx="3" fill="${p.accent}"/>
+    <text x="${76 + i * 310}" y="168" font-size="19" font-weight="800" fill="${C.ink}">${esc(p.title)}</text>
+    <text x="${76 + i * 310}" y="190" font-size="12" fill="${C.muted}">${esc(p.sub)}</text>
+    <line x1="${76 + i * 310}" y1="206" x2="${304 + i * 310}" y2="206" stroke="${C.line}"/>
+    ${p.rows
+      .map(
+        (r, k) => `<text x="${76 + i * 310}" y="${232 + k * 28}" font-size="12.5" fill="${C.body}">${esc(r)}</text>`
+      )
+      .join('\n    ')}
+  </g>`
+    )
+    .join('\n  ')}
+  <path d="M336 244 h24 m-7 -5 l7 5 -7 5" stroke="${C.green}" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M646 244 h24 m-7 -5 l7 5 -7 5" stroke="${C.green}" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="50" y="400" font-size="13" fill="${C.body}">The funded login should never be reachable by the provider after the handover, whatever the workflow was before it.</text>
+</svg>`
+);
+
+/* 15. Pricing models read as incentives */
+write(
+  'service-fee-models.svg',
+  `${svgOpen(1000, 500, 'Three pricing models compared by what the provider is paid for: flat fee, profit share and per-attempt fee')}
+  <rect width="1000" height="500" fill="#fff"/>
+  <text x="50" y="52" font-size="13" font-weight="800" letter-spacing="3" fill="${C.green}">PRICING MODELS</text>
+  <text x="50" y="90" font-size="27" font-weight="800" fill="${C.ink}">Each model pays the provider for something different</text>
+  ${[
+    ['Flat fee', '$220 once', 'Earns when the pass is quick', 'Retries absorbed by the fee', C.green, C.greenSoft],
+    ['Profit share', 'A share of payouts', 'Earns for staying in the account', 'Retries not addressed', C.gold, '#fdf6dd'],
+    ['Per attempt', 'Fee × attempts', 'Earns every time you fail', 'Failure is billable by design', C.red, '#fbeeed'],
+  ]
+    .map(
+      ([name, price, earn, retry, accent, bg], i) => `<g>
+    <rect x="${50 + i * 310}" y="130" width="280" height="290" rx="16" fill="#fff" stroke="${C.line}"/>
+    <rect x="${50 + i * 310}" y="130" width="280" height="74" rx="16" fill="${bg}"/>
+    <rect x="${50 + i * 310}" y="186" width="280" height="18" fill="${bg}"/>
+    <text x="${76 + i * 310}" y="164" font-size="12" font-weight="800" letter-spacing="2" fill="${accent}">${esc(name.toUpperCase())}</text>
+    <text x="${76 + i * 310}" y="192" font-size="19" font-weight="800" fill="${C.ink}">${esc(price)}</text>
+    <text x="${76 + i * 310}" y="246" font-size="11.5" font-weight="700" letter-spacing="1" fill="${C.muted}">WHAT IT PAYS FOR</text>
+    <text x="${76 + i * 310}" y="270" font-size="13" fill="${C.body}">${esc(earn)}</text>
+    <text x="${76 + i * 310}" y="318" font-size="11.5" font-weight="700" letter-spacing="1" fill="${C.muted}">RETRIES</text>
+    <text x="${76 + i * 310}" y="342" font-size="13" fill="${C.body}">${esc(retry)}</text>
+    <rect x="${76 + i * 310}" y="372" width="228" height="1" fill="${C.line}"/>
+    <text x="${76 + i * 310}" y="398" font-size="12" fill="${C.muted}">${esc(i === 0 ? 'Choose on incentive, not headline' : i === 1 ? 'Alignment ends at the pass' : 'Three failures cost three fees')}</text>
+  </g>`
+    )
+    .join('\n  ')}
+  <text x="50" y="466" font-size="13" fill="${C.body}">A model that is paid more when an attempt fails is telling you what it is optimising for.</text>
+</svg>`
+);
+
+/* 16. Third-party trading decision gate */
+write(
+  'service-terms-gate.svg',
+  `${svgOpen(960, 500, 'Decision gate: whether the firm permits third-party trading decides between proceeding, asking in writing and stopping')}
+  <rect width="960" height="500" fill="${C.soft}"/>
+  <text x="48" y="52" font-size="13" font-weight="800" letter-spacing="3" fill="${C.green}">THE FIRST QUESTION</text>
+  <text x="48" y="90" font-size="27" font-weight="800" fill="${C.ink}">One clause decides whether the job starts</text>
+  <rect x="290" y="124" width="380" height="86" rx="14" fill="#fff" stroke="${C.ink3}" stroke-width="1.5"/>
+  <text x="480" y="158" font-size="14.5" font-weight="800" fill="${C.ink}" text-anchor="middle">Does your firm permit</text>
+  <text x="480" y="182" font-size="14.5" font-weight="800" fill="${C.ink}" text-anchor="middle">third-party trading?</text>
+  <path d="M480 210 L190 300" stroke="#c9d4e5" stroke-width="2" fill="none"/>
+  <path d="M480 210 L480 300" stroke="#c9d4e5" stroke-width="2" fill="none"/>
+  <path d="M480 210 L770 300" stroke="#c9d4e5" stroke-width="2" fill="none"/>
+  ${[
+    ['PERMITTED', 'Proceed', 'Scope, retry policy and handover agreed in writing before payment.', C.green, C.greenSoft],
+    ['SILENT', 'Ask in writing', 'Save the reply. An unanswered clause is your risk, not the firm\u2019s.', C.gold, '#fdf6dd'],
+    ['PROHIBITED', 'Stop', 'The route is unavailable at any price. A voided payout costs more than the fee.', C.red, '#fbeeed'],
+  ]
+    .map(
+      ([state, verdict, body, accent, bg], i) => `<g>
+    <rect x="${40 + i * 300}" y="300" width="280" height="140" rx="16" fill="${bg}" stroke="${accent}"/>
+    <text x="${64 + i * 300}" y="330" font-size="11.5" font-weight="800" letter-spacing="2" fill="${accent}">${esc(state)}</text>
+    <text x="${64 + i * 300}" y="360" font-size="20" font-weight="800" fill="${C.ink}">${esc(verdict)}</text>
+    ${body
+      .split(' ')
+      .reduce((acc, w) => {
+        const last = acc[acc.length - 1];
+        if (last && (last + ' ' + w).length <= 34) acc[acc.length - 1] = last + ' ' + w;
+        else acc.push(w);
+        return acc;
+      }, [])
+      .map((l, k) => `<text x="${64 + i * 300}" y="${386 + k * 18}" font-size="12.5" fill="${C.body}">${esc(l)}</text>`)
+      .join('\n    ')}
+  </g>`
+    )
+    .join('\n  ')}
+  <text x="48" y="476" font-size="13" fill="${C.body}">The answer is a clause, not a matter of provider confidence. Get it in writing and keep the copy.</text>
+</svg>`
+);
+
+/* 17. Passing-service workflow, eight stages */
+write(
+  'psp-workflow-timeline.svg',
+  `${svgOpen(1000, 480, 'Eight stages of a passing service: terms check, scope and quote, account issue, rule audit, risk plan, execution, pass and handover')}
+  <rect width="1000" height="480" fill="#fff"/>
+  <text x="50" y="52" font-size="13" font-weight="800" letter-spacing="3" fill="${C.green}">THE WORKFLOW</text>
+  <text x="50" y="90" font-size="27" font-weight="800" fill="${C.ink}">Eight stages, and what each one is for</text>
+  ${[
+    ['01', 'Terms check', 'before payment', 'Is the route allowed?'],
+    ['02', 'Scope and quote', 'before payment', 'Fee, retries, timeline'],
+    ['03', 'Account issue', 'day 0', 'You buy it in your name'],
+    ['04', 'Rule audit', 'day 0-1', 'The numbers that govern'],
+    ['05', 'Risk plan', 'day 1', 'Risk as a share of the floor'],
+    ['06', 'Execution', 'day 1 onwards', 'Positions inside the plan'],
+    ['07', 'Pass', 'about two weeks', 'Target reached, floor intact'],
+    ['08', 'Handover', 'at the pass', 'Access returns to you'],
+  ]
+    .map(([n, title, when, what], i) => {
+      const col = i % 4;
+      const row = Math.floor(i / 4);
+      const x = 50 + col * 240;
+      const y = 130 + row * 160;
+      return `<g>
+    <rect x="${x}" y="${y}" width="220" height="130" rx="14" fill="${row === 0 ? C.soft : '#fff'}" stroke="${C.line}"/>
+    <text x="${x + 20}" y="${y + 36}" font-size="22" font-weight="800" fill="#c9d4e5">${n}</text>
+    <text x="${x + 20}" y="${y + 66}" font-size="15" font-weight="800" fill="${C.ink}">${esc(title)}</text>
+    <text x="${x + 20}" y="${y + 88}" font-size="11.5" font-weight="700" fill="${C.green}">${esc(when)}</text>
+    <text x="${x + 20}" y="${y + 110}" font-size="12" fill="${C.muted}">${esc(what)}</text>
+  </g>`;
+    })
+    .join('\n  ')}
+  <text x="50" y="456" font-size="13" fill="${C.body}">Stage one decides whether the arrangement exists; stage eight decides what you own when it ends.</text>
+</svg>`
+);
+
+/* 18. The rule audit split into one gate and nine planning rules */
+write(
+  'psp-audit-split.svg',
+  `${svgOpen(960, 520, 'The rule audit split into a single gate rule that decides whether the route exists and nine planning rules that shape execution')}
+  <defs>${gridPattern('pas')}</defs>
+  <rect width="960" height="520" fill="${C.soft}"/>
+  <rect width="960" height="520" fill="url(#pas)"/>
+  <text x="48" y="52" font-size="13" font-weight="800" letter-spacing="3" fill="${C.green}">RULE AUDIT</text>
+  <text x="48" y="90" font-size="27" font-weight="800" fill="${C.ink}">One gate, nine planning rules</text>
+  <rect x="48" y="124" width="250" height="320" rx="16" fill="#fff" stroke="${C.green}" stroke-width="1.5"/>
+  <text x="72" y="160" font-size="11.5" font-weight="800" letter-spacing="2" fill="${C.green}">THE GATE</text>
+  <text x="72" y="192" font-size="17" font-weight="800" fill="${C.ink}">Third-party</text>
+  <text x="72" y="224" font-size="17" font-weight="800" fill="${C.ink}">trading clause</text>
+  <line x1="72" y1="236" x2="274" y2="236" stroke="${C.line}"/>
+  <text x="72" y="264" font-size="12.5" fill="${C.body}">Permitted, silent or</text>
+  <text x="72" y="284" font-size="12.5" fill="${C.body}">prohibited. Until it is</text>
+  <text x="72" y="304" font-size="12.5" fill="${C.body}">answered in writing,</text>
+  <text x="72" y="324" font-size="12.5" fill="${C.body}">nothing else on this</text>
+  <text x="72" y="344" font-size="12.5" fill="${C.body}">page applies.</text>
+  <rect x="72" y="374" width="202" height="48" rx="10" fill="${C.greenSoft}"/>
+  <text x="88" y="396" font-size="11.5" font-weight="800" fill="${C.green}">1 RULE</text>
+  <text x="88" y="412" font-size="11.5" fill="${C.body}">go / no-go</text>
+  <rect x="326" y="124" width="586" height="320" rx="16" fill="#fff" stroke="${C.line}"/>
+  <text x="350" y="160" font-size="11.5" font-weight="800" letter-spacing="2" fill="${C.muted}">THE PLAN</text>
+  <text x="350" y="192" font-size="17" font-weight="800" fill="${C.ink}">Nine rules the attempt is built around</text>
+  ${['Profit target', 'Maximum loss', 'Daily limit', 'Trailing floor', 'Consistency', 'Minimum days', 'News windows', 'Weekend holding', 'Lot caps']
+    .map((r, i) => {
+      const col = i % 3;
+      const row = Math.floor(i / 3);
+      const x = 350 + col * 186;
+      const y = 212 + row * 72;
+      return `<g>
+    <rect x="${x}" y="${y}" width="170" height="58" rx="10" fill="${C.soft}" stroke="${C.line}"/>
+    <text x="${x + 16}" y="${y + 24}" font-size="11" font-weight="800" fill="${C.green}">${String(i + 1).padStart(2, '0')}</text>
+    <text x="${x + 16}" y="${y + 43}" font-size="12.5" font-weight="700" fill="${C.ink}">${esc(r)}</text>
+  </g>`;
+    })
+    .join('\n  ')}
+  <text x="48" y="494" font-size="13" fill="${C.body}">The gate is answered once. The nine planning rules are re-read every time the firm changes plan generation.</text>
+</svg>`
+);
+
+/* 19. Risk per trade against the number of consecutive losses a floor absorbs */
+write(
+  'psp-risk-ladder.svg',
+  `${svgOpen(940, 500, 'Horizontal bars showing how many consecutive losses a five percent floor absorbs at one percent, three quarters of a percent, half a percent and a quarter of a percent risk per trade on a fifty thousand dollar account')}
+  <rect width="940" height="500" fill="#fff"/>
+  <text x="48" y="52" font-size="13" font-weight="800" letter-spacing="3" fill="${C.green}">RISK PER TRADE</text>
+  <text x="48" y="90" font-size="27" font-weight="800" fill="${C.ink}">A $50,000 account with a 5% floor</text>
+  ${[
+    ['1.0%', '$500', 10, 'Fast, but fragile', C.red],
+    ['0.75%', '$375', 13, 'Balanced', C.gold],
+    ['0.5%', '$250', 20, 'Slower, safer', C.green],
+    ['0.25%', '$125', 40, 'Too slow for most windows', C.ink3],
+  ]
+    .map(([pct, dollars, losses, note, color], i) => {
+      const y = 150 + i * 76;
+      const w = Math.round((losses / 40) * 430);
+      return `<g>
+    <text x="48" y="${y + 20}" font-size="15" font-weight="800" fill="${C.ink}">${esc(pct)}</text>
+    <text x="48" y="${y + 38}" font-size="12" fill="${C.muted}">${esc(dollars)} per trade</text>
+    <rect x="190" y="${y + 6}" width="430" height="30" rx="6" fill="${C.soft}"/>
+    <rect x="190" y="${y + 6}" width="${w}" height="30" rx="6" fill="${color}" opacity="0.85"/>
+    <text x="206" y="${y + 26}" font-size="12.5" font-weight="800" fill="${color === C.gold ? '#8a5c05' : '#fff'}">${losses} losses</text>
+    <text x="640" y="${y + 20}" font-size="12" fill="${C.muted}">${esc(note)}</text>
+    <text x="640" y="${y + 36}" font-size="11" fill="#9aa7bb">to breach the floor</text>
+  </g>`;
+    })
+    .join('\n  ')}
+  <line x1="190" y1="468" x2="620" y2="468" stroke="#c9d4e5" stroke-width="1"/>
+  <text x="48" y="478" font-size="12" fill="${C.muted}">Bar length: consecutive losses before the floor is exhausted</text>
+</svg>`
+);
+
+/* 20. The five-part handover at the pass */
+write(
+  'psp-handover-checklist.svg',
+  `${svgOpen(960, 480, 'Five-part handover checklist at the pass: access ends, funded login reaches the client, payout details are set by the client, funded terms are re-read and the evidence set is filed')}
+  <rect width="960" height="480" fill="${C.soft}"/>
+  <text x="48" y="52" font-size="13" font-weight="800" letter-spacing="3" fill="${C.green}">THE HANDOVER</text>
+  <text x="48" y="90" font-size="27" font-weight="800" fill="${C.ink}">Five things that happen at the same time</text>
+  ${[
+    ['Access ends', 'Credentials rotated, provider confirms no residual access'],
+    ['Funded login reaches you', 'You log in, see the balance and the rules, and trade unassisted'],
+    ['Payout details set by you', 'Your method, your identity, your withdrawal destination'],
+    ['Funded terms re-read', 'Consistency, payout cycles and fees differ from the evaluation'],
+    ['Evidence set filed', 'Firm confirmation, scope, terms check and pass result together'],
+  ]
+    .map(
+      ([title, body], i) => `<g>
+    <rect x="48" y="${124 + i * 66}" width="864" height="56" rx="12" fill="#fff" stroke="${C.line}"/>
+    <circle cx="78" cy="${152 + i * 66}" r="13" fill="${C.greenSoft}" stroke="${C.green}"/>
+    <path d="M72 ${152 + i * 66} l5 5 9 -10" fill="none" stroke="${C.green}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="104" y="${148 + i * 66}" font-size="14" font-weight="800" fill="${C.ink}">${esc(title)}</text>
+    <text x="104" y="${168 + i * 66}" font-size="12" fill="${C.muted}">${esc(body)}</text>
+  </g>`
+    )
+    .join('\n  ')}
+  <text x="48" y="458" font-size="13" fill="${C.body}">The fourth item is where funded accounts are lost: evaluation rules and funded rules are two different documents.</text>
+</svg>`
+);
+
+/* 21. Three firm archetypes and what each does to the plan */
+write(
+  'psp-archetypes.svg',
+  `${svgOpen(1000, 540, 'Three archetypes compared: a static-floor futures evaluation, a trailing-floor futures evaluation and a forex evaluation with payout-stage consistency, each with an equity curve against its floor')}
+  <defs>${gridPattern('psa')}</defs>
+  <rect width="1000" height="540" fill="#fff"/>
+  <text x="50" y="52" font-size="13" font-weight="800" letter-spacing="3" fill="${C.green}">THREE ARCHETYPES</text>
+  <text x="50" y="90" font-size="27" font-weight="800" fill="${C.ink}">Same template, different plan</text>
+  ${[
+    {
+      title: 'Static floor',
+      sub: 'Futures · fixed maximum loss',
+      note: ['Budget is fixed, so risk per trade', 'can be set and held. Pace binds.'],
+      equity: '60,270 96,258 132,262 168,238 204,244 240,222 276,228 312,206',
+      floor: '60,300 312,300',
+    },
+    {
+      title: 'Trailing floor',
+      sub: 'Futures · floor follows the peak',
+      note: ['Room shrinks as the account gains.', 'Close before giving the peak back.'],
+      equity: '60,270 96,254 132,258 168,230 204,236 240,208 276,214 312,190',
+      floor: '60,300 96,284 132,284 168,260 204,266 240,238 276,244 312,220',
+    },
+    {
+      title: 'Payout consistency',
+      sub: 'Forex · consistency at payout',
+      note: ['One large day can block the first', 'withdrawal. Plan the distribution.'],
+      equity: '60,270 96,262 132,180 168,186 204,172 240,166 276,158 312,150',
+      floor: '60,300 312,300',
+    },
+  ]
+    .map(
+      (p, i) => `<g>
+    <rect x="${50 + i * 310}" y="124" width="290" height="330" rx="16" fill="${C.soft}" stroke="${C.line}"/>
+    <text x="${72 + i * 310}" y="158" font-size="16" font-weight="800" fill="${C.ink}">${esc(p.title)}</text>
+    <text x="${72 + i * 310}" y="178" font-size="11.5" fill="${C.muted}">${esc(p.sub)}</text>
+    <line x1="70" y1="192" x2="320" y2="192" stroke="${C.line}"/>
+    <line x1="60" y1="314" x2="312" y2="314" stroke="#c9d4e5" stroke-width="1" stroke-dasharray="4 4"/>
+    <polyline points="${p.floor}" fill="none" stroke="${C.red}" stroke-width="2" stroke-dasharray="6 4"/>
+    <polyline points="${p.equity}" fill="none" stroke="${C.green}" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    ${i === 1 ? `<circle cx="312" cy="220" r="3.5" fill="${C.red}"/>` : ''}
+    ${i === 2 ? `<rect x="126" y="180" width="12" height="134" fill="${C.gold}" opacity="0.25"/>` : ''}
+    <text x="${72 + i * 310}" y="348" font-size="10.5" fill="${C.muted}">Green: equity · Red: floor</text>
+    ${p.note
+      .map((l, k) => `<text x="${72 + i * 310}" y="${372 + k * 17}" font-size="11.5" fill="${C.body}">${esc(l)}</text>`)
+      .join('\n    ')}
+  </g>`
+    )
+    .join('\n  ')}
+  <text x="50" y="506" font-size="13" fill="${C.body}">A plan copied from one archetype into another fails on mechanics, not on skill.</text>
+</svg>`
+);
+
+/* 22. Failures the process removes versus failures the plan must still handle */
+write(
+  'psp-failure-modes.svg',
+  `${svgOpen(980, 520, 'Two columns of failure modes: emotional failures a passing service removes and structural failures the plan must still handle, such as a trailing floor, a daily cap and payout consistency')}
+  <rect width="980" height="520" fill="#fff"/>
+  <text x="48" y="52" font-size="13" font-weight="800" letter-spacing="3" fill="${C.green}">HOW ASSISTED ATTEMPTS STILL FAIL</text>
+  <text x="48" y="90" font-size="27" font-weight="800" fill="${C.ink}">Two kinds of failure, one of them stays</text>
+  <rect x="48" y="124" width="420" height="320" rx="16" fill="${C.greenSoft}" stroke="#bfe9d7"/>
+  <text x="72" y="158" font-size="11.5" font-weight="800" letter-spacing="2" fill="${C.green}">REMOVED BY THE PROCESS</text>
+  ${['Revenge trade after a loss', 'Oversizing to recover a day', 'Moving the stop to avoid it', 'Abandoning the plan mid-week', 'Trading through a news window']
+    .map(
+      (t, i) => `<g>
+    <circle cx="80" cy="${192 + i * 46}" r="9" fill="#fff" stroke="${C.green}"/>
+    <path d="M76 ${192 + i * 46} l3 3 6 -7" fill="none" stroke="${C.green}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="104" y="${196 + i * 46}" font-size="13" fill="${C.ink}">${esc(t)}</text>
+  </g>`
+    )
+    .join('\n  ')}
+  <rect x="512" y="124" width="420" height="320" rx="16" fill="#fdf6dd" stroke="#f0dc9a"/>
+  <text x="536" y="158" font-size="11.5" font-weight="800" letter-spacing="2" fill="#8a5c05">STILL YOURS TO PLAN</text>
+  ${['Floor breach on a trailing rulebook', 'Daily limit hit in one session', 'Consistency failure at payout', 'Minimum-day shortfall', 'Rule change or access problem']
+    .map(
+      (t, i) => `<g>
+    <circle cx="544" cy="${192 + i * 46}" r="9" fill="#fff" stroke="${C.gold}"/>
+    <text x="544" y="${196 + i * 46}" font-size="11" font-weight="800" fill="#8a5c05" text-anchor="middle">!</text>
+    <text x="568" y="${196 + i * 46}" font-size="13" fill="${C.ink}">${esc(t)}</text>
+  </g>`
+    )
+    .join('\n  ')}
+  <text x="48" y="486" font-size="13" fill="${C.body}">The left column is psychology. The right column is arithmetic, and arithmetic has to be planned before the first trade.</text>
+</svg>`
+);
+
 /* ------------------------------- social cards ------------------------------ */
 
 function wrapWords(text, maxChars) {
