@@ -67,7 +67,7 @@ priority: 0.7
 <p>Running one strategy across several of your own accounts is the most common version and the most commonly permitted one. It is also the version most often restricted, because the same position on five accounts takes five times the firm's capital exposure while looking like one decision, and some firms limit the aggregate size rather than the per-account size.</p>
 <p>The rules that usually apply are disclosure and proportionality. Disclosure means telling the firm, usually in the application or in a support ticket, that a copier will be used across your own accounts. Proportionality means the aggregate position stays within the limits the firm would apply if the accounts were merged — five accounts at the maximum contract count each can exceed the firm's total exposure tolerance even though no single account breaches.</p>
 <p>The practical risk is the payout review rather than the evaluation. A reviewer looking at several funded accounts with identical entry timestamps and identical sizes will ask who is behind them, and the answer needs to be a documented arrangement rather than an improvised explanation. Keep the permission in the support thread and reference it in the payout request.</p>
-<p>Personal accounts at a retail broker are a separate question from accounts at another prop firm. Mirroring across firms is treated differently again, because the two firms' rules both apply and neither may permit it. The <a href="/blog/multiple-accounts-one-prop-firm.html">multiple accounts guide</a> covers the count limits, and the <a href="/blog/account-sharing-prop-firm-rules.html">sharing rules</a> cover where access ends and copying begins.</p>
+<p>Personal accounts at a retail broker are a separate question from accounts at another prop firm. Mirroring across firms is treated differently again, because the two firms' rules both apply and neither may permit it. The <a href="/blog/how-to-get-multiple-funded-accounts.html">multiple accounts guide</a> covers the count limits, and the <a href="/blog/account-sharing-prop-firm-rules.html">sharing rules</a> cover where access ends and copying begins.</p>
 
 <h2 id="signals">Following someone else's signals</h2>
 <p>Receiving trades from another person is the arrangement firms most consistently prohibit, and the prohibition is usually written as a clause rather than as a list. "The account must be traded by the account holder" covers a signal group, a Telegram channel, a mirror of a mentor's account, and a copied strategy in a social trading platform, even though the tools are entirely different.</p>
@@ -84,12 +84,12 @@ priority: 0.7
 <p>Firms do not need special software. They hold the full order record for every account, and copied trades leave a signature in that record: entries within a few seconds of each other, identical lot or contract sizes scaled by a fixed ratio, identical stop and target distances, and exits at the same prices.</p>
 <p>Three of those together are enough to raise a flag. The timing distribution is the strongest signal, because independent traders entering the same setup will scatter across minutes and seconds while a copier cluster will not. The proportionality is the second, since a copy that scales by a fixed multiplier produces position sizes in an exact ratio across accounts, visible in a single query.</p>
 <p>A third signal is instrument and time-of-day clustering, which is why copied accounts tend to be flagged as a group rather than individually. Firms also compare IP and device data where their terms allow it, though the order record alone is usually sufficient and is much easier to defend when a finding is challenged.</p>
-<p>Detection mostly happens at review rather than in real time, which is why an account can trade for months before a finding appears. The <a href="/blog/how-challenge-passing-services-work.html">explanation of how passing services operate</a> covers the distinction between a service that trades an account under an assigned arrangement and a copier that duplicates an external decision.</p>
+<p>Detection mostly happens at review rather than in real time, which is why an account can trade for months before a finding appears. The <a href="/blog/passing-prop-firm-services.html">explanation of how passing services operate</a> covers the distinction between a service that trades an account under an assigned arrangement and a copier that duplicates an external decision.</p>
 
 <h2 id="ea">A copier is not an EA</h2>
 <p>The two are governed by different clauses and traders routinely defend one using the other. An expert advisor executes a strategy written in code on the account itself; a copier transmits an already-decided trade from one place to another. A firm that permits EAs has not thereby permitted copy trading, and a firm that permits a copier across your own accounts has not permitted an EA under the same clause.</p>
 <p>The EA boundary is about whether the automation executes the trader's own logic. Most firms allow that and prohibit automation that reacts to latency, exploits pricing errors, or is shared between unrelated accounts. The copy-trading boundary is about whether the decision was made by the account holder. Both questions can be answered separately for the same piece of software.</p>
-<p>A trader using a tool that does both — a strategy that runs on a master and copies to a prop account — should disclose the whole arrangement rather than describing it as an EA. The disclosure is judged on substance, and a partial description at onboarding is worse than no description, because it reads as intent. The <a href="/blog/can-you-pass-ftmo-challenge-with-ea.html">EA rules</a> cover the automation side in detail.</p>
+<p>A trader using a tool that does both — a strategy that runs on a master and copies to a prop account — should disclose the whole arrangement rather than describing it as an EA. The disclosure is judged on substance, and a partial description at onboarding is worse than no description, because it reads as intent. The <a href="/blog/ftmo-challenge-passing.html">EA rules</a> cover the automation side in detail.</p>
 
 <h2 id="outcome">What happens when it is found</h2>
 <p>The range of outcomes runs from a request to stop to a permanent ban, and the position on that range depends on which arrangement was found and whether it was disclosed. An undisclosed copier across your own accounts is usually treated as a breach of the disclosure clause and resolved by stopping. A third-party signal feed is usually treated as prohibited practice, with the payout cancelled and the account closed.</p>
@@ -172,11 +172,11 @@ priority: 0.7
     <h2>Related reading</h2>
     <ul class="link-list">
       <li><a href="/blog/account-sharing-prop-firm-rules.html">Account sharing rules</a></li>
-      <li><a href="/blog/multiple-accounts-one-prop-firm.html">Multiple accounts at one firm</a></li>
-      <li><a href="/blog/can-you-pass-ftmo-challenge-with-ea.html">Passing with an EA</a></li>
-      <li><a href="/blog/how-challenge-passing-services-work.html">How passing services work</a></li>
-      <li><a href="/blog/do-prop-firms-allow-hedging.html">Hedging rules</a></li>
-      <li><a href="/blog/martingale-prop-firm-rules.html">Martingale rules</a></li>
+      <li><a href="/blog/how-to-get-multiple-funded-accounts.html">Multiple accounts at one firm</a></li>
+      <li><a href="/blog/ftmo-challenge-passing.html">Passing with an EA</a></li>
+      <li><a href="/blog/passing-prop-firm-services.html">How passing services work</a></li>
+      <li><a href="/blog/prop-firm-challenge-rules-explained.html">Hedging rules</a></li>
+      <li><a href="/blog/prop-firm-challenge-rules-explained.html">Martingale rules</a></li>
       <li><a href="/blog/myfxbook-verified-passing.html">Verified results</a></li>
       <li><a href="/blog/ftmo-payout-denied.html">When a payout is refused</a></li>
       <li><a href="/prop-firm-rules-matrix.html">Prop firm rules matrix</a></li>

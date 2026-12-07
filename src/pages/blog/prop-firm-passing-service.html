@@ -9,11 +9,9 @@ crumb: Propfirm Passing Service
 section: Services
 sectionUrl: /blog/
 date: 2026-10-19
-updated: 2026-10-28
+updated: 2026-12-07
 priority: 0.7
 schemaService: true
-noindex: true
-redirect: /
 ---
 <section class="page-head">
   <div class="wrap narrow">
@@ -60,7 +58,7 @@ redirect: /
 </div>
 
 <div class="callout">
-  <p><strong>Check the evidence, not the sales copy.</strong> Client certificates, with names redacted and dates intact, are on the <a href="/passed-challenges.html">passed challenges page</a>. What four rival services charge for the same $100k pass is in the <a href="/blog/prop-firm-passing-service-cost.html">dated price table</a>, and the attempts that went wrong are on the <a href="/reviews/prop-firm-passing-service-reviews.html">client reviews page</a>. If you would rather judge the process first, the <a href="/demo.html">free 7-day demo trial</a> trades a broker demo account while you watch.</p>
+  <p><strong>Check the evidence, not the sales copy.</strong> Client certificates, with names redacted and dates intact, are on the <a href="/passed-challenges.html">passed challenges page</a>. What four rival services charge for the same $100k pass is in the <a href="/blog/passing-prop-firm-services.html">dated price table</a>, and the attempts that went wrong are on the <a href="/reviews/prop-firm-passing-service-reviews.html">client reviews page</a>. If you would rather judge the process first, the <a href="/demo.html">free 7-day demo trial</a> trades a broker demo account while you watch.</p>
 </div>
 
 <h2 id="product">The product in one paragraph</h2>
@@ -70,6 +68,10 @@ redirect: /
 
 <h2 id="workflow">The workflow, stage by stage</h2>
 <p>The sequence below is what a professional arrangement looks like. Timings are typical rather than fixed, and they assume a firm that permits the arrangement and an evaluation with a standard profit target.</p>
+<figure>
+  <img src="/assets/img/psp-workflow-timeline.svg" alt="Eight stages of a passing service from terms check and quote through account issue, rule audit, risk plan, execution and pass to handover, with typical timing for each" width="1000" height="480" loading="lazy">
+  <figcaption>The first two stages happen before any money moves; the last one is the only stage that decides what you own afterwards.</figcaption>
+</figure>
 <div class="table-scroll">
   <table>
     <thead>
@@ -88,9 +90,14 @@ redirect: /
   </table>
 </div>
 <p>Two stages in that table carry most of the risk. Stage one decides whether the arrangement is legal under the firm's terms, and stage seven decides what you actually own at the end. A provider that handles both explicitly is behaving like a professional. A provider that treats the terms check as a formality and the handover as an afterthought has inverted the priorities.</p>
+<p>The calendar is a consequence of the firm's rules rather than of the provider's speed, which is a useful test when a quote arrives with a date on it. A firm with an eight-day minimum and an eight percent target cannot be finished in five sessions however well the account is traded, so a provider promising five days has either misread the day rule or intends to breach it. Asking which rule sets the floor on the timeline takes one message and tells you whether the audit in stage four was actually performed.</p>
 
 <h2 id="audit">What the rule audit checks</h2>
 <p>Prop firm rulebooks are short documents with long consequences. The audit exists so the attempt is planned against the actual numbers rather than the marketing summary, and it should cover every item below.</p>
+<figure>
+  <img src="/assets/img/psp-audit-split.svg" alt="The rule audit split into one gate rule, the third-party trading clause, and nine planning rules covering target, loss limits, trailing behaviour, consistency, days, news, weekend holding and lot caps" width="960" height="520" loading="lazy">
+  <figcaption>One rule is a gate and nine are planning inputs. Mixing the two categories is how a provider ends up planning an attempt that was never permitted.</figcaption>
+</figure>
 <div class="table-scroll">
   <table>
     <thead>
@@ -111,6 +118,7 @@ redirect: /
   </table>
 </div>
 <p>The last row is the one that decides whether the service route exists. The others decide how it is executed. Together they turn a challenge from a general ambition into a specific set of limits, which is the only form in which a risk plan can be written.</p>
+<p>Read the news, weekend and instrument rows as a group. None of them changes the profit target; all of them change which trades exist, which is why they are the rules most often discovered late. A plan that assumes a position can be carried over a weekend, or held through a central bank decision, is a plan the audit should have rewritten before the first entry rather than after the first breach. The same is true of lot caps: a strategy whose edge lives in position size may not survive a maximum-lot rule, and that is cheaper to discover on the audit day than in week two.</p>
 <div class="callout">
   <p><strong>Save a dated copy of the terms.</strong> Rulebooks change between plan generations, and the version that governed your attempt is the version that matters. A dated copy, plus the checkout confirmation, plus the written terms check, is the complete evidence set if a payout is ever disputed.</p>
 </div>
@@ -119,6 +127,10 @@ redirect: /
 <p>The single most common planning error on an evaluation is expressing risk in dollars instead of as a share of the loss floor. A $50,000 account with a 5% floor has a $2,500 budget; the same account at $100,000 has $5,000. Same percentage, different dollars, and the plan should be expressed as percentages so it transfers between sizes.</p>
 <p>Worked example one — 1% risk per trade on a $50,000 account with a 5% floor. Each trade risks $500, which is 1% of the initial balance and 20% of the entire loss budget. Ten consecutive losses exhausts the floor. The plan therefore needs either a lower risk per trade or a stop condition that halts trading well before the floor is touched.</p>
 <p>Worked example two — 0.5% risk per trade on the same account. Each trade risks $250, which is 10% of the budget and allows twenty consecutive losses before the floor is threatened. The trade-off is speed: at smaller size, reaching an 8% target takes longer, which raises the number of sessions and the exposure to news and weekend rules.</p>
+<figure>
+  <img src="/assets/img/psp-risk-ladder.svg" alt="Horizontal bars showing how many consecutive losses a five percent floor absorbs at one percent, three quarters of a percent, half a percent and a quarter of a percent risk per trade on a fifty thousand dollar account" width="940" height="500" loading="lazy">
+  <figcaption>The safer bar is also the slower one. The choice is not which number is correct in the abstract but which number fits the target and the day count.</figcaption>
+</figure>
 <div class="table-scroll">
   <table>
     <thead>
@@ -133,9 +145,14 @@ redirect: /
   </table>
 </div>
 <p>The plan also needs a stop condition — the point at which the attempt is abandoned rather than continued. A common rule is to stop when the account has lost 60% of the floor, because an account that is 3% down on a 5% floor cannot recover without taking risk that would breach. Ending an attempt deliberately at that point preserves the option to reset on your own terms rather than the firm's.</p>
+<p>The figure makes the trade-off visible. A 0.25% risk unit survives forty consecutive losses and will not reach an eight percent target inside a typical three-week window without an unusual run of winners. A 1% unit reaches the target quickly and is one ordinary losing streak away from the floor. Between them sits the range where most evaluations are actually traded, and the number chosen inside that range should come from the firm's minimum-day rule and news calendar as much as from the trader's temperament.</p>
 
 <h2 id="access">Who holds what, and when</h2>
 <p>Access is where most of the practical risk sits, and it is worth writing down explicitly before anything is handed over.</p>
+<figure>
+  <img src="/assets/img/psp-handover-checklist.svg" alt="Five-part handover checklist at the pass: access ends, the funded login reaches the client, payout details are set by the client, the funded terms are re-read and the evidence set is filed" width="960" height="480" loading="lazy">
+  <figcaption>Each item is a document or a test, not an assurance. The whole handover should take one exchange, not one week.</figcaption>
+</figure>
 <div class="table-scroll">
   <table>
     <thead>
@@ -153,6 +170,7 @@ redirect: /
 </div>
 <p>Three details in that table are non-negotiable. The account must be in your name, the email on the account must be yours so that firm notifications reach you directly, and the provider must lose access when the evaluation ends. A provider that keeps the funded login has retained control of your money, whatever the contract says.</p>
 <p>On the security side, prefer temporary or limited credentials over a shared personal password, and change everything at handover. If the firm supports read-only or investor access for monitoring, use it rather than handing over your own account credentials. If it does not, at minimum use a password that exists for that account alone.</p>
+<p>The checklist is deliberately short because every item can be verified rather than believed. Access ending is confirmed by a credential that no longer works. The login reaching you is confirmed by logging in yourself, on your own machine, before the provider signs off. Payout details are confirmed by you entering them. The funded terms are confirmed by reading them on the day, because a funded rulebook that changed after the evaluation was passed is a real category and not a hypothetical one.</p>
 
 <h2 id="firms">The third-party trading clause</h2>
 <p>This is the threshold question and the one most often glossed over in marketing. Firms differ enormously: some explicitly prohibit third-party or assisted trading, some prohibit account sharing while remaining silent on assistance, and some permit it outright. Enforcement is inconsistent between firms and sometimes between cohorts at the same firm, but the consequence when it is enforced tends to be the same: the account is closed and the payout is refused. The wording that decides it, and what a firm can actually void at the review, is set out in <a href="https://elitepropx.blogspot.com/2026/11/the-third-party-trading-clause-what.html">this note on the third-party trading clause</a>.</p>
@@ -233,6 +251,10 @@ redirect: /
 
 <h2 id="archetypes">Three firm archetypes, and how the plan changes</h2>
 <p>Rulebooks read as though they were written to a template, but the planning implications diverge sharply. Grouping firms into archetypes is useful because the risk plan that works for one is close to a different product for another.</p>
+<figure>
+  <img src="/assets/img/psp-archetypes.svg" alt="Three equity curves against their floors: a static floor that never moves, a trailing floor that rises with the account peak, and a payout consistency case with one oversized day" width="1000" height="540" loading="lazy">
+  <figcaption>Same trading, three mechanics. On the trailing rulebook the account is further from its floor than the balance suggests.</figcaption>
+</figure>
 <div class="table-scroll">
   <table>
     <thead>
@@ -247,12 +269,17 @@ redirect: /
 </div>
 <p>The trailing archetype is the one that most often catches out a plan borrowed from elsewhere. A strategy that risks 1% per trade and holds winners through a retrace looks reasonable on a static floor and is genuinely dangerous on a trailing one, because the floor follows the unrealised peak. The same trades that produce the profit are the trades that raise the floor, so an open winner is simultaneously the best and the riskiest position in the account.</p>
 <p>The consistency archetype is the one most often misunderstood. Traders treat it as a payout formality until the first withdrawal is refused because one day produced 40% of the total profit. Under a typical rule that caps the best day at a share of total profit, the remedy is not fewer good days — it is more ordinary ones, which means lengthening the evaluation deliberately rather than passing it as fast as possible. That is a counterintuitive instruction, and it is exactly the kind of thing a rule audit is supposed to surface before the first trade rather than after the pass.</p>
+<p>The three curves above are one good trading record reduced to three different mechanics. The static curve and the trailing curve reach the same balance, but on the trailing rulebook the floor has climbed with them, so the distance still available is much smaller than the balance implies. The consistency case shows the other trap: an ordinary sequence of winning days that includes one large one, which passes the target and fails the payout test months later. A provider that runs one plan across all three is not planning, it is repeating.</p>
 <div class="callout">
   <p><strong>Ask which archetype your firm is.</strong> The answer determines risk per trade, hold time, session choice and pace. A provider that prices one plan for every firm is implicitly assuming the rulebooks are interchangeable. They are not.</p>
 </div>
 
 <h2 id="failure-modes">How assisted attempts fail anyway</h2>
 <p>Because the process removes the emotional failure modes, the remaining causes of failure are structural. Knowing them in advance is most of the defence.</p>
+<figure>
+  <img src="/assets/img/psp-failure-modes.svg" alt="Two columns of failure modes: emotional failures removed by the process, and structural failures still to be planned, including a trailing floor, a daily cap, payout consistency, minimum days and access problems" width="980" height="520" loading="lazy">
+  <figcaption>The left column is psychology and the right is arithmetic. Only the second column can end an otherwise disciplined attempt.</figcaption>
+</figure>
 <div class="table-scroll">
   <table>
     <thead>
@@ -269,12 +296,13 @@ redirect: /
   </table>
 </div>
 <p>Notice that none of these are trading-skill failures. They are planning and administrative failures, which is the category a service is genuinely good at removing, and the reason the fee buys something real even though it cannot buy a result. A skilled trader loses evaluations to a trailing floor and a payout consistency rule as readily as an unskilled one does; the difference is that the skilled trader had the option of reading the rules first.</p>
+<p>The split in the figure is the argument for hiring the work done, and also its limit. Everything on the left is a behaviour that a written plan and someone else's discipline remove cheaply. Everything on the right is arithmetic — the floor, the cap, the day count and the payout share — which requires reading and planning rather than nerve. A service that removes only the left column is worth less than its fee, because the left column is the part most traders can fix themselves with a rule and a week of practice.</p>
 
 <h2 id="not-for">When a passing service is the wrong choice</h2>
 <p>There are four clear cases, and it is worth stating them plainly rather than leaving them implied.</p>
 <p><strong>Your firm prohibits the arrangement.</strong> Nothing else on this page applies. The consequence is a closed account and a refused payout, and the fee does not begin to cover that.</p>
 <p><strong>You want to learn the rulebook.</strong> The rule knowledge is the asset that survives the funded account. Buying a pass skips the part of the process that makes the funded account survivable, which is why some traders pass and then lose the account inside a month.</p>
-<p><strong>You already have a tested method and a high pass probability.</strong> Above roughly a 70% chance of passing first time, self-trading is cheaper on expected cost. The arithmetic is set out in the <a href="/blog/prop-firm-passing-service-cost.html">cost breakdown</a>.</p>
+<p><strong>You already have a tested method and a high pass probability.</strong> Above roughly a 70% chance of passing first time, self-trading is cheaper on expected cost. The arithmetic is set out in the <a href="/blog/passing-prop-firm-services.html">cost breakdown</a>.</p>
 <p><strong>Your bottleneck is money, not time.</strong> If the fee is capital you need elsewhere, the correct decision is to trade a smaller account or a demo until it is not. No version of the expected-value calculation makes an unaffordable fee affordable.</p>
 <p>Inside the remaining case — a trader with limited hours, a firm that permits assistance, and no interest in managing the evaluation personally — the arrangement is a straightforward trade of money for time, and it usually works out cheaper than the expected cost of repeated attempts. That is a narrow but genuine set of circumstances, and being precise about which side of the line you are on is the whole decision.</p>
 </section>
@@ -325,7 +353,7 @@ redirect: /
   <div class="wrap narrow">
     <h2>Related reading</h2>
     <ul class="link-list">
-      <li><a href="/blog/prop-firm-passing-service-cost.html">What a passing service costs, and what it competes against</a></li>
+      <li><a href="/blog/passing-prop-firm-services.html">What a passing service costs, and what it competes against</a></li>
       <li><a href="/blog/cheapest-prop-firm-passing-service.html">The cheapest passing service, and when cheap turns expensive</a></li>
       <li><a href="/prop-firm-rules-matrix.html">Prop firm rules matrix</a></li>
       <li><a href="/blog/prop-firm-scams-to-avoid.html">Prop firm scams to avoid</a></li>

@@ -98,7 +98,7 @@ priority: 0.7
 <p>The daily loss limit is a funded-account rule and it is measured against the day's starting balance, not against the trailing floor. On a $50,000 PA account with a $1,100 daily figure, the session ends when equity reaches $1,100 below where the day opened, regardless of how much room sits above the floor.</p>
 <p>That measurement point is what makes the daily rule independent of the trailing one. A day that opens at $54,000 carries a daily line at $52,900 and a floor at $51,500. The daily line is the nearer of the two by $1,400, so it binds first even though the account is comfortably profitable. A trader watching only the floor will be surprised by a daily breach on an account that never approached the threshold.</p>
 <p>The reset is to the next session's opening balance, so the rule is a per-day budget rather than a cumulative one. Two losing days in a row draw on two separate budgets and neither carries into the next. What does carry is the floor: the second day starts from a lower balance with the same floor beneath it, so the two rules interact at the point where a losing streak has eaten the cushion.</p>
-<p>Futures sessions have a defined open, and the measurement usually keys to the firm's session boundary rather than to midnight in the trader's timezone. Confirm the boundary before trading an overnight product, because a position held across it is measured against a different starting balance than the trader expects. The <a href="/blog/apex-trader-funding-weekend-holding.html">weekend holding rules</a> cover the same boundary from the holding side.</p>
+<p>Futures sessions have a defined open, and the measurement usually keys to the firm's session boundary rather than to midnight in the trader's timezone. Confirm the boundary before trading an overnight product, because a position held across it is measured against a different starting balance than the trader expects. The <a href="/blog/prop-firm-weekend-holding-rules.html">weekend holding rules</a> cover the same boundary from the holding side.</p>
 
 <h2 id="room">Room at each account size</h2>
 <p>Converting the drawdown into dollars and then into points is the calculation that keeps an account open. The percentage is constant across sizes; the dollars and the points are not.</p>
@@ -118,7 +118,7 @@ priority: 0.7
   </table>
 </div>
 <p>The point figures assume MNQ at $2 per point and a clean threshold with no lock applied. Once the $100 lock is in place the room is the distance from the starting balance to the current one, which on a $100,000 account that has reached $104,000 is $4,000 — more than the original $5,000 allowance would suggest at first glance, but less than the peak-to-floor figure during the trailing phase.</p>
-<p>Read the six-contract column against a normal session range. On a $25,000 account, six contracts leave 104 points of room, and a Nasdaq opening hour routinely travels more than that. The account is not being failed by a bad read; it is being failed by a size that leaves less room than the market's ordinary noise. The <a href="/blog/apex-account-sizes-explained.html">account size guide</a> covers which size fits which method.</p>
+<p>Read the six-contract column against a normal session range. On a $25,000 account, six contracts leave 104 points of room, and a Nasdaq opening hour routinely travels more than that. The account is not being failed by a bad read; it is being failed by a size that leaves less room than the market's ordinary noise. The <a href="/blog/apex-trader-funding-complete-guide.html">account size guide</a> covers which size fits which method.</p>
 
 <h2 id="contracts">What size does to the room</h2>
 <p>Room per contract is the threshold divided by the contract count, and it falls in exact proportion. Doubling size halves the room, which sounds obvious and is routinely ignored because the dollar threshold feels large.</p>
@@ -129,7 +129,7 @@ priority: 0.7
 <h2 id="breach">What actually ends an account</h2>
 <p>Three events close an Apex account: equity reaching the threshold, equity reaching the daily line on a funded account, and holding more contracts than the plan permits at any moment. The third is the one traders underestimate, because it is a count rather than a loss.</p>
 <p>The contract rule applies to open positions, including hedged ones. Two opposite positions on the same instrument can count as two contracts against the limit, and a bracket order that adds to a position after a partial fill can momentarily exceed it. The check is on the maximum simultaneously open, not on the number of trades.</p>
-<p>News and event rules sit outside the drawdown arithmetic but breach the account the same way. Firms that restrict trading around scheduled releases usually define a window in minutes either side of the release, and a position opened inside it is a violation regardless of whether it made money. The <a href="/blog/topstep-news-trading-rules.html">news rule comparison</a> sets out how the windows differ between firms, and the <a href="/prop-firm-rules-matrix.html">rules matrix</a> lists which firms apply one.</p>
+<p>News and event rules sit outside the drawdown arithmetic but breach the account the same way. Firms that restrict trading around scheduled releases usually define a window in minutes either side of the release, and a position opened inside it is a violation regardless of whether it made money. The <a href="/blog/prop-firm-news-trading-rules.html">news rule comparison</a> sets out how the windows differ between firms, and the <a href="/prop-firm-rules-matrix.html">rules matrix</a> lists which firms apply one.</p>
 <p>Withdrawals and payouts do not lower the floor. A trader who takes profit out has a smaller balance and the same floor, so the room shrinks by the amount withdrawn. That is a deliberate design: the floor tracks the account's peak, not its current equity, and a payout is a decision to accept less room in exchange for cash.</p>
 
 <h2 id="stages">Evaluation against PA</h2>
@@ -178,7 +178,7 @@ priority: 0.7
 <p>After a losing session the arithmetic of recovery changes, because the room has shrunk while the floor has stayed put. A $50,000 account that drops to $48,600 has $1,100 of room, not $2,500, and the size that was safe at the start is now more than twice as large relative to what remains.</p>
 <p>The temptation is to restore the balance at the old size, which requires the account to make back the loss while carrying the same risk. The arithmetic says the opposite: at $1,100 of room, five MNQ contracts leave 110 points, which is less than a normal hour's range, while one contract leaves 550 points, which is a workable session. Recovery is a size decision before it is a trade decision.</p>
 <p>There is also a hard limit worth computing in advance. If the account can only absorb three more normal stops before the floor, the recovery plan must produce a win inside those three trades or accept that the account is finished. Writing that number down converts a vague sense of pressure into a deadline, and it usually produces a smaller size and a tighter selection rather than a larger one.</p>
-<p>The alternative to recovery is a reset, which is a purchase rather than a trade. On a trailing account the two should be compared honestly: the expected number of trades needed to recover from $1,100 of room is often higher than the cost of a fresh attempt, and the fresh attempt starts with full room and no damaged psychology. The <a href="/blog/apex-trader-funding-reset-policy.html">reset policy</a> sets out what that option costs.</p>
+<p>The alternative to recovery is a reset, which is a purchase rather than a trade. On a trailing account the two should be compared honestly: the expected number of trades needed to recover from $1,100 of room is often higher than the cost of a fresh attempt, and the fresh attempt starts with full room and no damaged psychology. The <a href="/blog/apex-trader-funding-complete-guide.html">reset policy</a> sets out what that option costs.</p>
 
 <section class="section tight">
   <div class="wrap narrow">
@@ -216,11 +216,11 @@ priority: 0.7
     <ul class="link-list">
       <li><a href="/prop-firms/apex.html">Apex rules in cash: thresholds, daily limit, 50% at payout</a></li>
       <li><a href="/blog/apex-trailing-drawdown-math.html">Trailing drawdown, session by session</a></li>
-      <li><a href="/blog/apex-evaluation-rules-2026.html">Apex evaluation rules 2026</a></li>
-      <li><a href="/blog/apex-account-sizes-explained.html">Apex account sizes</a></li>
+      <li><a href="/blog/apex-trader-funding-complete-guide.html">Apex evaluation rules 2026</a></li>
+      <li><a href="/blog/apex-trader-funding-complete-guide.html">Apex account sizes</a></li>
       <li><a href="/blog/apex-trader-funding-evaluation.html">The Apex evaluation, reviewed</a></li>
-      <li><a href="/blog/apex-payout-denied.html">Apex payout refusals</a></li>
-      <li><a href="/blog/prop-firm-trailing-drawdown-vs-static-drawdown-explained.html">Trailing against static drawdown</a></li>
+      <li><a href="/blog/funded-account-payout-process.html">Apex payout refusals</a></li>
+      <li><a href="/blog/apex-trailing-drawdown-math.html">Trailing against static drawdown</a></li>
       <li><a href="/blog/how-much-is-one-micro-nq-point-worth.html">What an MNQ point is worth</a></li>
       <li><a href="/tools/position-size-calculator.html">Position size calculator</a></li>
       <li><a href="/prop-firm-rules-matrix.html">Prop firm rules matrix</a></li>

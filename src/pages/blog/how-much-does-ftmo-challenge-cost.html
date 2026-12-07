@@ -97,7 +97,7 @@ priority: 0.7
 <h2 id="retry">Retries and resets</h2>
 <p>The retry policy is worth more than any discount. FTMO's terms have historically included a free or discounted retry after a failed attempt that did not breach the loss limits, and a paid reset for attempts that did. Those two paths produce very different expected costs, and the difference is a matter of rules rather than of skill.</p>
 <p>A free retry after a clean failure halves the cost of a two-attempt path. A paid reset does not, and a reset purchased at full price makes the second attempt as expensive as the first. Before paying, read which case applies to the way the account is likely to fail: an account that breaches a daily limit is in the paid branch, and an account that simply runs out of time or finishes short is in the other.</p>
-<p>This is the reason a slow, low-variance approach is cheaper than it looks on a pricing page. It fails fewer times, and the failures it does produce are the kind that qualify for the cheap path back in. A high-variance method that breaches a limit is not only more likely to fail; each failure is more expensive to repeat. The <a href="/blog/ftmo-pass-rate-2026.html">pass rate data</a> is the input that turns this into a number.</p>
+<p>This is the reason a slow, low-variance approach is cheaper than it looks on a pricing page. It fails fewer times, and the failures it does produce are the kind that qualify for the cheap path back in. A high-variance method that breaches a limit is not only more likely to fail; each failure is more expensive to repeat. The <a href="/blog/ftmo-review.html">pass rate data</a> is the input that turns this into a number.</p>
 <p>Free trials are the third path and the cheapest of all. FTMO offers a trial that replicates the evaluation's conditions without a fee, and using it once before paying converts an unknown probability into a measured one. A trader who fails the trial twice has learned something worth more than the fee they have not yet spent.</p>
 
 <h2 id="budget">A three-attempt budget</h2>
@@ -133,7 +133,7 @@ priority: 0.7
   </table>
 </div>
 <p>The last line is the one that changes decisions. A fee of $540 looks small next to four weeks in which a funded account could have paid out $4,000, and that comparison is the whole argument for paying more for a higher pass probability or for a flat fee that removes the attempt count.</p>
-<p>Fill the worksheet before buying, and keep it for the next attempt. Two attempts' worth of honest line items is usually enough to show which cost is dominating, and it is rarely the one the trader expected. The <a href="/blog/cost-of-failed-challenges.html">cost of failed challenges</a> works the same budget from the failure side.</p>
+<p>Fill the worksheet before buying, and keep it for the next attempt. Two attempts' worth of honest line items is usually enough to show which cost is dominating, and it is rarely the one the trader expected. The <a href="/blog/passing-prop-firm-services.html">cost of failed challenges</a> works the same budget from the failure side.</p>
 
 <h2 id="reduce">Cutting cost without cutting size</h2>
 <p>Four levers lower the all-in cost without touching the account size. Use the trial first, so the first paid attempt is informed. Read the retry rules before failing rather than after. Trade the historically cheaper times of year, when firms run promotions on the larger sizes. And prepare the payout conditions in advance so the first request is not refused for a consistency reason that cost nothing to plan around.</p>
@@ -146,7 +146,7 @@ priority: 0.7
 <p>For a buyer in the UAE the arithmetic is unusually simple, because the dirham is pegged at about 3.6725 to the dollar: a $540 fee is roughly AED 1,983 before any processor spread, and the dirham figure moves only when FTMO changes its price, not when the currency market does. A euro-denominated checkout is the messy case, because the dirham amount then crosses two conversions and drifts with the euro-dollar rate.</p>
 <p>The second is value added tax. Where a firm is registered for VAT and the trader is in a jurisdiction that applies it, the tax is added to the fee at checkout. That is a legal requirement rather than a firm's choice, and it is not refundable when an attempt fails. It can turn an advertised $540 into a materially larger number, and it is worth checking before comparing two firms whose headline prices look similar.</p>
 <p>The third is the payment rail. Card payments are instant and often carry a small processing charge; bank transfers can be cheaper in percentage terms but slower and may attract correspondent fees at both ends; crypto is sometimes cheapest and sometimes not, depending on the network at the time. The choice matters most when the fee is being paid repeatedly, which is exactly the multi-attempt case.</p>
-<p>Keep the payment method consistent across attempts. A firm that sees the same card and the same name across a sequence of attempts has a clean payment history, and a clean history makes the payout verification simpler, because the name and the rail are already established. The <a href="/blog/how-to-withdraw-funded-account.html">withdrawal mechanics</a> are the mirror image of the same process.</p>
+<p>Keep the payment method consistent across attempts. A firm that sees the same card and the same name across a sequence of attempts has a clean payment history, and a clean history makes the payout verification simpler, because the name and the rail are already established. The <a href="/blog/funded-account-payout-process.html">withdrawal mechanics</a> are the mirror image of the same process.</p>
 
 <h2 id="others">How the fee compares across firms</h2>
 <p>Firms do not price the same product, so comparing headline fees directly is misleading. Three structures dominate, and each makes the cost land in a different place.</p>
@@ -170,7 +170,7 @@ priority: 0.7
 <p>The fee is repaid by the profit split, and the number of payouts needed to clear it is a simple division. Take a $540 fee on a $100,000 account with a 90% split and a first payout of $2,000. The trader's share is $1,800, so the fee is repaid in a third of one payout.</p>
 <p>That framing is useful because it turns the fee into a threshold for the funded stage rather than a cost of entry. A trader who has spent $1,620 across three attempts needs $1,800 of their own split to be whole, which is one moderately good payout. The fee is not the risk; the risk is never reaching the funded stage at all, and that risk is a function of attempts rather than of price.</p>
 <p>The division also exposes a trap in the small account sizes. A $10,000 account at a 90% split needs $1,200 of trading profit to repay a $1,080 three-attempt bill, and a $10,000 account producing $1,200 of profit is a 12% return on the account before any payout conditions are applied. The same bill on a $100,000 account is 1.2%. Small accounts are expensive not because the fee is large but because the capital that has to repay it is small.</p>
-<p>That is the argument for concentrating on one larger account rather than spreading the same budget across several small ones. The fee per $1,000 funded falls, the profit needed to repay it falls as a percentage, and the contract limits leave room to trade the method rather than to scrape under them. The <a href="/blog/prop-firm-account-size-guide.html">account size guide</a> works the same question from the trading side.</p>
+<p>That is the argument for concentrating on one larger account rather than spreading the same budget across several small ones. The fee per $1,000 funded falls, the profit needed to repay it falls as a percentage, and the contract limits leave room to trade the method rather than to scrape under them. The <a href="/blog/lot-size-for-100k-prop-firm-account.html">account size guide</a> works the same question from the trading side.</p>
 
 <section class="section tight">
   <div class="wrap narrow">
@@ -208,10 +208,10 @@ priority: 0.7
     <ul class="link-list">
       <li><a href="/blog/ftmo-challenge-passing.html">Passing the FTMO Challenge</a></li>
       <li><a href="/blog/ftmo-challenge-rules-2026.html">FTMO's rule numbers</a></li>
-      <li><a href="/blog/ftmo-pass-rate-2026.html">FTMO pass rate 2026</a></li>
-      <li><a href="/blog/ftmo-profit-split-explained.html">The FTMO profit split</a></li>
-      <li><a href="/blog/cost-of-failed-challenges.html">What failed challenges cost</a></li>
-      <li><a href="/blog/cheapest-prop-firm-challenge-2026.html">Cheapest challenges 2026</a></li>
+      <li><a href="/blog/ftmo-review.html">FTMO pass rate 2026</a></li>
+      <li><a href="/blog/ftmo-review.html">The FTMO profit split</a></li>
+      <li><a href="/blog/passing-prop-firm-services.html">What failed challenges cost</a></li>
+      <li><a href="/blog/cheapest-prop-firm-challenges.html">Cheapest challenges 2026</a></li>
       <li><a href="/blog/challenge-fees-vs-passing-service.html">Fees against a passing service</a></li>
       <li><a href="/blog/prop-firm-consistency-rule-explained.html">The consistency ratio</a></li>
       <li><a href="/services/passing-prop-firm-services.html">What the service covers</a></li>

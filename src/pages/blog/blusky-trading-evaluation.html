@@ -1,6 +1,6 @@
 ---
 title: "BluSky Trading Evaluation Passed for You, Flat $220"
-desc: "We pass your BluSky prop firm evaluation for a flat $220 at any size: the EOD trailing minimum balance, the 34% consistency cap measured against your target, and the Buffer Zone handover."
+desc: "We pass your BluSky prop firm evaluation for a flat $220: the EOD trailing minimum balance, the 34% consistency cap and the Buffer Zone handover."
 path: /blog/blusky-trading-evaluation.html
 type: article
 h1: "We pass your BluSky prop firm evaluation for a flat $220"
@@ -97,7 +97,7 @@ schemaService: true
       </table>
     </div>
     <figure>
-      <img src="/assets/img/daily-drawdown.svg" alt="Diagram showing a BluSky minimum balance trailing upward with each new end-of-day high while the distance from the floor stays fixed" width="940" height="500" loading="lazy">
+      <img src="/assets/img/daily-drawdown.svg" alt="Diagram showing a BluSky minimum balance trailing upward with each new end-of-day high while the distance from the floor stays fixed" width="1000" height="540" loading="lazy">
       <figcaption>The trail is constant in dollars and shrinking in room: every new close at a high lifts the floor by the same amount.</figcaption>
     </figure>
     <p>Two things follow, and they pull in opposite directions.</p>
@@ -138,7 +138,7 @@ schemaService: true
     <p>Without a daily stop, a session's damage is bounded only by the trailing floor. That means the natural behaviour — hold a losing position and wait for it to come back — is not punished until it is catastrophic. At a firm with a 3% daily limit the punishment arrives early and cheaply. Here it arrives once, at the floor, and it ends the attempt. The absence of a rule makes the account more dependent on a self-imposed one.</p>
     <p>So the plan imposes a session budget that BluSky does not: a fixed dollar loss per day, set as a fraction of the room to the floor, and a hard stop when it is spent. On a 50K Propel with $2,000 of room, a $250 unit allows eight losses; on the 150K Static with $1,000 of room and a $3,000 target, the same logic produces a much smaller unit because the room is smaller. The number is not chosen from the target. It is chosen from the floor.</p>
     <figure>
-      <img src="/assets/img/risk-budget.svg" alt="Chart dividing a BluSky trailing drawdown into a per-trade dollar risk and a per-session loss budget" width="940" height="500" loading="lazy">
+      <img src="/assets/img/risk-budget.svg" alt="Chart dividing a BluSky trailing drawdown into a per-trade dollar risk and a per-session loss budget" width="940" height="520" loading="lazy">
       <figcaption>A firm with no daily limit needs a plan that supplies one. The budget comes from the floor, never from the target.</figcaption>
     </figure>
     <p>There is a second effect, and it is the one that catches disciplined traders. Because there is no daily limit, there is no automatic brake on a bad day, and bad days cluster. Three consecutive losses inside one session is not unusual for any method; at a firm with a daily stop it ends the day, and here it does not. The session budget exists to convert that cluster into a stop rather than into a fourth, larger position.</p>
@@ -159,7 +159,7 @@ schemaService: true
         </tbody>
       </table>
     </div>
-    <p>The last row is the useful one. On a $3,000 target with a $2,000 trail, a single ES contract with a 15-tick stop already risks 9% of the room. There is no sizing that makes a full-size contract conservative at this account size, which is why every worked example on this page uses micros. The <a href="/blog/micro-futures-complete-guide.html">contract sizing guide</a> covers the arithmetic in more detail, including how to allow for slippage and commission before the contract count is fixed.</p>
+    <p>The last row is the useful one. On a $3,000 target with a $2,000 trail, a single ES contract with a 15-tick stop already risks 9% of the room. There is no sizing that makes a full-size contract conservative at this account size, which is why every worked example on this page uses micros. The <a href="/blog/best-micro-futures-for-small-accounts.html">contract sizing guide</a> covers the arithmetic in more detail, including how to allow for slippage and commission before the contract count is fixed.</p>
     <p>Two adjustments belong in the model before the first trade. Slippage: a stop becomes a market order when triggered, and in a fast tape the fill lands beyond the level, so a 15-tick stop on MNQ can cost closer to 18 ticks. Commission: charged per contract per side, so ten contracts is twenty units on a round turn, and on a small account that is a visible fraction of the target. Neither is large enough to change the plan, and together they are large enough to make the difference between eight losses of tolerance and six.</p>
     <p>BluSky also states that it can automatically limit your maximum size if you are trading a single product. That is a safety net, not a strategy: relying on a cap you did not set means your size is decided by the firm's setting rather than by the room to your floor, and the two are not the same number.</p>
     <p>One more sizing consequence comes from the trail itself. Because the floor rises with each new end-of-day high, the room shrinks in the profitable phase of the attempt — exactly when most traders feel most confident. Recalculate the unit each morning from the distance between balance and floor. On a Propel account that has climbed $1,500 above its start, the effective room is $500 plus whatever the floor has not yet absorbed, and a unit calibrated on day one is by then risking three or four times the tolerance the plan intended.</p>
