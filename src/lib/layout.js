@@ -408,8 +408,8 @@ function footer(activePath = '') {
         <li><a href="/services/">All evaluation plans</a></li>
         <li><a href="/">${isHome ? 'Prop firm passing service' : 'Propfirm passing service'}</a></li>
         <li><a href="/">How the service works</a></li>
-        <li><a href="/services/prop-firm-challenge-passing-service.html">What the flat fee covers</a></li>
-        <li><a href="/services/prop-firm-passing-ea.html">Prop firm passing EA</a></li>
+        <li><a href="/services/passing-prop-firm-services.html">What the flat fee covers</a></li>
+        <li><a href="/blog/prop-firm-passing-ea.html">Prop firm passing EA</a></li>
         <li><a href="/demo.html">Free demo trial</a></li>
         <li><a href="/reviews.html">Client reviews</a></li>
         <li><a href="/reviews/prop-firm-passing-service-reviews.html">Service reviews</a></li>
@@ -429,8 +429,8 @@ function footer(activePath = '') {
         <li><a href="/blog/legit-prop-firm-passing-service.html">Is a passing service legit?</a></li>
         <li><a href="/blog/ftmo-challenge-passing.html">FTMO passing</a></li>
         <li><a href="/blog/apex-trader-funding-challenge-passing.html">Apex passing</a></li>
-        <li><a href="/services/apex-trader-funding-evaluation.html">Apex Trader Funding evaluation</a></li>
-        <li><a href="/services/topstep-combine.html">Topstep Combine</a></li>
+        <li><a href="/blog/apex-trader-funding-evaluation.html">Apex Trader Funding evaluation</a></li>
+        <li><a href="/blog/topstep-combine.html">Topstep Combine</a></li>
         <li><a href="/faq.html">FAQ</a></li>
       </ul>
     </div>
