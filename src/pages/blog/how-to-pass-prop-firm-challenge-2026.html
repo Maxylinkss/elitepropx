@@ -67,7 +67,7 @@ generator: content-system
 <p>Those eight steps are the short answer to how to pass propfirm challenge evaluations at most firms, because nearly every failure traces back to one of them: a rule that was never written down, size computed from the wrong number, a target chased on the day the buffer should have been protected, or a payout blocked by a consistency rule nobody read. The rest of this guide turns the steps into a calendar.</p>
 
 <h2 id="changed">What changed in 2026</h2>
-<p>Three changes have made the 2026 challenge different from the one traders learned in earlier years. The first is the plan menu. More firms sell one-step, two-step and instant products under one brand, often with different drawdown styles. A trader who compares brands rather than plans is comparing products that may not be equivalent. The second is conduct scrutiny. Firms have become more careful about third-party trading, account sharing and automated strategies, and reviews can arrive after funding rather than during the evaluation. The third is the payout process. Consistency rules, minimum days and KYC checks are more prominent, and a clean payout history is part of the firm's assessment of a trader.</p>
+<p>Three changes have made the 2026 challenge different from the one traders learned in earlier years. The first is the plan menu. More firms sell one-step, two-step and <a href="/blog/prop-firm-instant-funding.html">instant products</a> under one brand, often with different drawdown styles. A trader who compares brands rather than plans is comparing products that may not be equivalent. The second is conduct scrutiny. Firms have become more careful about third-party trading, <a href="/blog/account-sharing-prop-firm-rules.html">account sharing</a> and automated strategies, and reviews can arrive after funding rather than during the evaluation. The third is the payout process. Consistency rules, minimum days and KYC checks are more prominent, and a clean payout history is part of the firm's assessment of a trader.</p>
 <p>The practical effect is that a fast pass is less valuable than it used to be if it comes with a conduct risk or a payout problem. A trader who finishes in two weeks but triggers a review has not passed in any useful sense. The 2026 plan should optimise for a clean, documented, payable pass, not for the shortest calendar. That is a slower objective, and it is the one the rest of this guide is built around.</p>
 <p>The second effect is that the plan has to be chosen before the calendar is written. A one-step plan with a trailing floor and a two-step plan with a static floor require different schedules, different position sizes and different gates. The calendar is downstream of the plan; a trader who writes the schedule first and reads the terms second will be adjusting it constantly.</p>
 
@@ -103,7 +103,7 @@ generator: content-system
 <h3>The phase structure</h3>
 <p>A one-step plan has one target and one floor. The calendar can be short, but the room may be tighter, which means the weekly progress should be slower in percentage terms. A two-step plan has two targets and two floors, and the calendar needs a boundary week at each phase. The boundary is not a rest week; it is a week of reduced size while the new floor is calculated. A trader who treats the boundary as a fresh start and increases size is taking more risk at the moment the rules are least familiar.</p>
 <h3>The drawdown type</h3>
-<p>A static floor allows a stable risk plan for the whole calendar. A trailing floor requires the risk to shrink as profit accumulates, which means the weekly target should also shrink. A plan that assumes a constant 1% risk on a trailing account will be too large in the second half of the calendar, even if the first half is comfortable. The calendar should include a size review at the midpoint, not just at the phase boundary.</p>
+<p>A static floor allows a stable risk plan for the whole calendar. A <a href="/blog/apex-trailing-drawdown-math.html">trailing floor</a> requires the risk to shrink as profit accumulates, which means the weekly target should also shrink. A plan that assumes a constant 1% risk on a trailing account will be too large in the second half of the calendar, even if the first half is comfortable. The calendar should include a size review at the midpoint, not just at the phase boundary.</p>
 <h3>The account size</h3>
 <p>The account size determines the dollar value of the target and the daily budget. A $50,000 account with a 10% target requires $5,000 of profit; a $200,000 account requires $20,000. The percentage is the same, but the dollar swings are four times larger. The calendar should be written for the account size the trader can actually manage, not the largest size on the firm's page. A trader who is comfortable risking $500 per trade on a $50,000 account may not be comfortable risking $2,000 on a $200,000 account, even though the percentage is identical.</p>
 <p>The order matters because the plan choice constrains the calendar. A trader who wants a ten-week calendar should choose a plan whose minimum days and target fit ten weeks, not choose a fast plan and then try to stretch it. A trader who wants a fast calendar should accept the tighter room and the higher variance that come with it. The calendar and the plan are a pair; choosing one without the other is how traders end up with a schedule that the rulebook cannot support.</p>
@@ -136,11 +136,11 @@ generator: content-system
 <h2 id="gates">The three gates and their numbers</h2>
 <p>Progress is not a feeling; it is three numbers. Check them at the end of every session and at every gate.</p>
 <h3>Gate one: the distance to the floor</h3>
-<p>The distance is the dollars between current equity and the level that ends the account. On a static plan, it is the starting floor minus current equity. On a trailing plan, it is the current floor minus current equity, and the current floor may be higher than the starting floor. The gate is a distance of at least five times the normal risk. If it is fewer than five, reduce size; if it is fewer than three, stop for the day.</p>
+<p>The distance is the dollars between current equity and the level that ends the account. On a static plan, it is the starting floor minus current equity. On a trailing plan, it is the current floor minus current equity, and the current floor may be higher than the starting floor. The gate is a distance of at least five times the normal risk. The <a href="/tools/daily-drawdown-calculator.html">daily drawdown calculator</a> keeps that running figure in front of you. If it is fewer than five, reduce size; if it is fewer than three, stop for the day.</p>
 <h3>Gate two: the target remaining</h3>
-<p>The target remaining is the dollars still required, converted to R at the current risk. It tells you how many normal wins the challenge needs. If the number is more than the sessions available, the plan is behind and the response is not to increase risk; it is to extend the calendar or accept a smaller account. A target that requires a perfect week is a plan that has not accounted for the rules.</p>
+<p>The target remaining is the dollars still required, converted to R at the current risk. It tells you how many normal wins the challenge needs. The <a href="/tools/profit-target-calculator.html">profit target calculator</a> turns it into a daily pace. If the number is more than the sessions available, the plan is behind and the response is not to increase risk; it is to extend the calendar or accept a smaller account. A target that requires a perfect week is a plan that has not accounted for the rules.</p>
 <h3>Gate three: the days used</h3>
-<p>The days used is the number of eligible trading days recorded. It determines whether a fast pass is eligible and whether a phase deadline is close. A trader who reaches the target in three sessions but needs five days has not finished. A trader who has ten days left and 8R of target remaining is behind. The gate is the minimum days satisfied and the deadline not breached.</p>
+<p>The days used is the number of eligible trading days recorded. It determines whether a fast pass is eligible and whether a phase deadline is close. A trader who reaches the target in three sessions but needs five days has not finished. A trader who has ten days left and 8R of target remaining is behind. The gate is the <a href="/blog/prop-firm-minimum-trading-days.html">minimum days</a> satisfied and the deadline not breached.</p>
 <p>The three numbers are related. A larger size improves the target remaining but reduces the distance to the floor. A faster pace improves the days used but increases the risk per session. The gates are a way to see the trade-off before it becomes a breach.</p>
 
 <h2 id="daily">The daily routine</h2>
@@ -148,7 +148,7 @@ generator: content-system
 <ol>
   <li><strong>Update the three numbers.</strong> Distance to the floor, target remaining and days used. Write them on the card.</li>
   <li><strong>Set the daily budget and the per-trade risk.</strong> The budget is the firm's daily limit in dollars; the per-trade risk is a third of it.</li>
-  <li><strong>Check the calendar and the conduct rules.</strong> Is there a news event, a weekend restriction or a phase deadline today? Is the platform ready?</li>
+  <li><strong>Check the calendar and the <a href="/pass-prop-firm-challenge-without-breaking-rules.html">conduct rules</a>.</strong> Is there a news event, a weekend restriction or a phase deadline today? Is the platform ready?</li>
   <li><strong>Write the stop rule.</strong> Two consecutive losses, or 60% of the daily budget, whichever comes first. No new entries after the cut-off time.</li>
 </ol>
 <p>The routine is deliberately short. A long routine is a routine that gets skipped on a busy day, which is exactly when it is needed. The card should fit in a pocket or on a second monitor, and the numbers should be written by hand rather than calculated in the moment. The act of writing is part of the discipline.</p>
@@ -156,7 +156,7 @@ generator: content-system
 <h2 id="ahead">When you are ahead of schedule</h2>
 <p>Being ahead is a risk, not just a success. A trader who reaches 8% of a 10% target in two weeks may feel that the challenge is easy and increase size to finish. That is the moment the trailing floor and the daily limit are most dangerous, because the room may be thinner than it was at the start.</p>
 <h3>The three responses to being ahead</h3>
-<p>First, reduce size by a third for the remainder of the phase. The target is closer; the risk does not need to be as large. Second, check the minimum days and the consistency distribution. A fast finish may be ineligible, and a concentrated profit may block the payout. Third, write down the reason for the good run. If it was a market condition rather than the process, the next week may be different, and the size should reflect that.</p>
+<p>First, reduce size by a third for the remainder of the phase. The target is closer; the risk does not need to be as large. Second, check the minimum days and the <a href="/blog/prop-firm-consistency-rule-guide.html">consistency distribution</a>. A fast finish may be ineligible, and a concentrated profit may block the payout. Third, write down the reason for the good run. If it was a market condition rather than the process, the next week may be different, and the size should reflect that.</p>
 <h3>Why not just finish</h3>
 <p>Because the cost of a breach at 8% is the entire challenge, while the benefit of finishing a week earlier is small. The asymmetry favours patience. A trader who finishes in week six instead of week four has lost two weeks; a trader who breaches at 8% has lost the fee and the time. The expected value of finishing safely is higher than the expected value of finishing fast.</p>
 
@@ -165,7 +165,7 @@ generator: content-system
 <h3>The three responses to being behind</h3>
 <p>First, check whether the plan's calendar is realistic. If the target requires more sessions than the trader has, the plan was wrong, not the trader. Extend the calendar or choose a smaller account. Second, reduce the number of trades per session and focus on the highest-quality setups. The temptation is to take more trades; the better response is to take fewer, better ones. Third, check whether the daily budget is being used efficiently. A trader who is behind because of many small losses may need a different session, not a larger size.</p>
 <h3>When to restart</h3>
-<p>If the distance to the floor is fewer than three times the normal risk, the account is in a fragile state. The correct response may be to stop trading and preserve the account for a reset or a new attempt, rather than to try to recover. A restart costs a fee; a breach at the floor costs the account and the fee. The restart is often the cheaper option, even though it feels like failure.</p>
+<p>If the distance to the floor is fewer than three times the normal risk, the account is in a fragile state. The correct response may be to stop trading and preserve the account for a <a href="/blog/prop-firm-challenge-failure-recovery.html">reset or a new attempt</a>, rather than to try to recover. A restart costs a fee; a breach at the floor costs the account and the fee. The restart is often the cheaper option, even though it feels like failure.</p>
 
 <h2 id="month">A sample 30-day plan</h2>
 <p>The following plan is for a trader with a two-phase evaluation, a 10% total target and five minimum trading days per phase. The figures are illustrative; the structure is the point.</p>
@@ -209,7 +209,7 @@ generator: content-system
   <li><strong>Increasing size after a good week.</strong> The floor may have moved and the room may be thinner. Reduce size near the target.</li>
   <li><strong>Ignoring the consistency distribution.</strong> A single large day can delay the payout even after a clean pass. Plan the distribution.</li>
   <li><strong>Treating the first payout as the finish line.</strong> The funded account has its own rules, and the first payout is the start of a new phase.</li>
-  <li><strong>Using a service without a compliance check.</strong> A cheap fee is not worth a voided account. Ask about the firm's position on third-party trading.</li>
+  <li><strong><a href="/blog/legit-prop-firm-passing-service.html">Using a service</a> without a compliance check.</strong> A cheap fee is not worth a voided account. Ask about the firm's position on third-party trading.</li>
 </ol>
 
 <h2 id="checklist">The final checklist</h2>
@@ -228,7 +228,7 @@ generator: content-system
   <li>The first-payout conditions and KYC requirements are known.</li>
   <li>The decision to use a passing service, if any, includes a compliance check.</li>
 </ol>
-<p>ElitePropX charges a flat <strong>$220</strong> per evaluation for any firm and account size, with retries on rule breaches included and no profit split. The service maps the plan's rules before trading, reports progress session by session, hands the funded account over in the trader's name, and tells you in writing what the firm’s third-party trading clause says before you pay. The flat fee removes the incentive to rush a target, which is the behaviour this calendar is designed to prevent.</p>
+<p>ElitePropX charges a flat <strong>$220</strong> per evaluation for any firm and account size, with retries on rule breaches included and no profit split. The <a href="/services/passing-prop-firm-services.html">service</a> maps the plan's rules before trading, reports progress session by session, hands the funded account over in the trader's name, and tells you in writing what the firm’s third-party trading clause says before you pay. The flat fee removes the incentive to rush a target, which is the behaviour this calendar is designed to prevent.</p>
 
 <h2 id="faq">Frequently asked questions</h2>
 <details class="faq"><summary>How do I pass a prop firm challenge first try?</summary><div class="faq-a"><p>Write the rule map before you pay, size from the daily loss budget, build a 2–3% buffer in phase one, spread profit across several days for the consistency rule, and stop trading once the target is reached. First-try passes fail on process rather than skill: a missed minimum day, one oversized trade, or a consistency breach discovered at payout time.</p></div></details>
@@ -259,17 +259,146 @@ generator: content-system
 
 <section class="section tight">
   <div class="wrap narrow">
-    <h2>Related reading</h2>
+    <h2 id="reading">Related reading</h2>
+    <p>Every page below belongs to the same working system. The calculators produce the three numbers this guide asks you to check. The rulebook pages explain the clauses that decide a pass. The firm guides show how those clauses are set at each firm, the payout pages cover what happens after the target, and the long-form pieces go deeper on the parts that stop most attempts. Start with the section that matches the phase you are in.</p>
+    <h3>The numbers: free calculators</h3>
     <ul class="link-list">
-      <li><a href="/best-prop-firms-2026.html">Best prop firms 2026: twenty firms ranked and scored</a></li>
-      <li><a href="/blog/prop-firm-challenge-rules-explained.html">Challenge rules explained</a></li>
-      <li><a href="/blog/prop-firm-challenge-rules-explained.html">How prop firm rules work in practice</a></li>
-      <li><a href="/blog/prop-firm-challenge-mistakes.html">Challenge mistakes to avoid</a></li>
+      <li><a href="/tools/index.html">Free prop firm calculators and checklists</a></li>
+      <li><a href="/tools/position-size-calculator.html">Position size calculator: lots from risk percent</a></li>
+      <li><a href="/tools/daily-drawdown-calculator.html">Daily drawdown calculator: room left today</a></li>
+      <li><a href="/tools/profit-target-calculator.html">Profit target calculator: days and daily pace</a></li>
+      <li><a href="/tools/maximum-loss-calculator.html">Maximum loss calculator: trailing vs static floor</a></li>
+      <li><a href="/tools/rule-checklist-generator.html">Rule checklist generator: every limit in cash</a></li>
+      <li><a href="/prop-firm-calculator.html">Prop firm calculator: target, drawdown and payout maths</a></li>
+    </ul>
+    <h3>The rulebook, clause by clause</h3>
+    <ul class="link-list">
+      <li><a href="/prop-firm-rules-matrix.html">Rules matrix: targets and drawdown for 20 firms</a></li>
+      <li><a href="/prop-firm-rules/index.html">The eight rules that fail most challenges</a></li>
+      <li><a href="/blog/prop-firm-challenge-rules-explained.html">Challenge rules explained, clause by clause</a></li>
+      <li><a href="/blog/prop-firm-daily-drawdown-explained.html">Daily drawdown: equity vs balance</a></li>
+      <li><a href="/blog/prop-firm-consistency-rule-guide.html">The consistency rule, worked in practice</a></li>
+      <li><a href="/blog/prop-firm-consistency-rule-explained.html">Consistency ratio explained step by step</a></li>
+      <li><a href="/blog/prop-firms-without-consistency-rule.html">Firms without a consistency rule</a></li>
+      <li><a href="/blog/prop-firm-minimum-trading-days.html">Minimum trading days: counting and planning</a></li>
+      <li><a href="/blog/apex-trailing-drawdown-math.html">How a trailing floor actually moves</a></li>
+      <li><a href="/blog/prop-firm-weekend-holding-rules.html">Weekend holding rules and gap risk</a></li>
+      <li><a href="/blog/prop-firm-leverage-explained.html">What leverage does to your risk</a></li>
+    </ul>
+    <h3>Conduct and account rules</h3>
+    <ul class="link-list">
+      <li><a href="/blog/account-sharing-prop-firm-rules.html">Account sharing: who may trade the account</a></li>
+      <li><a href="/blog/prop-firm-copy-trading-rules.html">Copy trading rules across firms</a></li>
+      <li><a href="/blog/prop-firm-ea-automated-trading.html">EAs and automated trading rules</a></li>
+      <li><a href="/pass-prop-firm-challenge-without-breaking-rules.html">Pass without breaking a rule</a></li>
+      <li><a href="/blog/how-to-pass-prop-firm-challenge-without-trading.html">Passing without trading it yourself</a></li>
+      <li><a href="/blog/prop-firm-scams-to-avoid.html">Eight scam patterns that repeat</a></li>
+    </ul>
+    <h3>Firm rulebooks</h3>
+    <ul class="link-list">
+      <li><a href="/prop-firms/index.html">Five firm rulebooks compared in cash</a></li>
+      <li><a href="/prop-firms/ftmo.html">FTMO: two-step targets, drawdown, payouts</a></li>
+      <li><a href="/prop-firms/fundednext.html">FundedNext Stellar: targets and drawdown</a></li>
+      <li><a href="/prop-firms/topstep.html">Topstep: combine rules and payouts</a></li>
+      <li><a href="/prop-firms/the5ers.html">The5ers High Stakes rules</a></li>
+      <li><a href="/prop-firms/apex.html">Apex: drawdown, targets, payouts</a></li>
+    </ul>
+    <h3>Passing guides by firm</h3>
+    <ul class="link-list">
+      <li><a href="/blog/ftmo-challenge-passing.html">FTMO challenge: rules, cost and how to pass</a></li>
+      <li><a href="/blog/how-to-pass-ftmo-challenge.html">How to pass an FTMO challenge, step by step</a></li>
+      <li><a href="/blog/pass-my-ftmo-challenge-for-me.html">Pass my FTMO challenge for me</a></li>
+      <li><a href="/blog/fundednext-challenge-passing.html">FundedNext challenge passing</a></li>
+      <li><a href="/blog/mff-challenge-passing.html">My Funded Futures challenge passing</a></li>
+      <li><a href="/blog/my-funded-futures-challenge-passing.html">MyFundedFutures: rules and targets</a></li>
+      <li><a href="/blog/apex-trader-funding-challenge-passing.html">Apex Trader Funding challenge passing</a></li>
+      <li><a href="/blog/topstep-challenge-passing.html">Topstep Combine: how to pass</a></li>
+      <li><a href="/blog/tradify-challenge-passing.html">Tradify challenge passing</a></li>
+      <li><a href="/blog/lucid-trading-challenge-passing.html">Lucid Trading challenge passing</a></li>
+      <li><a href="/blog/funding-pips-challenge-passing.html">Funding Pips challenge passing</a></li>
+      <li><a href="/blog/the-5ers-challenge-passing.html">The5ers challenge passing</a></li>
+      <li><a href="/blog/goat-funded-trader-challenge-passing.html">GOAT Funded Trader challenge passing</a></li>
+    </ul>
+    <h3>Firm reviews</h3>
+    <ul class="link-list">
+      <li><a href="/blog/ftmo-review.html">FTMO review: rules, costs, fit</a></li>
+      <li><a href="/blog/fundednext-review.html">FundedNext review: what you buy, what it costs</a></li>
+      <li><a href="/blog/the5ers-prop-firm-review.html">The5ers review</a></li>
+      <li><a href="/blog/lucid-trading-prop-firm.html">Lucid Trading: programs, rules and costs</a></li>
+      <li><a href="/blog/my-funded-futures-review.html">MyFundedFutures: plans, rules and payouts</a></li>
+      <li><a href="/blog/blue-guardian-prop-firm.html">Blue Guardian: CFD and futures rules</a></li>
+      <li><a href="/blog/alpha-futures-prop-firm.html">Alpha Futures: every plan explained</a></li>
+      <li><a href="/blog/tft-funded-trader-review.html">TFT Funded Trader review</a></li>
+    </ul>
+    <h3>Costs, fees and service choice</h3>
+    <ul class="link-list">
+      <li><a href="/services/passing-prop-firm-services.html">The $220 evaluation: what is included</a></li>
+      <li><a href="/blog/prop-firm-passing-service.html">How a propfirm passing service works</a></li>
+      <li><a href="/blog/prop-firm-challenge-passing-service.html">What the flat fee covers, phase by phase</a></li>
+      <li><a href="/blog/futures-prop-firm-passing-service.html">Futures passing service: flat $220</a></li>
+      <li><a href="/blog/best-prop-firm-passing-services.html">Passing services compared and vetted</a></li>
+      <li><a href="/blog/cheapest-prop-firm-passing-service.html">Cheapest passing service in 2026</a></li>
+      <li><a href="/blog/legit-prop-firm-passing-service.html">Is a passing service legit? The catch</a></li>
+      <li><a href="/blog/challenge-fees-vs-passing-service.html">Challenge fees vs a passing service</a></li>
+      <li><a href="/blog/pay-to-pass-prop-firm-challenge.html">Pay to pass: the real costs</a></li>
+      <li><a href="/reviews/best-prop-firm-passing-service-2026.html">How to judge a passing service</a></li>
+    </ul>
+    <h3>Payouts, KYC and after the pass</h3>
+    <ul class="link-list">
+      <li><a href="/blog/what-happens-after-passing-challenge.html">What happens after you pass</a></li>
+      <li><a href="/blog/funded-account-payout-process.html">The funded payout process</a></li>
+      <li><a href="/blog/prop-firm-payout-times.html">How long each payout stage takes</a></li>
+      <li><a href="/blog/ftmo-payout-denied.html">FTMO payout denied: why it happens</a></li>
+      <li><a href="/blog/prop-firm-kyc-verification.html">KYC: when it is checked and why it fails</a></li>
+      <li><a href="/blog/how-to-keep-funded-account.html">Keeping a funded account</a></li>
+      <li><a href="/blog/apex-trader-funding-first-payout-timeline.html">Apex first payout: the full timeline</a></li>
+      <li><a href="/blog/prop-firm-scaling-plan-explained.html">Scaling plans: the real maths</a></li>
+    </ul>
+    <h3>Choosing a firm</h3>
+    <ul class="link-list">
+      <li><a href="/blog/hardest-prop-firm-challenges.html">The hardest challenges, scored</a></li>
+      <li><a href="/blog/best-prop-firms-2026.html">How to pick a firm that fits</a></li>
+      <li><a href="/blog/best-prop-firms-beginners-2026.html">Best prop firms for beginners</a></li>
+      <li><a href="/blog/best-futures-prop-firms-2026.html">Best futures prop firms</a></li>
+      <li><a href="/blog/best-prop-firms-for-scalping.html">Firms that suit scalping</a></li>
+      <li><a href="/blog/best-prop-firms-for-gold-trading-2026.html">Firms that suit gold trading</a></li>
+      <li><a href="/blog/best-instant-funding-prop-firms-2026.html">Instant funding firms</a></li>
+    </ul>
+    <h3>Side-by-side comparisons</h3>
+    <ul class="link-list">
+      <li><a href="/prop-firm-comparison-2026.html">Every major firm side by side</a></li>
+      <li><a href="/blog/ftmo-vs-the5ers-comparison.html">FTMO vs The5ers</a></li>
+      <li><a href="/blog/ftmo-vs-apex-comparison.html">FTMO vs Apex</a></li>
+      <li><a href="/blog/ftmo-vs-fundednext-vs-mff.html">FTMO vs FundedNext vs My Funded Futures</a></li>
+      <li><a href="/blog/apex-vs-topstep-which-is-safer-comparison.html">Apex vs Topstep: which is safer</a></li>
+      <li><a href="/blog/topstep-vs-tradify-comparison.html">Topstep vs Tradeify</a></li>
+      <li><a href="/blog/fundednext-vs-funding-pips-comparison.html">FundedNext vs Funding Pips</a></li>
+    </ul>
+    <h3>Recovery, discipline and long-form</h3>
+    <ul class="link-list">
+      <li><a href="/blog/prop-firm-challenge-failure-recovery.html">Failed a challenge? The recovery plan</a></li>
+      <li><a href="/blog/prop-firm-profit-target-strategies.html">Profit target strategies that survive the rules</a></li>
       <li><a href="/blog/prop-firm-risk-management-challenge.html">Risk management for a challenge</a></li>
-      <li><a href="/blog/ultimate-guide-passing-prop-firm-challenge.html">The complete passing guide</a></li>
-      <li><a href="/passed-challenges.html">Recently passed evaluations</a></li>
-      <li><a href="/contact.html">Start an evaluation for a flat $220</a></li>
-      <li><a href="/blog/medium-article-1.html">The passing playbook</a></li>
+      <li><a href="/blog/prop-firm-challenge-mistakes.html">22 mistakes that end attempts</a></li>
+      <li><a href="/blog/ultimate-guide-passing-prop-firm-challenge.html">The full passing guide</a></li>
+      <li><a href="/blog/medium-article-1.html">The prop firm passing playbook</a></li>
+      <li><a href="/blog/prop-firm-passing-complete-guide-2026.html">Prop firm passing: the complete 2026 guide</a></li>
+      <li><a href="/blog/prop-firm-beginner-faq.html">Beginner FAQ: 24 questions answered</a></li>
+    </ul>
+    <h3>Sizing and execution</h3>
+    <ul class="link-list">
+      <li><a href="/blog/lot-size-for-100k-prop-firm-account.html">Lot size for a $100,000 account</a></li>
+      <li><a href="/blog/how-much-money-to-trade-micro-futures.html">How much money to trade micro futures</a></li>
+      <li><a href="/blog/how-to-set-stop-loss-mt5.html">Server-side stop losses in MT5</a></li>
+      <li><a href="/blog/prop-firm-mt4-mt5-ctrader-platforms.html">MT4 vs MT5 vs cTrader on a prop account</a></li>
+    </ul>
+    <h3>Proof and method</h3>
+    <ul class="link-list">
+      <li><a href="/passed-challenges.html">Passed challenges and certificates</a></li>
+      <li><a href="/reviews/prop-firm-passing-service-reviews.html">Client results, not star ratings</a></li>
+      <li><a href="/blog/myfxbook-verified-passing.html">What MyFxbook verification actually shows</a></li>
+      <li><a href="/methodology.html">How we check rules and review dates</a></li>
+      <li><a href="/reviews.html">Client outcomes and verified results</a></li>
     </ul>
     <p class="disclaimer">This guide is general information, not financial advice. Rules, fees and payout terms change; verify every figure against the firm's current terms before purchasing. Trading involves substantial risk of loss. ElitePropX is an independent service and is not affiliated with, endorsed by or sponsored by any proprietary trading firm.</p>
   </div>
