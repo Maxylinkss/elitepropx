@@ -431,6 +431,9 @@ function footer(activePath = '') {
         <li><a href="/blog/apex-trader-funding-challenge-passing.html">Apex passing</a></li>
         <li><a href="/blog/apex-trader-funding-evaluation.html">Apex Trader Funding evaluation</a></li>
         <li><a href="/blog/topstep-combine.html">Topstep Combine</a></li>
+        <li><a href="/blog/my-funded-futures-review.html">MyFundedFutures review</a></li>
+        <li><a href="/blog/blue-guardian-prop-firm.html">Blue Guardian review</a></li>
+        <li><a href="/blog/alpha-futures-prop-firm.html">Alpha Futures review</a></li>
         <li><a href="/faq.html">FAQ</a></li>
       </ul>
     </div>
