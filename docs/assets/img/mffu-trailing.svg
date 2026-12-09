@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" role="img" aria-labelledby="title desc">
+  <title id="title">End-of-day versus intraday trailing drawdown</title>
+  <desc id="desc">Two panels compare a floor that steps up only at the daily close with a floor that follows the intraday equity peak and locks.</desc>
+  <rect width="1200" height="560" fill="#0b1220"/>
+  <g stroke="#22304a" stroke-width="1">
+    <path d="M60 120H540M60 200H540M60 280H540M60 360H540M60 440H540"/>
+    <path d="M660 120H1140M660 200H1140M660 280H1140M660 360H1140M660 440H1140"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="60" y="70" fill="#f4f1e8" font-size="26" font-weight="700">End-of-day trail</text>
+    <text x="60" y="98" fill="#9fb0c9" font-size="16">The floor moves only when the session closes.</text>
+    <text x="660" y="70" fill="#f4f1e8" font-size="26" font-weight="700">Intraday trail</text>
+    <text x="660" y="98" fill="#9fb0c9" font-size="16">The floor follows the peak, then locks at a set level.</text>
+
+    <path d="M60 420 L110 392 L160 404 L210 352 L260 366 L310 300 L360 322 L410 250 L460 276 L510 214 L540 224"
+          fill="none" stroke="#f4f1e8" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M60 440 L110 440 L110 424 L210 424 L210 380 L310 380 L310 336 L410 336 L410 288 L510 288 L510 250 L540 250"
+          fill="none" stroke="#e0a34a" stroke-width="4" stroke-linejoin="round"/>
+    <g fill="#9fb0c9" font-size="13">
+      <text x="108" y="463">close</text>
+      <text x="208" y="463">close</text>
+      <text x="308" y="463">close</text>
+      <text x="408" y="463">close</text>
+      <text x="495" y="463">close</text>
+    </g>
+
+    <path d="M660 420 L710 392 L760 404 L810 352 L860 366 L910 300 L960 322 L1010 250 L1060 276 L1110 214 L1140 224"
+          fill="none" stroke="#f4f1e8" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M660 440 L710 418 L760 418 L810 386 L860 374 L910 340 L960 318 L1010 288 L1060 262 L1110 240 L1140 240"
+          fill="none" stroke="#e0a34a" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M660 240H1140" stroke="#e0a34a" stroke-width="1.5" stroke-dasharray="7 7" opacity="0.7"/>
+    <g fill="#9fb0c9" font-size="13">
+      <text x="660" y="463">floor tracks the peak</text>
+      <text x="930" y="231">floor locks</text>
+    </g>
+  </g>
+</svg>
