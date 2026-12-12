@@ -37,6 +37,15 @@ check('position risk cash', find(r, 'Risk per trade'), '$1,000');
 check('position lots', find(r, 'Standard lots'), '5');
 check('position losses at 5%', find(r, '5% daily limit'), '5');
 
+/* 1b. USDJPY at 150: a 0.01 pip on 100,000 units is 1,000 yen = $6.67. */
+r = CALCS.position(root({ account: 100000, riskPct: 1, stopPips: 20, pair: 'USDJPY', price: 150 }));
+check('usdjpy pip value', find(r, 'Pip value'), '$6.67');
+check('usdjpy lots', find(r, 'Standard lots'), '7.5');
+
+/* 1c. Gold is 100 ounces a lot, so a 0.01 pip is $1 per lot. */
+r = CALCS.position(root({ account: 100000, riskPct: 1, stopPips: 20, pair: 'XAUUSD' }));
+check('gold pip value', find(r, 'Pip value'), '$1');
+
 /* 2. Daily budget: $100k, 5% limit, −$1,200 closed, −$300 floating. */
 r = CALCS.daily(root({ account: 100000, limitPct: 5, closedPL: -1200, floatingPL: -300 }));
 check('daily limit cash', find(r, 'Daily limit'), '$5,000');
