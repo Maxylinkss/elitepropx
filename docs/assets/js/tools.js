@@ -22,6 +22,13 @@
     return n.toFixed(1) + '%';
   };
 
+  var cash = function (n) {
+    if (!isFinite(n)) return '—';
+    var neg = n < 0;
+    var s = Math.abs(n).toLocaleString('en-US', { maximumFractionDigits: 2 });
+    return (neg ? '−$' : '$') + s;
+  };
+
   var read = function (root, key) {
     var el = root.querySelector('[data-in="' + key + '"]');
     if (!el) return NaN;
@@ -38,28 +45,70 @@
 
   var CALCS = {};
 
-  /* 1. Position size: what lot size puts a fixed % at risk for a given stop. */
+  /* 1. Lot size: what position puts a fixed % of the account at risk for a
+        given stop. The pip value comes from the pair when one is chosen, and
+        from the override field when it is not, so futures and exotics work. */
+  var PAIRS = {
+    EURUSD: { label: 'EURUSD', kind: 'quote-usd', pip: 10 },
+    GBPUSD: { label: 'GBPUSD', kind: 'quote-usd', pip: 10 },
+    AUDUSD: { label: 'AUDUSD', kind: 'quote-usd', pip: 10 },
+    NZDUSD: { label: 'NZDUSD', kind: 'quote-usd', pip: 10 },
+    USDCAD: { label: 'USDCAD', kind: 'base-usd', pipSize: 0.0001 },
+    USDCHF: { label: 'USDCHF', kind: 'base-usd', pipSize: 0.0001 },
+    USDJPY: { label: 'USDJPY', kind: 'base-usd', pipSize: 0.01 },
+    XAUUSD: { label: 'XAUUSD, 100 oz per lot', kind: 'quote-usd', pip: 1 },
+    custom: { label: 'Custom contract', kind: 'custom' },
+  };
+
   CALCS.position = function (root) {
     var account = read(root, 'account');
     var riskPct = read(root, 'riskPct');
     var stopPips = read(root, 'stopPips');
-    var pipValue = read(root, 'pipValue');
+    var override = read(root, 'pipValue');
+    var dailyPct = read(root, 'dailyPct');
+    var pair = readStr(root, 'pair') || 'custom';
+    var price = read(root, 'price');
+
+    var spec = PAIRS[pair] || PAIRS.custom;
+    var pipValue = NaN;
+
+    if (spec.kind === 'quote-usd') {
+      pipValue = spec.pip;
+    } else if (spec.kind === 'base-usd' && price > 0) {
+      // One standard lot is 100,000 units, the pip is quoted in the other
+      // currency, so the value converts back through the current rate.
+      pipValue = (spec.pipSize * 100000) / price;
+    }
+    if (!(pipValue > 0) && override > 0) pipValue = override;
+
+    var limitPct = dailyPct > 0 ? dailyPct : 5;
 
     if (!(account > 0) || !(riskPct > 0) || !(stopPips > 0) || !(pipValue > 0)) {
-      return [['Risk per trade', '—'], ['Lots', '—'], ['Risk per pip', '—']];
+      var why = '—';
+      if (spec.kind === 'base-usd' && !(price > 0) && !(override > 0)) why = 'Enter the pair price, or set a pip value';
+      else if (spec.kind === 'custom' && !(override > 0)) why = 'Set the pip or point value for this contract';
+      return [
+        ['Risk per trade', '—'],
+        ['Pip value per standard lot', why],
+        ['Standard lots', '—'],
+        ['Risk per pip', '—'],
+      ];
     }
 
     var riskCash = (account * riskPct) / 100;
     var lots = riskCash / (stopPips * pipValue);
     var perPip = riskCash / stopPips;
+    var limitCash = (account * limitPct) / 100;
 
     return [
       ['Risk per trade', money(riskCash) + '  (' + pct(riskPct) + ' of ' + money(account) + ')'],
-      ['Risk per pip', money(perPip)],
+      ['Pip value per standard lot', cash(pipValue) + '  (' + spec.label + ')'],
+      ['Risk per pip', cash(perPip)],
       ['Standard lots', num(lots)],
       ['Mini lots (0.1)', num(lots * 10)],
       ['Micro lots (0.01)', num(lots * 100)],
-      ['At a 5% daily limit you get', Math.floor(5 / riskPct) + ' full-risk losses'],
+      ['At a ' + limitPct + '% daily limit you get', Math.floor(limitPct / riskPct) + ' full-risk losses'],
+      ['Loss at the daily limit', money(limitCash)],
     ];
   };
 
