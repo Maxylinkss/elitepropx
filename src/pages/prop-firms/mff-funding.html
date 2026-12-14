@@ -1,0 +1,146 @@
+---
+title: "MFF Funding: MyFundedFutures Rules, Targets and Payouts (2026)"
+desc: MFF funding means a passed MyFundedFutures evaluation and a funded futures account. The five plans, dollar targets, trailing floor and payout buffers.
+path: /prop-firms/mff-funding.html
+type: page
+h1: MFF funding: MyFundedFutures rules, targets and payouts
+kicker: Firm rulebook
+crumb: MFF
+priority: 0.8
+updated: 2026-12-14
+sources: mff
+---
+
+<section class="page-head">
+  <div class="wrap narrow">
+    <p class="kicker">Verified against MyFundedFutures' help centre</p>
+    <h1>MFF funding: MyFundedFutures rules, targets and payouts</h1>
+    <p class="lede">MFF funding is the state a trader reaches after passing a MyFundedFutures evaluation: a funded futures account, a profit split and a payout cycle. MyFundedFutures sells five plan families, and they do not share one rulebook — the floor moves on most of them, the consistency cap changes by plan, and the payout buffer decides when the first request is allowed. This page states the dollars for each size, then the three terms that decide whether a pass becomes money.</p>
+    <h2>MFF funding at a glance</h2>
+    <ul>
+      <li><strong>Market:</strong> US futures, not forex. NinjaTrader, Tradovate, Rithmic and TradingView front ends.</li>
+      <li><strong>Evaluation:</strong> one phase, sold in five plan families from Signature to Pro.</li>
+      <li><strong>Loss floor:</strong> static on Signature, end-of-day trailing on Builder, Rapid EOD and Pro, and intraday once a Rapid account is funded.</li>
+      <li><strong>Targets:</strong> $1,500 on a $25K, $3,000 on a $50K, $6,000 on a $100K and $9,000 on a $150K.</li>
+      <li><strong>Profit split:</strong> 80% on Signature, Builder and Pro, 90% on Rapid and Rapid EOD.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section tight">
+  <div class="wrap narrow">
+<div class="keypoints">
+  <h2>Key takeaways</h2>
+<ul>
+  <li>The word "funding" hides five different products. The plan name is part of the rule, so the same firm can be easy at one size and strict at another.</li>
+  <li>Most MFF plans trail the loss floor from peak equity. A 6% rule on paper becomes a 6% rule from the high, not from the start.</li>
+  <li>Payout buffers, not the target, are what delay the first withdrawal: $2,100 to $4,600 on Rapid and Pro before a request is allowed.</li>
+  <li>Futures sizing is in contracts, so the daily pause is a dollar figure per plan rather than one percentage across the firm.</li>
+</ul>
+</div>
+
+<h2 id="what">What MFF funding means</h2>
+<p>MyFundedFutures is a futures prop firm. Its evaluation asks for a dollar target on a simulated futures account and gives a funded account when the target is reached without breaking the loss rules. That funded account is what traders call MFF funding. It is not a transfer of capital; it is an account the firm pays a share of profit from, under a set of conditions that continue after the pass.</p>
+<p>The reason to state that plainly is that the funding conditions decide the value of the pass. A trader who reaches a $3,000 target on a $50K Builder account has passed, but the first payout on that plan also needs the buffer cleared. The evaluation and the payout are two different tests, and only the second one produces money.</p>
+
+<h2 id="plans">The five plans side by side</h2>
+<p>Plan names matter here more than at most firms, because the drawdown model changes with the plan rather than with the account size. The rows below describe published plan shapes; confirm the current schedule before buying, since firms change plan menus.</p>
+<div class="table-scroll">
+  <table>
+    <thead>
+      <tr><th>Plan</th><th>Sizes</th><th>Loss floor</th><th>Daily loss</th><th>Consistency</th><th>Min days</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Signature</td><td>$5K, $10K, $20K</td><td>Static maximum loss</td><td>None</td><td>None</td><td>1</td></tr>
+      <tr><td>Builder</td><td>$25K–$150K</td><td>End-of-day trailing</td><td>Soft pause</td><td>None in evaluation; 50% at payout</td><td>1</td></tr>
+      <tr><td>Rapid</td><td>$25K–$150K</td><td>EOD in evaluation, intraday when funded</td><td>None</td><td>50% in evaluation</td><td>2</td></tr>
+      <tr><td>Rapid EOD</td><td>$25K, $50K</td><td>End-of-day trailing</td><td>None</td><td>30% in evaluation</td><td>4</td></tr>
+      <tr><td>Pro</td><td>$50K–$150K</td><td>End-of-day trailing</td><td>None</td><td>50% in evaluation</td><td>2</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>The consistency column is the one that decides payouts rather than passes. A 30% cap on Rapid EOD means no single day may produce more than 30% of the profit — a rule that a fast, concentrated run breaks even when the target is met.</p>
+
+<h2 id="sizes">Targets and limits by account size</h2>
+<div class="table-scroll">
+  <table>
+    <thead>
+      <tr><th>Size</th><th>Target</th><th>Max loss</th><th>Builder daily pause</th><th>Rapid contracts</th><th>Builder contracts</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>$25,000</td><td>$1,500</td><td>$1,000</td><td>$600 soft pause</td><td>3 mini / 30 micro</td><td>2 mini / 20 micro</td></tr>
+      <tr><td>$50,000</td><td>$3,000</td><td>$2,000</td><td>$1,000 soft pause</td><td>5 mini / 50 micro</td><td>4 mini / 40 micro</td></tr>
+      <tr><td>$100,000</td><td>$6,000</td><td>$3,000</td><td>$1,750 soft pause</td><td>8 mini / 80 micro</td><td>6 mini / 60 micro</td></tr>
+      <tr><td>$150,000</td><td>$9,000</td><td>$4,500</td><td>$2,500 soft pause</td><td>10 mini / 100 micro</td><td>9 mini / 90 micro</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>Read the contract cap before sizing a plan. On a $50K Rapid account, 5 mini contracts is a different risk unit from 4 on Builder, and the difference is deliberate — the plan with the higher split carries the tighter cap.</p>
+
+<h2 id="drawdown">The trailing floor, and the funded surprise</h2>
+<p>On Builder, Rapid EOD and Pro the maximum loss trails the highest equity. A $2,000 threshold on a $50K account starts $2,000 under the balance and moves up with every new high. After a $1,500 gain it sits $500 under the peak, which leaves $500 of room from the starting balance — a third of the original room. Size the trades from the moving floor, not from the balance printed on the dashboard.</p>
+<p>Rapid adds a second step that catches traders who pass. The evaluation floor is end-of-day, but the funded account switches to an intraday trailing threshold. A trader who passed on an end-of-day rule can lose the funded account on a rule that never applied during the test. The <a href="/prop-firm-rules-matrix.html">prop firm rules matrix</a> tracks which firms make that switch.</p>
+
+<h2 id="payouts">What MFF funding pays, and when</h2>
+<div class="table-scroll">
+  <table>
+    <thead>
+      <tr><th>Plan</th><th>Split</th><th>Cadence</th><th>Buffer before the first request</th><th>Request limits</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Signature</td><td>80%</td><td>Anytime</td><td>None stated</td><td>From $100 (5K) or $250 (10K/20K)</td></tr>
+      <tr><td>Builder</td><td>80%</td><td>As soon as 2 days, subject to buffer</td><td>Must clear buffer</td><td>Up to $1,000 (25K) or $2,000 (50K)</td></tr>
+      <tr><td>Rapid</td><td>90%</td><td>Daily, 24 hours after first trade</td><td>$2,100 / $3,100 / $4,600</td><td>Minimum $500 after buffer</td></tr>
+      <tr><td>Rapid EOD</td><td>90%</td><td>Daily, 24 hours after first trade</td><td>$2,100 (50K)</td><td>Minimum $500 after buffer</td></tr>
+      <tr><td>Pro</td><td>80%</td><td>Every 14 calendar days</td><td>$2,100 / $3,100 / $4,600</td><td>Minimum $1,000; up to $100,000</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>The buffer is not a fee and it is not lost; it stays in the account as a cushion above the starting balance. But it does mean the first payout is not available the moment the account turns green. On a 50K Rapid, the first real withdrawal needs $2,100 of retained profit, even though the evaluation target was $3,000 and the advertised cadence is daily.</p>
+
+<h2 id="pass">Passing an MFF evaluation</h2>
+<p>Three numbers decide an MFF attempt: the distance to the trailing floor, the target that remains and the contracts the plan allows. Check them before each session rather than after a losing run. A $3,000 floor with $500 risk per loss is six losses; after a $1,500 gain it is three at the same size, and cutting the unit to $250 brings it back to six.</p>
+<p>Where the pass is handled for you, the work is the same rule work done in advance: the plan terms are read, the account is issued in your name, and the fee is flat at <strong>$220</strong> with retries on rule breaches covered and no profit split. The <a href="/blog/how-to-pass-prop-firm-challenge-2026.html">how to pass a prop firm challenge</a> guide has the calendar for it.</p>
+<p>If the plan you are considering is a two-step CFD rulebook instead, the <a href="/prop-firms/ftmo.html">FTMO rules</a> page and the <a href="/prop-firms/apex.html">Apex Trader Funding</a> page state those floors in the same format, so the three can be compared row by row.</p>
+
+<h2 id="faq">Frequently asked about MFF funding</h2>
+<details class="faq"><summary>What does MFF funding mean?</summary><div class="faq-a"><p>It means a MyFundedFutures evaluation has been passed and a funded futures account has been issued. The account pays a profit split — 80% on most plans, 90% on Rapid — once the payout conditions are met.</p></div></details>
+<details class="faq"><summary>Is MFF a forex or a futures firm?</summary><div class="faq-a"><p>Futures. Trades run on NinjaTrader, Tradovate, Rithmic or TradingView, and size is counted in contracts rather than lots. That makes the session and the sizing unit different from any forex evaluation.</p></div></details>
+<details class="faq"><summary>Does the loss limit trail on MFF?</summary><div class="faq-a"><p>On Builder, Rapid EOD and Pro it trails the highest equity. Signature uses a static maximum loss. Rapid switches from an end-of-day floor in the evaluation to an intraday floor once funded.</p></div></details>
+<details class="faq"><summary>How much do I need to make before the first payout?</summary><div class="faq-a"><p>The target first, then the buffer. On a 50K Rapid the buffer is $2,100 of retained profit before a request is allowed, and the smallest request is $500 above that.</p></div></details>
+<details class="faq"><summary>Can a passing service work with MFF?</summary><div class="faq-a"><p>The service is flat $220 for any firm and any size, with retries covered, provided the firm's third-party clause permits it. That clause is checked and stated in writing before payment, because enforcement after funding is the most expensive outcome for a client.</p></div></details>
+
+<div class="callout">
+  <p><strong>Check the plan name first.</strong> Two MFF accounts at the same size can carry different floors, different consistency caps and different payout buffers. The plan, not the firm, is the rulebook.</p>
+</div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="wrap cta-band-inner">
+    <div>
+      <h2>Any firm, any size, one flat $220</h2>
+      <p>MFF, Apex, Topstep, FTMO and 20+ firms. Retries covered, no profit split, the funded account in your name.</p>
+    </div>
+    <a class="btn btn-primary" href="/contact.html">Start an evaluation</a>
+  </div>
+</section>
+
+<section class="section tight">
+  <div class="wrap narrow">
+    <h2>Related reading</h2>
+    <ul class="link-list">
+      <li><a href="/prop-firms/">All five firm rulebooks</a></li>
+      <li><a href="/blog/my-funded-futures-review.html">MyFundedFutures review: every plan and payout term</a></li>
+      <li><a href="/prop-firm-rules-matrix.html">Prop firm rules matrix</a></li>
+      <li><a href="/prop-firms/apex.html">Apex Trader Funding rules and thresholds</a></li>
+      <li><a href="/prop-firms/topstep.html">Topstep rules and the Combine</a></li>
+      <li><a href="/blog/ftmo-vs-fundednext-vs-mff.html">FTMO vs FundedNext vs My Funded Futures</a></li>
+      <li><a href="/blog/how-to-pass-prop-firm-challenge-2026.html">how to pass a prop firm challenge</a></li>
+      <li><a href="/tools/position-size-calculator.html">Position size calculator</a></li>
+      <li><a href="/methodology.html">How the figures on this site are checked</a></li>
+          <li><a href="/prop-firms/mff-funding.html">mff funding</a></li>
+</ul>
+    <p class="disclaimer">MyFundedFutures is named for identification only. This page describes published plan mechanics and is not a review, an endorsement or financial advice. Figures were checked on 14 December 2026 and firms revise parameters without notice; confirm every number on the plan you are buying. Trading futures involves substantial risk of loss.</p>
+  </div>
+</section>
