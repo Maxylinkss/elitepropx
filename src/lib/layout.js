@@ -182,6 +182,10 @@ function articleSchema(page) {
     articleSection: page.section,
     inLanguage: 'en',
     mainEntityOfPage: { '@type': 'WebPage', '@id': abs(page.path) },
+    speakable: {
+      '@type': 'SpeakableSpecification',
+      cssSelector: ['h1', '.lede', '.callout p'],
+    },
     author: page.author
       ? { '@type': 'Person', name: page.author, url: abs('/about.html') }
       : { '@id': site.url + '/#organization' },
