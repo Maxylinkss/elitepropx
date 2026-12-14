@@ -91,7 +91,7 @@ function head(page) {
 ${page.keywords ? `<meta name="keywords" content="${esc(page.keywords)}">\n` : ''}<meta name="robots" content="${robots}">
 <link rel="canonical" href="${canonical}">
 <meta name="theme-color" content="${site.themeColor}">
-<meta name="author" content="${site.name}">
+<meta name="author" content="${esc(page.author || site.name)}">
 <meta property="og:type" content="${page.type === 'article' ? 'article' : 'website'}">
 <meta property="og:site_name" content="${site.name}">
 <meta property="og:title" content="${esc(page.ogTitle || page.title)}">
@@ -182,7 +182,9 @@ function articleSchema(page) {
     articleSection: page.section,
     inLanguage: 'en',
     mainEntityOfPage: { '@type': 'WebPage', '@id': abs(page.path) },
-    author: { '@id': site.url + '/#organization' },
+    author: page.author
+      ? { '@type': 'Person', name: page.author, url: abs('/about.html') }
+      : { '@id': site.url + '/#organization' },
     publisher: { '@id': site.url + '/#organization' },
     ...(cited.length ? { citation: cited } : {}),
   };
