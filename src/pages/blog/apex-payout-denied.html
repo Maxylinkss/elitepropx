@@ -1,10 +1,245 @@
 ---
-title: Apex Payout Denied | 2026
-desc: Apex Payout Denied: Apex Payout Denied matters at Apex Trader Funding because the firm's rulebook is built on a trailing loss floor with no separate daily…
+title: "Apex Payout Denied: Every Refusal Reason, in Order"
+desc: "Apex payout denied? The refusal reasons in the order they are checked: five qualifying days, the safety net, the $500 minimum, the 50% consistency test, identity and the request cap — with what to do about each."
 path: /blog/apex-payout-denied.html
-type: page
-h1: Apex Payout Denied
-noindex: true
-redirect: /blog/funded-account-payout-process.html
-generator: content-system
+type: article
+h1: Apex payout denied — what the refusal actually means
+kicker: Payout mechanics
+crumb: Apex payout denied
+section: Payouts
+sectionUrl: /blog/
+date: 2026-12-14
+updated: 2026-12-14
+priority: 0.7
 ---
+
+<section class="page-head">
+  <div class="wrap narrow">
+    <p class="kicker">Payout mechanics · reviewed December 2026</p>
+    <h1>Apex payout denied — what the refusal actually means</h1>
+    <p class="lede">A denied payout is almost never a decision about the trader's skill. It is a failed test on one of six conditions, each of which is published, each of which is checkable before the request is sent, and each of which has a different fix. This page lists them in the order the platform evaluates them, shows the numbers on a $50,000 account, and separates the refusals that delay money from the ones that cancel it.</p>
+  </div>
+</section>
+
+<section class="section tight">
+  <div class="wrap narrow">
+    <div class="keypoints">
+      <h2>Key takeaways</h2>
+      <ul>
+        <li>Six conditions decide a payout request: qualifying days, the safety net, the $500 minimum, the consistency test, identity and the request cap.</li>
+        <li>Five of the six delay money rather than cancelling it, and most are fixable by adding ordinary trading days.</li>
+        <li>The most common cause is a balance that never cleared the safety net plus the request minimum.</li>
+        <li>The second most common is a single day that holds half or more of the profit being withdrawn.</li>
+        <li>Identity and payment-method mismatches are the only refusals that cost calendar time for no trading reason.</li>
+        <li>Every condition is visible on the account dashboard before the request is sent.</li>
+      </ul>
+    </div>
+    <div class="toc">
+      <p>Contents</p>
+      <ol>
+        <li><a href="#order">The order the platform checks</a></li>
+        <li><a href="#days">Refusal one: not enough qualifying days</a></li>
+        <li><a href="#net">Refusal two: balance under the safety net</a></li>
+        <li><a href="#min">Refusal three: under the $500 minimum</a></li>
+        <li><a href="#shape">Refusal four: the consistency test</a></li>
+        <li><a href="#kyc">Refusal five: identity and payment details</a></li>
+        <li><a href="#cap">Refusal six: the request cap</a></li>
+        <li><a href="#delay">Delay or cancellation</a></li>
+        <li><a href="#fix">How to fix each one</a></li>
+        <li><a href="#schedule">Planning the six requests</a></li>
+        <li><a href="#prevent">How to never see this page again</a></li>
+        <li><a href="#support">What to write to support</a></li>
+        <li><a href="#questions">Common questions</a></li>
+      </ol>
+    </div>
+
+<h2 id="order">The order the platform checks</h2>
+<p>The order matters, because traders usually assume the first refusal they meet is the whole problem and fix only that. In practice a request is evaluated as a chain: the payout button does not appear until the earlier conditions are satisfied, and once it appears the remaining tests are applied to the request itself.</p>
+<p>On a $50,000 intraday Performance Account the chain looks like this. Five trading days must have closed above $200 of net profit each. The balance must sit above $52,100, the safety net. Profit above that net must be at least $500, and the resulting minimum balance to request is $52,600. No single day may account for half or more of the profit since the last payout. The account details must match the verification record. And the request must sit inside the per-request cap for that payout number.</p>
+<figure>
+  <img src="/assets/img/apex-denial-order.svg" alt="The six conditions an Apex payout request passes in order on a 50000 dollar account, with what each one stops and how long the delay is" width="1000" height="600" loading="lazy">
+  <figcaption>The first three gates decide whether the request can exist. Only the fourth refuses a request that already exists.</figcaption>
+</figure>
+<p>That sequence explains most confusion. A trader who sees no payout option at all is blocked at an earlier gate than one whose request is refused after submission, and the two need completely different responses. The first needs more days or more profit; the second needs a different shape of profit or a corrected detail.</p>
+
+<p>One more thing about the chain: the gates are not checked in the order they are written on the firm's help page. The platform checks the count of qualifying days and the balance before it will show the request button, and it checks the shape of the profit and the account details after the request exists. That is why two traders with the same balance can get different answers, and why a refusal that arrives after submission is usually about the shape or the documents rather than about the money.</p>
+<p>If the button is visible and the request is still refused, the cause is one of the last three conditions. If the button is not visible at all, the cause is one of the first three, and no amount of retrying will change the answer. That single test removes most of the guesswork before the first message to support.</p>
+
+<h2 id="days">Refusal one: not enough qualifying days</h2>
+<p>A qualifying day is not a day with a trade on it. It is a day whose net close is above a minimum profit set by account size: $100 on a $25,000 account, $200 on $50,000, $250 on $100,000 and $300 on $150,000. Five such days are required, and they do not have to be consecutive.</p>
+<p>The failure mode is arithmetic rather than disciplinary. A trader who makes $2,000 in a single session has one qualifying day, not five, and the request is not available until four more days each clear the minimum. A trader who makes $220 a day for five days has satisfied the count with less than half the profit. The platform measures the count first, so the larger account with the smaller number of green days waits longer than the smaller account with more of them.</p>
+<p>Two details of the count are worth knowing before it is planned. A day with no trade is not a qualifying day and does not count against the five either, so a holiday inside the window costs calendar time and nothing else. A day that closes exactly at the minimum is a qualifying day, which makes the arithmetic worth watching to the dollar rather than to the round figure: a trader who closes at $195 on a $200 minimum has five green days and no qualifying days.</p>
+<p>There is a real planning consequence. If your method produces one large session a week, every payout will wait on ordinary days that your method does not naturally generate. The fix is to trade deliberately smaller on four days to clear the minimum rather than to wait for the next large day, because the second never creates a qualifying day either. The <a href="/blog/apex-trader-funding-first-payout-timeline.html">first payout timeline</a> puts that sequence into calendar terms.</p>
+
+<h2 id="net">Refusal two: balance under the safety net</h2>
+<figure>
+  <img src="/assets/img/apex-safety-net.svg" alt="A 50000 dollar funded balance curve crossing the 52100 safety net and reaching the 52600 minimum balance to request a payout" width="1000" height="560" loading="lazy">
+  <figcaption>Profit becomes withdrawable only above the net. The gap between the red and green lines is the part that cannot leave.</figcaption>
+</figure>
+<p>The safety net is the drawdown limit plus $100, and it must be maintained for the life of the funded account. On a $50,000 intraday account that is $52,100. Only profit above it can be requested. This is where the largest group of refusals comes from, and it catches traders who are profitable and cannot understand why nothing is available.</p>
+<p>The reason is the trailing threshold on the funded account. It does not relax as the balance rises until the net is reached: a trader who is $2,000 up before that point has not gained $2,000 of safety, they have gained paper profit and the same buffer as at the start. The net is the point at which profit converts from buffer into room, and until it is crossed the dashboard shows a number that looks like a payout and is not one.</p>
+<p>The same logic explains a complaint that appears on every forum about every firm: “I am up $3,000 and the payout button is greyed out”. The $3,000 is profit sitting under the net. It is real money in the account and it is not yet withdrawable money, and the two are different numbers on the same dashboard. Until the net is cleared, the funded account behaves like the evaluation: gains relocate the floor upward rather than adding room.</p>
+<p>The practical check is a subtraction, done before the request rather than after: current balance minus $52,100 on a $50,000 account, minus the $500 minimum, and the remainder is what can actually be asked for. If the answer is negative, the correct action is to keep trading at the same size, not to reduce it in frustration, because the net is a fixed level rather than a percentage.</p>
+
+<h2 id="min">Refusal three: under the $500 minimum</h2>
+<p>The minimum request is $500 at every account size. A trader who clears the net by $300 has a positive withdrawable figure and still cannot request it, because the request itself has a floor. That is not arbitrary: the floor is what keeps the review process proportionate to the amount being reviewed.</p>
+<p>The interaction with the net is the part worth understanding. On a $25,000 account the net is $26,100 and the minimum balance to request is $26,600. On a $150,000 account the net is $154,100 and the minimum is $154,600. In each case the request becomes possible at the same $500 above the net, which means the smallest accounts reach their first request in the same number of qualifying days as the largest, provided the risk scales with size.</p>
+<p>The minimum also explains why the first request is the hardest. Every later request starts from a balance that is already above the net, so the $500 is a short step rather than a climb. Treat the first as the expensive one and plan for it in trading days, not in profit.</p>
+<p>There is a second-order effect that causes refusals later in the account's life. A trader who withdraws down to the net on the first request needs to rebuild above the net, plus $500, before the second. Withdrawing the maximum each time keeps the account permanently at the floor of eligibility, so a single ordinary losing day takes it back below and the second request is unavailable until it recovers. Leaving $1,000 to $1,500 above the net each time costs a little profit and removes most of that friction.</p>
+
+<h2 id="shape">Refusal four: the consistency test</h2>
+<figure>
+  <img src="/assets/img/apex-consistency-shape.svg" alt="Two funded accounts with the same 6000 dollar profit: one where the best day is 58 percent and refused, one where the best day is 24 percent and accepted" width="1000" height="560" loading="lazy">
+  <figcaption>Same total, different shape. The refusal is about the share held by one day, not about the size of the profit.</figcaption>
+</figure>
+<p>No single profitable day may account for 50% or more of the profit since the last approved payout. Legacy accounts carry a 30% version, which is materially stricter: it requires at least four roughly comparable profitable days before the withdrawal becomes straightforward.</p>
+<p>The rule is about the shape of the profit, not about how it was produced. A pass completed in two large sessions easily satisfies the evaluation target and then fails here, because one of those sessions holds most of the total. The account is not closed and the trader has not broken a rule. The request is simply refused until ordinary days dilute the dominant one below the threshold.</p>
+<p>Two fixes are legitimate. The first is to add ordinary qualifying days after the target is already met, which raises the denominator and lowers the best day's share. The second is to pace the funded account from the start so that no day is ever large enough to dominate. Both need to be chosen deliberately, because a trader who discovers the test at the request stage usually tries to trade their way out at the size that created the problem, and a large day added at that point makes the share worse rather than better.</p>
+<figure>
+  <img src="/assets/img/apex-denial-shares.svg" alt="How the best day share falls as ordinary qualifying days are added: 58 percent with no added days, 50 percent after five 200 dollar days and 44 percent after ten" width="1000" height="460" loading="lazy">
+  <figcaption>Each added day raises the total and leaves the best day where it is, so the share falls at both ends.</figcaption>
+</figure>
+<p>The arithmetic is worth doing in advance. With $6,000 of profit and a $3,500 best day, the share is 58% and the request is refused. Adding five $200 days raises the total to $7,000 and drops the share to 50%, which is still at the limit rather than under it. Adding ten $200 days gives $8,000 and 44%, which passes. That is the true cost of a dominant session: not a fine, but ten days of ordinary work.</p>
+
+<h2 id="kyc">Refusal five: identity and payment details</h2>
+<p>The account holder's name, address and payment method must match the verification record. A mismatch is refused for compliance reasons and cannot be argued with, and it is the only refusal on this list that costs calendar time for no trading reason at all.</p>
+<p>Three mismatches cover almost every case: a payment method in a different name from the account, an address that has changed since verification, and a bank or wallet detail entered with a single transposed character. All three are checkable in a minute, and all three are usually checked after the request rather than before it.</p>
+<p>There is a version of this refusal that catches careful traders: a joint or business bank account, or a payment method opened in a name that differs from the trading account by a middle name or a transliteration. These are not errors by the trader and they still stop the request, because the compliance check is a match against documents rather than a judgment. The fix is a support message with the document, sent before the request rather than after it.</p>
+<p>A second version is a change of address or bank during the funded phase. The verification record is what the payout is checked against, so a move that is not recorded in time produces a mismatch on the day the money is due. Record the change the week it happens, and keep a screenshot of the confirmation.</p>
+<p>The sequencing fix is simple. Complete verification and save the payment method before the fifth qualifying day, not after the request. A request that is refused for a detail mismatch is not lost, but it re-enters review after the correction, and the delay is measured in days while the market keeps moving and the balance keeps moving with it.</p>
+
+<h2 id="cap">Refusal six: the request cap</h2>
+<p>Each request is capped, and the cap rises with the payout number. On the intraday Performance Account the ladder runs from $1,500 on the first request to $3,000 on the sixth for a $50,000 account, and the account completes its cycle after six approved payouts.</p>
+<p>A request above the cap is not refused outright; the excess stays in the account and the request is processed at the cap. Traders who plan a single large withdrawal therefore find that the plan does not match the rules, and the remaining profit sits above the net waiting for the next request, which needs its own qualifying days and its own consistency check.</p>
+<p>There is a further wrinkle for traders who expect the cap to rise with the account. The cap is set per payout number rather than per size, so a $300,000 account does not start with a larger first request in the same proportion. What a larger account buys is a shorter route to the qualifying total, not a larger single withdrawal, and a trader who buys a large size to take one large payout has bought the wrong product.</p>
+<p>The correct planning assumption is therefore a schedule, not a withdrawal. Six payouts with rising caps, each needing five qualifying days and a consistent shape, is the shape of the funded account's life. The <a href="/blog/apex-payout-rules.html">payout rules page</a> sets out that schedule in full, with the numbers by size.</p>
+
+<figure>
+  <img src="/assets/img/payout-timeline.svg" alt="Six checkpoints before money leaves the firm, from the payout request to the payment landing in the trader's account" width="1000" height="420" loading="lazy">
+  <figcaption>A request is a chain of six checkpoints. A refusal is one checkpoint answering, not the whole chain failing.</figcaption>
+</figure>
+
+<h2 id="schedule">Planning the six requests</h2>
+<figure>
+  <img src="/assets/img/apex-denial-timeline.svg" alt="A timeline showing two large sessions producing 6000 dollars, a request refused at 58 percent, ten ordinary days of 200 dollars and an approved request at 44 percent" width="1000" height="340" loading="lazy">
+  <figcaption>The account was never in trouble. Only the shape of its profit was.</figcaption>
+</figure>
+<p>The cap ladder turns the funded account into a schedule, and the schedule is easier to run than a single large withdrawal. Six requests with rising caps, each needing five qualifying days and a clean consistency figure, is a twelve to sixteen week plan on a $50,000 account, and every week of it is decided in advance rather than at the moment the balance looks good.</p>
+<p>Write the plan as a table before the first request, and fill in the actuals as they happen. The columns that matter are the five that govern each request: the qualifying day count, the balance against the net, the profit above the net, the best day against the total since the last approved request, and the cap for that request number.</p>
+<div class="table-scroll">
+  <table>
+    <thead>
+      <tr><th>Request</th><th>Cap on a $50,000 account</th><th>Qualifying days needed</th><th>Balance to clear</th><th>Note</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>First</td><td>$1,500</td><td>5</td><td>$52,600</td><td>Leave $1,000 to $1,500 above the net after withdrawal</td></tr>
+      <tr><td>Second</td><td>Higher than the first</td><td>5</td><td>Net plus $500</td><td>Balance resets just above the net, so the rebuild is short</td></tr>
+      <tr><td>Third</td><td>Rising again</td><td>5</td><td>Net plus $500</td><td>The consistency test now has a new sample to measure</td></tr>
+      <tr><td>Fourth to sixth</td><td>Up to $3,000 by the sixth</td><td>5 each</td><td>Net plus $500</td><td>The account completes its cycle after the sixth approved payout</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>Two decisions belong in the plan rather than in the moment. The first is how much to withdraw. Taking the cap every time keeps the balance at the floor of eligibility and makes each subsequent request slower, because the cushion above the net has to be rebuilt from zero. Taking the cap minus $1,000 costs a little profit and removes a week of waiting from every later request. The second is when to stop. An account that has paid six times has produced its full schedule, and the next decision is whether to repeat at the same size or move up, which is a sizing question rather than a payout one.</p>
+<p>There is also a market reason to schedule rather than to improvise. A funded account that is always a few hundred dollars from a request has to be traded defensively, which is the correct way to trade it; an account that is always close to the next withdrawal pays less attention to the next period of volatility. A written schedule makes the defensive choice the default and removes the daily decision about whether to press.</p>
+<p>Keep the request dates and the dashboard balances in one place. A payout history written down is the only way to see the pattern in your own refusals, and the pattern is usually one condition rather than six.</p>
+
+<h2 id="delay">Delay or cancellation</h2>
+<p>Only two of the six conditions can end the account rather than delay a payment. Falling back through the safety net with a live position can breach the funded threshold, and that ends the account. A verification mismatch that is never corrected leaves the balance sitting in an account that cannot pay, which is a cancellation in effect if not in name.</p>
+<div class="table-scroll">
+  <table>
+    <thead>
+      <tr><th>Refusal</th><th>Money lost?</th><th>Time to fix</th><th>Fix</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Qualifying days</td><td>No</td><td>1–5 trading days</td><td>Trade to clear the daily minimum, not to a large total</td></tr>
+      <tr><td>Under the safety net</td><td>No</td><td>Days to weeks</td><td>Keep size, keep trading; the net is a fixed level</td></tr>
+      <tr><td>Under $500</td><td>No</td><td>1–2 sessions</td><td>Build $500 above the net before requesting</td></tr>
+      <tr><td>Consistency</td><td>No</td><td>5–10 trading days</td><td>Add ordinary qualifying days to dilute the best day</td></tr>
+      <tr><td>Identity or payment</td><td>No, but delays</td><td>1–5 calendar days</td><td>Correct the detail and resubmit</td></tr>
+      <tr><td>Request cap</td><td>No</td><td>Next cycle</td><td>Plan six requests instead of one withdrawal</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>The two exceptions deserve one line each, because both are avoidable and neither looks dangerous at the time. Falling back through the net happens when a payout is taken to the floor of eligibility and the next session opens with a normal loss; the buffer of $1,000 above the net prevents it. An uncorrected verification mismatch happens when the request is sent first and the document is found afterwards; completing verification early prevents it.</p>
+<p>Read the second column: none of these loses money. That is the reassuring part, and it is also the part that makes denial so frustrating, because the money exists and the account that earned it is healthy. A refusal is a schedule problem, and schedules can be planned for.</p>
+
+<h2 id="prevent">How to never see this page again</h2>
+<p>Every refusal on this page is a condition that can be met before the request, and five habits meet all of them. None of the habits is about trading better. They are about the order in which the account is run.</p>
+<ul>
+  <li><strong>Count the days first.</strong> Five qualifying days, each above the minimum for the size, before any other arithmetic. The count is the gate that hides the payout button.</li>
+  <li><strong>Keep a cushion above the net.</strong> Target the net plus $1,000 to $1,500 rather than the net plus $500. The extra $500 to $1,000 is the difference between one request and two.</li>
+  <li><strong>Pace the profit.</strong> Five days at $300 pay out sooner than one day at $1,500 and four at $150, because the second shape fails the consistency test at the request.</li>
+  <li><strong>Verify before the fifth day.</strong> Identity and payment method saved and matched while the account is still building, not after the button appears.</li>
+  <li><strong>Write the schedule down.</strong> Six request numbers, six caps, one table. The cap is a plan, not an obstacle.</li>
+</ul>
+<p>The habits compound in one direction. A trader who paces the funded account from the first session meets the consistency test without thinking about it, clears the net in ordinary days rather than in one heroic one, and never has a request refused for shape. A trader who trades the funded account like an evaluation meets the first request with a dominant day and spends the next two weeks undoing it.</p>
+<p>There is one habit worth naming separately, because it costs more than the others: reading the dashboard. The qualifying day count, the balance, the net and the best day are all on the account page, and none of them requires support to explain. A request that is refused was refused because one of those four numbers was not what the trader believed it was, and the belief is free to check.</p>
+
+<h2 id="support">What to write to support</h2>
+<p>When a refusal has no stated condition, or a request sits in review without an explanation, the useful message is short and specific. Three parts: the account number, the request date, and the one condition you believe is satisfied, with the figure you are reading it from.</p>
+<p>A message that says “my payout was denied, why?” gets the published rules back. A message that says “request submitted on the 14th, five qualifying days closed above $200 between the 2nd and the 9th, balance $52,640 against a net of $52,100, best day 38% of the profit since the last request — which condition is not met?” gets a specific answer, and a specific answer can be acted on.</p>
+<p>Two rules keep that exchange useful. Do not open a second request while the first is in review, because the second resets the review and adds days. And keep the copies: the dashboard balance on the request date, the payout table as it stood, and the published qualifying-day minimum for the size. Firms revise terms, and the version attached to the account on the request date is the one that decides.</p>
+
+<h2 id="fix">How to fix each one</h2>
+<p>The fixes are mechanical, and they all point at the same habit: check the six conditions before the request, in the order the platform checks them.</p>
+<ul>
+  <li><strong>Count the qualifying days</strong> from the funded account, not from the evaluation. Five days each above the minimum for the size.</li>
+  <li><strong>Subtract the net</strong> from the current balance and compare the remainder with $500. If it is smaller, keep trading at the same size.</li>
+  <li><strong>Divide the best day</strong> by the total profit since the last payout. If the answer is 50% or more, plan ordinary days rather than a large one.</li>
+  <li><strong>Verify early.</strong> Identity and payment details before the fifth qualifying day, not after the request.</li>
+  <li><strong>Plan the ladder.</strong> Six requests with rising caps, rather than one withdrawal at the end.</li>
+  <li><strong>Keep the screenshot.</strong> The payout table as it stood on the day of the request, because terms are revised and the version attached to the account is the one that governs.</li>
+</ul>
+<p>If the account is genuinely blocked — a refusal with no stated condition, or a request that stays in review without explanation — the useful action is to write to support with the account number, the request date and the specific condition you believe is satisfied. A request quoting the published figure and the dashboard balance gets a specific answer, and a specific answer can be acted on. The <a href="/blog/funded-account-payout-process.html">general payout process guide</a> covers the same steps for other firms, and the <a href="/prop-firms/apex.html">Apex rulebook</a> lists every published figure with the date it was read.</p>
+
+<section class="section tight">
+  <div class="wrap narrow">
+    <h2 id="questions">Common questions</h2>
+
+<details class="faq"><summary>Why is my Apex payout button not showing?</summary><div class="faq-a"><p>Because an earlier condition has not been met: fewer than five qualifying days, a balance below the safety net, or profit above the net under $500. On a $50,000 account the balance has to reach $52,600 before the option appears.</p></div></details>
+
+<details class="faq"><summary>What is the fastest route to a first Apex payout?</summary><div class="faq-a"><p>Five qualifying days at the minimum for the size, a balance above the net plus $500, and no day holding half the profit. On a $50,000 account that is five sessions of about $200 to $300 each, which reaches $52,600 in a week and passes the consistency test without any added days.</p></div></details>
+
+<details class="faq"><summary>Why was my request paid at less than I asked for?</summary><div class="faq-a"><p>Because of the request cap for that payout number. The request is processed at the cap and the excess stays in the account, waiting for the next request with its own qualifying days.</p></div></details>
+
+<details class="faq"><summary>Do the qualifying days reset after each payout?</summary><div class="faq-a"><p>Yes. Each request needs its own five qualifying days and its own consistency figure, measured since the last approved payout. A day counted for one request is not counted again for the next.</p></div></details>
+
+<details class="faq"><summary>Does a denied Apex payout close the account?</summary><div class="faq-a"><p>No. A refusal on days, net, minimum, consistency or the cap leaves the account open and the profit intact. Only a breach of the funded threshold ends it.</p></div></details>
+
+<details class="faq"><summary>How do I fix a failed consistency test?</summary><div class="faq-a"><p>Add ordinary qualifying days. With $6,000 of profit and a $3,500 best day the share is 58%; ten $200 days brings it to 44% and the request passes. Do not add another large day, because it makes the share worse.</p></div></details>
+
+<details class="faq"><summary>Is the $500 minimum per request or per account?</summary><div class="faq-a"><p>Per request, at every account size. It sits on top of the safety net, so the minimum balance to request is the net plus $500 — $52,600 on a $50,000 account.</p></div></details>
+
+<details class="faq"><summary>Can I withdraw more than the request cap?</summary><div class="faq-a"><p>No. The request is processed at the cap for that payout number and the excess stays in the account. The cap rises with each approved payout, from $1,500 on the first to $3,000 on the sixth on a $50,000 account.</p></div></details>
+
+<details class="faq"><summary>Do evaluation profits count toward the payout?</summary><div class="faq-a"><p>No. The funded account is a separate account with its own threshold and its own safety net. Profit made during the evaluation qualifies the trader for funding and does not count toward the first request.</p></div></details>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="wrap cta-band-inner">
+    <div>
+      <h2>Passed, then stuck at the payout?</h2>
+      <p>Flat <strong>$220</strong> to pass the evaluation. The payout plan that follows is arithmetic — and it is written before the first request.</p>
+    </div>
+    <a class="btn btn-primary" href="/contact.html">Start an evaluation</a>
+  </div>
+</section>
+
+<section class="section tight">
+  <div class="wrap narrow">
+    <h2>Related reading</h2>
+    <ul class="link-list">
+      <li><a href="/blog/apex-payout-rules.html">Apex payout rules: every gate and every cap</a></li>
+      <li><a href="/blog/apex-trader-funding-first-payout-timeline.html">Apex first payout timeline</a></li>
+      <li><a href="/blog/apex-evaluation-rules-2026.html">Apex evaluation rules 2026</a></li>
+      <li><a href="/blog/apex-account-sizes-explained.html">Apex account sizes explained</a></li>
+      <li><a href="/blog/funded-account-payout-process.html">The funded account payout process</a></li>
+      <li><a href="/prop-firms/apex.html">Apex rules in cash</a></li>
+      <li><a href="/tools/rule-checklist-generator.html">Rule checklist generator</a></li>
+      <li><a href="/reviews/prop-firm-passing-service-reviews.html">Reviews of the passing service</a></li>
+      <li><a href="/passed-challenges.html">Passed challenges and certificates</a></li>
+    </ul>
+    <p class="disclaimer">Payout conditions, qualifying-day minimums, caps and consistency thresholds are set by the firm and revised without notice. The figures here describe the structure published by Apex Trader Funding and should be confirmed on the plan being traded. ElitePropX is an independent service and is not affiliated with, endorsed by or sponsored by any proprietary trading firm. Trading futures involves substantial risk of loss; this page is general information, not financial advice.</p>
+  </div>
+</section>

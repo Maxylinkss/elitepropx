@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="460" viewBox="0 0 1000 460" role="img" aria-label="Five cards listing the five events that end an Apex evaluation: the threshold reached, the daily limit reached, the contract cap exceeded, a news window traded and a hold rule broken, each with the moment it is visible" font-family="Arial, Helvetica, 'Segoe UI', sans-serif">
+  <rect width="1000" height="460" fill="#fff"/>
+  <text x="50" y="52" font-size="13" font-weight="800" letter-spacing="3" fill="#0e9f6e">FIVE WAYS IT ENDS</text>
+  <text x="50" y="88" font-size="28" font-weight="800" fill="#0b1220">Every ending is visible before the trade</text>
+  <text x="50" y="114" font-size="14" fill="#6b7a92">None of these depends on a forecast. Each one is a number or a window you can read in the plan.</text>
+
+  <g>
+    <rect x="48" y="150" width="165" height="196" rx="12" fill="#f4f7fc" stroke="#dbe3ef"/>
+    <text x="72" y="186" font-size="22" font-weight="800" fill="#0e9f6e">01</text>
+    <text x="72" y="218" font-size="14" font-weight="800" fill="#0b1220">Floor hit</text>
+    <text x="72" y="246" font-size="12" fill="#6b7a92">Equity touches the</text>
+    <text x="72" y="264" font-size="12" fill="#6b7a92">trailing floor, live</text>
+    <text x="72" y="282" font-size="12" fill="#6b7a92">or at the close.</text>
+    <text x="72" y="318" font-size="11.5" font-weight="700" fill="#0a7d57">On the dashboard</text>
+  </g>
+  <g>
+    <rect x="233" y="150" width="165" height="196" rx="12" fill="#f4f7fc" stroke="#dbe3ef"/>
+    <text x="257" y="186" font-size="22" font-weight="800" fill="#0e9f6e">02</text>
+    <text x="257" y="218" font-size="14" font-weight="800" fill="#0b1220">Daily limit</text>
+    <text x="257" y="246" font-size="12" fill="#6b7a92">Equity falls the</text>
+    <text x="257" y="264" font-size="12" fill="#6b7a92">published figure</text>
+    <text x="257" y="282" font-size="12" fill="#6b7a92">in one session.</text>
+    <text x="257" y="318" font-size="11.5" font-weight="700" fill="#0a7d57">By size, EOD only</text>
+  </g>
+  <g>
+    <rect x="418" y="150" width="165" height="196" rx="12" fill="#f4f7fc" stroke="#dbe3ef"/>
+    <text x="442" y="186" font-size="22" font-weight="800" fill="#0e9f6e">03</text>
+    <text x="442" y="218" font-size="14" font-weight="800" fill="#0b1220">Contract cap</text>
+    <text x="442" y="246" font-size="12" fill="#6b7a92">More open at one</text>
+    <text x="442" y="264" font-size="12" fill="#6b7a92">instant than the</text>
+    <text x="442" y="282" font-size="12" fill="#6b7a92">plan allows.</text>
+    <text x="442" y="318" font-size="11.5" font-weight="700" fill="#0a7d57">A count, not a loss</text>
+  </g>
+  <g>
+    <rect x="603" y="150" width="165" height="196" rx="12" fill="#f4f7fc" stroke="#dbe3ef"/>
+    <text x="627" y="186" font-size="22" font-weight="800" fill="#0e9f6e">04</text>
+    <text x="627" y="218" font-size="14" font-weight="800" fill="#0b1220">News window</text>
+    <text x="627" y="246" font-size="12" fill="#6b7a92">A position opened</text>
+    <text x="627" y="264" font-size="12" fill="#6b7a92">inside the minutes</text>
+    <text x="627" y="282" font-size="12" fill="#6b7a92">around a release.</text>
+    <text x="627" y="318" font-size="11.5" font-weight="700" fill="#0a7d57">Window published</text>
+  </g>
+  <g>
+    <rect x="788" y="150" width="165" height="196" rx="12" fill="#f4f7fc" stroke="#dbe3ef"/>
+    <text x="812" y="186" font-size="22" font-weight="800" fill="#0e9f6e">05</text>
+    <text x="812" y="218" font-size="14" font-weight="800" fill="#0b1220">Hold rule</text>
+    <text x="812" y="246" font-size="12" fill="#6b7a92">A position carried</text>
+    <text x="812" y="264" font-size="12" fill="#6b7a92">through the close</text>
+    <text x="812" y="282" font-size="12" fill="#6b7a92">or the weekend.</text>
+    <text x="812" y="318" font-size="11.5" font-weight="700" fill="#0a7d57">Stated on the plan</text>
+  </g>
+
+  <text x="50" y="392" font-size="13.5" fill="#3d4a61">Four of the five are arithmetic. The fifth, the news window, is a clock. Neither is a matter of opinion.</text>
+  <text x="50" y="418" font-size="13.5" fill="#3d4a61">The profit target is not on this list, because missing it does not end an account.</text>
+</svg>

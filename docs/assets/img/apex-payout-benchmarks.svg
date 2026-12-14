@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" role="img" aria-label="Payout figures by account size: minimum balance needed to request a payout and the first and sixth per-request caps on 25000, 50000, 100000 and 150000 dollar accounts" font-family="Arial, Helvetica, 'Segoe UI', sans-serif">
+  <rect width="1000" height="520" fill="#fff"/>
+  <text x="50" y="52" font-size="13" font-weight="800" letter-spacing="3" fill="#0e9f6e">SIZE BY SIZE</text>
+  <text x="50" y="88" font-size="28" font-weight="800" fill="#0b1220">The same rules, four different price tags</text>
+  <text x="50" y="114" font-size="14" fill="#6b7a92">Minimum balance to request a first payout, and how far one request can go.</text>
+
+  <g font-size="12">
+    <text x="70" y="156" font-size="11.5" fill="#6b7a92">Minimum balance to request</text>
+    <rect x="70" y="166" width="120" height="26" rx="4" fill="#0e9f6e"/>
+    <text x="200" y="185" fill="#0a7d57">$26,600 on $25k</text>
+    <rect x="70" y="200" width="230" height="26" rx="4" fill="#0e9f6e"/>
+    <text x="310" y="219" fill="#0a7d57">$52,600 on $50k</text>
+    <rect x="70" y="234" width="450" height="26" rx="4" fill="#0e9f6e"/>
+    <text x="530" y="253" fill="#0a7d57">$103,600 on $100k</text>
+    <rect x="70" y="268" width="680" height="26" rx="4" fill="#0e9f6e"/>
+    <text x="760" y="287" fill="#0a7d57">$154,600 on $150k</text>
+  </g>
+
+  <g font-size="12">
+    <text x="70" y="330" font-size="11.5" fill="#6b7a92">First request cap</text>
+    <rect x="70" y="340" width="120" height="26" rx="4" fill="#9fc2e4"/>
+    <text x="200" y="359" fill="#3d4a61">$1,500 on $50k</text>
+  </g>
+  <g font-size="12">
+    <text x="70" y="400" font-size="11.5" fill="#6b7a92">Sixth request cap</text>
+    <rect x="70" y="410" width="240" height="26" rx="4" fill="#4f92cf"/>
+    <text x="320" y="429" fill="#3d4a61">$3,000 on the same account</text>
+  </g>
+
+  <rect x="560" y="322" width="380" height="130" rx="12" fill="#f4f7fc" stroke="#dbe3ef"/>
+  <text x="582" y="350" font-size="13" font-weight="800" fill="#0b1220">Why the net, not the target, sets the pace</text>
+  <text x="582" y="374" font-size="12" fill="#3d4a61">A larger account has a larger net in dollars,</text>
+  <text x="582" y="394" font-size="12" fill="#3d4a61">but the same percentage gap from the start.</text>
+  <text x="582" y="418" font-size="12" fill="#3d4a61">Time to the first request is the same at every</text>
+  <text x="582" y="438" font-size="12" fill="#3d4a61">size if the risk per trade scales with it.</text>
+
+  <text x="50" y="486" font-size="13" fill="#3d4a61">Figures follow the payout table published for the intraday Performance Account and should be re-read on the plan page before a request.</text>
+</svg>

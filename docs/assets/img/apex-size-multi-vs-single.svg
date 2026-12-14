@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="480" viewBox="0 0 1000 480" role="img" aria-label="Two 25000 dollar Apex accounts with separate targets and thresholds compared with one 50000 dollar account that has the same total threshold and a single larger target" font-family="Arial, Helvetica, 'Segoe UI', sans-serif">
+  <rect width="1000" height="480" fill="#fff"/>
+  <text x="50" y="52" font-size="13" font-weight="800" letter-spacing="3" fill="#0e9f6e">SPLIT OR CONCENTRATE</text>
+  <text x="50" y="88" font-size="28" font-weight="800" fill="#0b1220">The same money, two different risks</text>
+  <text x="50" y="114" font-size="14" fill="#6b7a92">Two attempts cost the same as one. They do not carry the same exposure to a bad week.</text>
+
+  <rect x="50" y="150" width="430" height="230" rx="14" fill="#f4f7fc" stroke="#dbe3ef"/>
+  <text x="74" y="184" font-size="14" font-weight="800" fill="#0b1220">Two $25,000 accounts</text>
+  <g font-size="12.5" fill="#3d4a61">
+    <text x="74" y="216">Target $1,500 each — $3,000 in total</text>
+    <text x="74" y="238">Threshold $1,000 each — $2,000 in total</text>
+  </g>
+  <rect x="74" y="258" width="180" height="52" rx="10" fill="#fff" stroke="#0e9f6e"/>
+  <text x="164" y="282" font-size="12" font-weight="700" fill="#0a7d57" text-anchor="middle">Account one</text>
+  <text x="164" y="299" font-size="11.5" fill="#6b7a92" text-anchor="middle">independent of two</text>
+  <rect x="272" y="258" width="180" height="52" rx="10" fill="#fff" stroke="#0e9f6e"/>
+  <text x="362" y="282" font-size="12" font-weight="700" fill="#0a7d57" text-anchor="middle">Account two</text>
+  <text x="362" y="299" font-size="11.5" fill="#6b7a92" text-anchor="middle">one may be lost</text>
+  <text x="74" y="342" font-size="12.5" font-weight="700" fill="#0a7d57">Two chances, and a lost attempt halves the plan</text>
+  <text x="74" y="362" font-size="12" fill="#6b7a92">Wider fees, more admin, more platform windows</text>
+
+  <rect x="520" y="150" width="430" height="230" rx="14" fill="#f4f7fc" stroke="#dbe3ef"/>
+  <text x="544" y="184" font-size="14" font-weight="800" fill="#0b1220">One $50,000 account</text>
+  <g font-size="12.5" fill="#3d4a61">
+    <text x="544" y="216">Target $3,000 — one larger job</text>
+    <text x="544" y="238">Threshold $2,000 — the same total room</text>
+  </g>
+  <rect x="544" y="258" width="382" height="52" rx="10" fill="#fff" stroke="#b7791f"/>
+  <text x="735" y="282" font-size="12" font-weight="700" fill="#b7791f" text-anchor="middle">A single attempt</text>
+  <text x="735" y="299" font-size="11.5" fill="#6b7a92" text-anchor="middle">one bad week ends the whole plan</text>
+  <text x="544" y="342" font-size="12.5" font-weight="700" fill="#b7791f">Cheaper per attempt, simpler to run</text>
+  <text x="544" y="362" font-size="12" fill="#6b7a92">One plan, one set of numbers, one payout ladder</text>
+
+  <text x="50" y="424" font-size="13.5" fill="#3d4a61">Traders who have never passed usually do better with two small attempts. Traders who know their own variance</text>
+  <text x="50" y="448" font-size="13.5" fill="#3d4a61">usually prefer one large one, because the fee per dollar of target is lower and the admin is half.</text>
+</svg>

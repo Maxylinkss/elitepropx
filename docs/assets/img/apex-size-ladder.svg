@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-label="Apex account sizes from 25000 to 300000 dollars with target, threshold and the ratio between them, rising from 1.5 times at 25000 to 4.5 times at 300000" font-family="Arial, Helvetica, 'Segoe UI', sans-serif">
+  <rect width="1000" height="560" fill="#fff"/>
+  <text x="50" y="52" font-size="13" font-weight="800" letter-spacing="3" fill="#0e9f6e">THE SIZE LADDER</text>
+  <text x="50" y="88" font-size="28" font-weight="800" fill="#0b1220">One list, six different jobs</text>
+  <text x="50" y="114" font-size="14" fill="#6b7a92">The ratio is the target divided by the threshold: how many full drawdowns the account has to earn.</text>
+
+  <g font-size="11.5" font-weight="700" fill="#8a97ab" letter-spacing="1">
+    <text x="60" y="152">SIZE</text>
+    <text x="230" y="152">TARGET</text>
+    <text x="360" y="152">THRESHOLD</text>
+    <text x="520" y="152">TARGET ÷ THRESHOLD</text>
+  </g>
+  <line x1="50" y1="162" x2="950" y2="162" stroke="#dbe3ef"/>
+
+  <g font-size="13.5">
+    <rect x="50" y="172" width="900" height="50" rx="8" fill="#f4f7fc"/>
+    <text x="60" y="203" font-weight="800" fill="#0b1220">$25,000</text>
+    <text x="230" y="203" fill="#3d4a61">$1,500</text>
+    <text x="360" y="203" fill="#3d4a61">$1,000</text>
+    <rect x="520" y="189" width="6" height="16" rx="3" fill="#0e9f6e"/>
+    <text x="536" y="203" font-weight="700" fill="#0a7d57">1.5×</text>
+
+    <rect x="50" y="230" width="900" height="50" rx="8" fill="#fff"/>
+    <text x="60" y="261" font-weight="800" fill="#0b1220">$50,000</text>
+    <text x="230" y="261" fill="#3d4a61">$3,000</text>
+    <text x="360" y="261" fill="#3d4a61">$2,000</text>
+    <rect x="520" y="247" width="6" height="16" rx="3" fill="#0e9f6e"/>
+    <text x="536" y="261" font-weight="700" fill="#0a7d57">1.5×</text>
+
+    <rect x="50" y="288" width="900" height="50" rx="8" fill="#f4f7fc"/>
+    <text x="60" y="319" font-weight="800" fill="#0b1220">$100,000</text>
+    <text x="230" y="319" fill="#3d4a61">$6,000</text>
+    <text x="360" y="319" fill="#3d4a61">$3,000</text>
+    <rect x="520" y="305" width="70" height="16" rx="3" fill="#0e9f6e"/>
+    <text x="602" y="319" font-weight="700" fill="#0a7d57">2.0×</text>
+
+    <rect x="50" y="346" width="900" height="50" rx="8" fill="#fff"/>
+    <text x="60" y="377" font-weight="800" fill="#0b1220">$150,000</text>
+    <text x="230" y="377" fill="#3d4a61">$9,000</text>
+    <text x="360" y="377" fill="#3d4a61">$4,000</text>
+    <rect x="520" y="363" width="105" height="16" rx="3" fill="#b7791f"/>
+    <text x="637" y="377" font-weight="700" fill="#b7791f">2.25×</text>
+
+    <rect x="50" y="404" width="900" height="50" rx="8" fill="#f4f7fc"/>
+    <text x="60" y="435" font-weight="800" fill="#0b1220">$250,000</text>
+    <text x="230" y="435" fill="#3d4a61">$15,000</text>
+    <text x="360" y="435" fill="#3d4a61">$4,000</text>
+    <rect x="520" y="421" width="315" height="16" rx="3" fill="#d9534f"/>
+    <text x="847" y="435" font-weight="700" fill="#d9534f">3.75×</text>
+
+    <rect x="50" y="462" width="900" height="50" rx="8" fill="#fff"/>
+    <text x="60" y="493" font-weight="800" fill="#0b1220">$300,000</text>
+    <text x="230" y="493" fill="#3d4a61">$18,000</text>
+    <text x="360" y="493" fill="#3d4a61">$4,000</text>
+    <rect x="520" y="479" width="420" height="16" rx="3" fill="#d9534f"/>
+    <text x="932" y="493" font-weight="700" fill="#fff" text-anchor="end">4.5×</text>
+  </g>
+
+  <text x="50" y="540" font-size="13.5" fill="#3d4a61">The threshold stops at $4,000. Everything above that point adds target without adding room.</text>
+</svg>

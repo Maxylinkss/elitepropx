@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-label="Six payout gates in order: activate the account within 7 days, five qualifying days, safety net, 500 dollar minimum request, 50 percent consistency, review and payment" font-family="Arial, Helvetica, 'Segoe UI', sans-serif">
+  <rect width="1000" height="560" fill="#fff"/>
+  <text x="50" y="52" font-size="13" font-weight="800" letter-spacing="3" fill="#0e9f6e">PAYOUT GATES</text>
+  <text x="50" y="88" font-size="28" font-weight="800" fill="#0b1220">Six gates between a pass and the money</text>
+  <text x="50" y="116" font-size="14" fill="#6b7a92">They run in order. Only two of them can be cleared by trading.</text>
+
+  <g font-size="12">
+    <rect x="50" y="146" width="290" height="150" rx="14" fill="#f4f7fc" stroke="#dbe3ef"/>
+    <circle cx="80" cy="176" r="15" fill="#0e9f6e"/>
+    <text x="80" y="181" font-size="13" font-weight="800" fill="#fff" text-anchor="middle">1</text>
+    <text x="106" y="181" font-size="16" font-weight="800" fill="#0b1220">Activate the pass</text>
+    <text x="70" y="212" fill="#3d4a61">7 calendar days from the pass.</text>
+    <text x="70" y="234" fill="#3d4a61">Miss the window and the pass is</text>
+    <text x="70" y="256" fill="#3d4a61">forfeit. A one-time activation fee.</text>
+    <text x="70" y="278" font-size="11.5" fill="#6b7a92">Clock: calendar · Not tradeable</text>
+
+    <rect x="355" y="146" width="290" height="150" rx="14" fill="#f4f7fc" stroke="#dbe3ef"/>
+    <circle cx="385" cy="176" r="15" fill="#0e9f6e"/>
+    <text x="385" y="181" font-size="13" font-weight="800" fill="#fff" text-anchor="middle">2</text>
+    <text x="411" y="181" font-size="16" font-weight="800" fill="#0b1220">Five qualifying days</text>
+    <text x="375" y="212" fill="#3d4a61">5 trading days on the funded account,</text>
+    <text x="375" y="234" fill="#3d4a61">each clearing the minimum daily profit</text>
+    <text x="375" y="256" fill="#3d4a61">for the size ($100 to $300).</text>
+    <text x="375" y="278" font-size="11.5" fill="#6b7a92">Clock: trading days · Not consecutive</text>
+
+    <rect x="660" y="146" width="290" height="150" rx="14" fill="#f4f7fc" stroke="#dbe3ef"/>
+    <circle cx="690" cy="176" r="15" fill="#0e9f6e"/>
+    <text x="690" y="181" font-size="13" font-weight="800" fill="#fff" text-anchor="middle">3</text>
+    <text x="716" y="181" font-size="16" font-weight="800" fill="#0b1220">Clear the safety net</text>
+    <text x="680" y="212" fill="#3d4a61">Balance must sit above the drawdown</text>
+    <text x="680" y="234" fill="#3d4a61">limit plus $100 — $52,100 on a $50k</text>
+    <text x="680" y="256" fill="#3d4a61">intraday account.</text>
+    <text x="680" y="278" font-size="11.5" fill="#6b7a92">Measure: balance · Held for life</text>
+
+    <rect x="50" y="316" width="290" height="150" rx="14" fill="#f4f7fc" stroke="#dbe3ef"/>
+    <circle cx="80" cy="346" r="15" fill="#0e9f6e"/>
+    <text x="80" y="351" font-size="13" font-weight="800" fill="#fff" text-anchor="middle">4</text>
+    <text x="106" y="351" font-size="16" font-weight="800" fill="#0b1220">$500 minimum request</text>
+    <text x="70" y="382" fill="#3d4a61">A request below $500 is not offered,</text>
+    <text x="70" y="404" fill="#3d4a61">whatever the account size. Profit</text>
+    <text x="70" y="426" fill="#3d4a61">above the net plus $500 is the floor.</text>
+    <text x="70" y="448" font-size="11.5" fill="#6b7a92">Floor: $52,600 on a $50k account</text>
+
+    <rect x="355" y="316" width="290" height="150" rx="14" fill="#f4f7fc" stroke="#dbe3ef"/>
+    <circle cx="385" cy="346" r="15" fill="#0e9f6e"/>
+    <text x="385" y="351" font-size="13" font-weight="800" fill="#fff" text-anchor="middle">5</text>
+    <text x="411" y="351" font-size="16" font-weight="800" fill="#0b1220">50% consistency</text>
+    <text x="375" y="382" fill="#3d4a61">No single day may hold 50% or more</text>
+    <text x="375" y="404" fill="#3d4a61">of profit since the last payout. Legacy</text>
+    <text x="375" y="426" fill="#3d4a61">accounts use 30%.</text>
+    <text x="375" y="448" font-size="11.5" fill="#6b7a92">Shape of profit, not the total</text>
+
+    <rect x="660" y="316" width="290" height="150" rx="14" fill="#f4f7fc" stroke="#dbe3ef"/>
+    <circle cx="690" cy="346" r="15" fill="#0e9f6e"/>
+    <text x="690" y="351" font-size="13" font-weight="800" fill="#fff" text-anchor="middle">6</text>
+    <text x="716" y="351" font-size="16" font-weight="800" fill="#0b1220">Review, then payment</text>
+    <text x="680" y="382" fill="#3d4a61">Identity check and request review.</text>
+    <text x="680" y="404" fill="#3d4a61">Payment to the approved method.</text>
+    <text x="680" y="426" fill="#3d4a61">Repeat up to six times per account.</text>
+    <text x="680" y="448" font-size="11.5" fill="#6b7a92">Cap rises with each payout</text>
+  </g>
+  <text x="50" y="516" font-size="13.5" fill="#3d4a61">Most traders plan for gate 2 and are refused at gate 5. The consistency test is measured on the shape of the profit, not on its size.</text>
+</svg>

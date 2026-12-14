@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" role="img" aria-label="A ten-session Apex attempt on a 50000 dollar account: the balance line rises toward the 53000 target while the trailing floor rises underneath it, and by session four the distance to the target equals the distance to the floor" font-family="Arial, Helvetica, 'Segoe UI', sans-serif">
+  <rect width="1000" height="520" fill="#fff"/>
+  <text x="50" y="52" font-size="13" font-weight="800" letter-spacing="3" fill="#0e9f6e">TEN-SESSION ATTEMPT</text>
+  <text x="50" y="88" font-size="28" font-weight="800" fill="#0b1220">The target shrinks. The floor does not.</text>
+  <text x="50" y="114" font-size="14" fill="#6b7a92">$50,000 account, $3,000 target, $2,000 trailing threshold, traded at $300 a session.</text>
+
+  <g stroke="#e5ebf4" stroke-width="1">
+    <line x1="90" y1="172" x2="950" y2="172"/>
+    <line x1="90" y1="301" x2="950" y2="301"/>
+    <line x1="90" y1="430" x2="950" y2="430"/>
+  </g>
+  <g font-size="12" fill="#8a97ab" text-anchor="end">
+    <text x="80" y="176">$53,000</text>
+    <text x="80" y="305">$50,000</text>
+    <text x="80" y="434">$47,000</text>
+  </g>
+
+  <line x1="90" y1="172" x2="950" y2="172" stroke="#0e9f6e" stroke-width="1.6" stroke-dasharray="7 6"/>
+  <text x="948" y="164" font-size="12" font-weight="700" fill="#0a7d57" text-anchor="end">Target $53,000</text>
+
+  <polyline points="100,387 191,383 282,383 373,361 464,340 555,340 646,318 737,288 828,275 919,258" fill="none" stroke="#d9534f" stroke-width="2.6" stroke-linejoin="round"/>
+  <polyline points="100,301 191,288 282,292 373,275 464,253 555,258 646,232 737,202 828,189 919,172" fill="none" stroke="#0b1220" stroke-width="3" stroke-linejoin="round"/>
+  <g fill="#0b1220">
+    <circle cx="100" cy="301" r="3.4"/><circle cx="191" cy="288" r="3.4"/><circle cx="282" cy="292" r="3.4"/>
+    <circle cx="373" cy="275" r="3.4"/><circle cx="464" cy="253" r="3.4"/><circle cx="555" cy="258" r="3.4"/>
+    <circle cx="646" cy="232" r="3.4"/><circle cx="737" cy="202" r="3.4"/><circle cx="828" cy="189" r="3.4"/>
+    <circle cx="919" cy="172" r="3.4"/>
+  </g>
+
+  <g stroke="#8a97ab" stroke-width="1.4">
+    <line x1="464" y1="248" x2="464" y2="178"/>
+    <line x1="464" y1="258" x2="464" y2="335"/>
+  </g>
+  <g fill="#8a97ab">
+    <polygon points="464,172 459,182 469,182"/>
+    <polygon points="464,341 459,331 469,331"/>
+  </g>
+  <text x="452" y="212" font-size="12.5" font-weight="700" fill="#0a7d57" text-anchor="end">$1,900 to the target</text>
+  <text x="452" y="302" font-size="12.5" font-weight="700" fill="#d9534f" text-anchor="end">$2,000 of room</text>
+
+  <text x="800" y="243" font-size="13" font-weight="700" fill="#0b1220" text-anchor="end">Balance</text>
+  <text x="620" y="372" font-size="13" font-weight="700" fill="#d9534f" text-anchor="end">Trailing floor</text>
+  <g font-size="11.5" fill="#8a97ab" text-anchor="middle">
+    <text x="100" y="450">1</text><text x="191" y="450">2</text><text x="282" y="450">3</text>
+    <text x="373" y="450">4</text><text x="464" y="450">5</text><text x="555" y="450">6</text>
+    <text x="646" y="450">7</text><text x="737" y="450">8</text><text x="828" y="450">9</text>
+    <text x="919" y="450">10</text>
+  </g>
+  <text x="920" y="470" font-size="11.5" fill="#8a97ab" text-anchor="end">session</text>
+
+  <text x="50" y="492" font-size="13.5" fill="#3d4a61">By session five the two distances are the same. From there, one ordinary loss is a fifth of the work undone.</text>
+</svg>

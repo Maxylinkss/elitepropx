@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340" role="img" aria-label="A timeline of a refused Apex payout and its fix: two large sessions produce 6000 dollars with a best day of 3500, the request is refused at 58 percent, ten ordinary days of 200 dollars follow, and the request is approved at 44 percent" font-family="Arial, Helvetica, 'Segoe UI', sans-serif">
+  <rect width="1000" height="480" fill="#fff"/>
+  <text x="50" y="52" font-size="13" font-weight="800" letter-spacing="3" fill="#0e9f6e">FROM REFUSAL TO PAYMENT</text>
+  <text x="50" y="88" font-size="28" font-weight="800" fill="#0b1220">The fix is ordinary days, not a bigger one</text>
+  <text x="50" y="114" font-size="14" fill="#6b7a92">The same account, the same profit total, a different shape. Nothing was broken in between.</text>
+
+  <rect x="60" y="152" width="200" height="140" rx="12" fill="#e8f6ef" stroke="#0e9f6e"/>
+  <text x="82" y="182" font-size="12" font-weight="700" fill="#0a7d57">DAYS 1–2</text>
+  <text x="82" y="214" font-size="20" font-weight="800" fill="#0b1220">+$6,000</text>
+  <text x="82" y="240" font-size="12.5" fill="#3d4a61">best day $3,500</text>
+  <text x="82" y="264" font-size="12" fill="#6b7a92">Two dominant sessions</text>
+
+  <rect x="280" y="152" width="190" height="140" rx="12" fill="#fdf1f0" stroke="#e2a6a2"/>
+  <text x="302" y="182" font-size="12" font-weight="700" fill="#d9534f">REQUEST</text>
+  <text x="302" y="214" font-size="20" font-weight="800" fill="#d9534f">58%</text>
+  <text x="302" y="240" font-size="12.5" fill="#3d4a61">Refused</text>
+  <text x="302" y="264" font-size="12" fill="#6b7a92">One day over half</text>
+
+  <rect x="490" y="152" width="230" height="140" rx="12" fill="#f4f7fc" stroke="#dbe3ef"/>
+  <text x="512" y="182" font-size="12" font-weight="700" fill="#6b7a92">TEN DAYS LATER</text>
+  <text x="512" y="214" font-size="20" font-weight="800" fill="#0b1220">+$2,000</text>
+  <text x="512" y="240" font-size="12.5" fill="#3d4a61">ten days at +$200</text>
+  <text x="512" y="264" font-size="12" fill="#6b7a92">Each one qualifies</text>
+
+  <rect x="740" y="152" width="190" height="140" rx="12" fill="#e8f6ef" stroke="#0e9f6e"/>
+  <text x="762" y="182" font-size="12" font-weight="700" fill="#0a7d57">REQUEST</text>
+  <text x="762" y="214" font-size="20" font-weight="800" fill="#0a7d57">44%</text>
+  <text x="762" y="240" font-size="12.5" fill="#3d4a61">Approved</text>
+  <text x="762" y="264" font-size="12" fill="#6b7a92">Under the limit</text>
+
+  <g stroke="#8a97ab" stroke-width="1.4">
+    <line x1="264" y1="222" x2="276" y2="222"/>
+    <line x1="474" y1="222" x2="486" y2="222"/>
+    <line x1="724" y1="222" x2="736" y2="222"/>
+  </g>
+  <g fill="#8a97ab">
+    <polygon points="280,222 270,217 270,227"/>
+    <polygon points="490,222 480,217 480,227"/>
+    <polygon points="740,222 730,217 730,227"/>
+  </g>
+
+  <text x="50" y="320" font-size="12.5" fill="#6b7a92">A second large day would have taken the share above 58%, not below it. Only ordinary days move the answer.</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="500" viewBox="0 0 1000 500" role="img" aria-label="Apex payout minimums by account size: minimum profit on a qualifying day of 100 to 300 dollars, safety net, and the minimum balance to request a payout, which is the net plus 500 dollars" font-family="Arial, Helvetica, 'Segoe UI', sans-serif">
+  <rect width="1000" height="500" fill="#fff"/>
+  <text x="50" y="52" font-size="13" font-weight="800" letter-spacing="3" fill="#0e9f6e">PAYOUT MINIMUMS</text>
+  <text x="50" y="88" font-size="28" font-weight="800" fill="#0b1220">A bigger account needs bigger days</text>
+  <text x="50" y="114" font-size="14" fill="#6b7a92">A qualifying day must close above a minimum that rises with the size. A $150 day qualifies twice at $25,000 and never at $150,000.</text>
+
+  <g font-size="11.5" font-weight="700" fill="#8a97ab" letter-spacing="1">
+    <text x="60" y="152">SIZE</text>
+    <text x="210" y="152">QUALIFYING DAY</text>
+    <text x="420" y="152">SAFETY NET</text>
+    <text x="640" y="152">MIN BALANCE TO REQUEST</text>
+  </g>
+  <line x1="50" y1="162" x2="950" y2="162" stroke="#dbe3ef"/>
+
+  <g font-size="13.5">
+    <rect x="50" y="172" width="900" height="52" rx="8" fill="#f4f7fc"/>
+    <text x="60" y="204" font-weight="800" fill="#0b1220">$25,000</text>
+    <text x="210" y="204" fill="#3d4a61">$100</text>
+    <text x="420" y="204" fill="#3d4a61">$26,100</text>
+    <text x="640" y="204" fill="#3d4a61">$26,600</text>
+
+    <rect x="50" y="232" width="900" height="52" rx="8" fill="#fff"/>
+    <text x="60" y="264" font-weight="800" fill="#0b1220">$50,000</text>
+    <text x="210" y="264" fill="#3d4a61">$200</text>
+    <text x="420" y="264" fill="#3d4a61">$52,100</text>
+    <text x="640" y="264" fill="#3d4a61">$52,600</text>
+
+    <rect x="50" y="292" width="900" height="52" rx="8" fill="#f4f7fc"/>
+    <text x="60" y="324" font-weight="800" fill="#0b1220">$100,000</text>
+    <text x="210" y="324" fill="#3d4a61">$250</text>
+    <text x="420" y="324" fill="#3d4a61">$103,100</text>
+    <text x="640" y="324" fill="#3d4a61">$103,600</text>
+
+    <rect x="50" y="352" width="900" height="52" rx="8" fill="#fff"/>
+    <text x="60" y="384" font-weight="800" fill="#0b1220">$150,000</text>
+    <text x="210" y="384" font-weight="700" fill="#d9534f">$300</text>
+    <text x="420" y="384" fill="#3d4a61">$154,100</text>
+    <text x="640" y="384" fill="#3d4a61">$154,600</text>
+  </g>
+
+  <text x="50" y="440" font-size="13.5" fill="#3d4a61">Every row adds the same $500 request minimum to its net. The gap that decides the size is the qualifying day, not the balance.</text>
+  <text x="50" y="464" font-size="13.5" fill="#3d4a61">A method that produces $150 days pays on the smallest size and waits forever on the largest.</text>
+</svg>

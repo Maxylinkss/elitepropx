@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="480" viewBox="0 0 1000 480" role="img" aria-label="A 1000 dollar daily loss limit on a 50000 dollar end-of-day account split into three trades of 200 dollars with 400 dollars unused, compared with the same 600 dollar loss on an intraday account where 1400 dollars of room remains and the session stays open" font-family="Arial, Helvetica, 'Segoe UI', sans-serif">
+  <rect width="1000" height="480" fill="#fff"/>
+  <text x="50" y="52" font-size="13" font-weight="800" letter-spacing="3" fill="#0e9f6e">DAILY LIMIT</text>
+  <text x="50" y="88" font-size="28" font-weight="800" fill="#0b1220">A budget, then a floor with no budget</text>
+  <text x="50" y="114" font-size="14" fill="#6b7a92">Same trader, same $600 loss, two Apex products on the same $50,000 size.</text>
+
+  <text x="50" y="162" font-size="14" font-weight="800" fill="#0b1220">End-of-day plan: daily loss limit $1,000</text>
+  <rect x="90" y="178" width="164" height="46" rx="8" fill="#e8f6ef" stroke="#0e9f6e"/>
+  <rect x="254" y="178" width="164" height="46" rx="8" fill="#e8f6ef" stroke="#0e9f6e"/>
+  <rect x="418" y="178" width="164" height="46" rx="8" fill="#e8f6ef" stroke="#0e9f6e"/>
+  <rect x="582" y="178" width="328" height="46" rx="8" fill="#f4f7fc" stroke="#dbe3ef"/>
+  <g font-size="13" font-weight="700" text-anchor="middle">
+    <text x="172" y="207" fill="#0a7d57">−$200</text>
+    <text x="336" y="207" fill="#0a7d57">−$200</text>
+    <text x="500" y="207" fill="#0a7d57">−$200</text>
+    <text x="746" y="207" fill="#6b7a92">$400 unused</text>
+  </g>
+  <g font-size="11.5" fill="#8a97ab" text-anchor="middle">
+    <text x="172" y="245">trade one</text>
+    <text x="336" y="245">trade two</text>
+    <text x="500" y="245">trade three</text>
+  </g>
+  <text x="50" y="278" font-size="13.5" fill="#3d4a61">Three losing trades end the day at −$600. The account keeps $400 of budget and stays healthy.</text>
+
+  <text x="50" y="330" font-size="14" font-weight="800" fill="#0b1220">Intraday plan: trailing threshold $2,000, no daily figure</text>
+  <rect x="90" y="346" width="246" height="46" rx="8" fill="#fdf1f0" stroke="#e2a6a2"/>
+  <rect x="336" y="346" width="574" height="46" rx="8" fill="#f4f7fc" stroke="#dbe3ef"/>
+  <text x="213" y="375" font-size="13" font-weight="700" fill="#d9534f" text-anchor="middle">−$600</text>
+  <text x="623" y="375" font-size="13" font-weight="700" fill="#6b7a92" text-anchor="middle">$1,400 of room left — and the session is still open</text>
+  <text x="50" y="424" font-size="13.5" fill="#3d4a61">The daily limit is a wall the platform puts up. The threshold is the account's own end, and only your judgment stops the day.</text>
+</svg>

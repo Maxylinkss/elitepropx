@@ -1,10 +1,241 @@
 ---
-title: Apex Account Sizes Explained | 2026
-desc: Apex Account Sizes Explained: Account size changes the dollar value of every rule but not the percentage mechanics. Includes the arithmetic, the rule checks…
+title: "Apex Account Sizes Explained: 25k to 300k in Cash"
+desc: "Apex account sizes explained: target, threshold, daily limit and contract cap at 25k, 50k, 100k, 150k, 250k and 300k, how the fee compares with the target, and which size fits your method."
 path: /blog/apex-account-sizes-explained.html
-type: page
-h1: Apex Account Sizes Explained
-noindex: true
-redirect: /blog/apex-trader-funding-complete-guide.html
-generator: content-system
+type: article
+h1: Apex account sizes explained, size by size
+kicker: Firm rules
+crumb: Apex account sizes
+section: Rules
+sectionUrl: /blog/
+date: 2026-12-14
+updated: 2026-12-14
+priority: 0.7
 ---
+
+<section class="page-head">
+  <div class="wrap narrow">
+    <p class="kicker">Firm rules · reviewed December 2026</p>
+    <h1>Apex account sizes explained, size by size</h1>
+    <p class="lede">A bigger Apex account is not a better Apex account. The target scales with the size, the loss threshold stops scaling, and the contract cap scales again — so the ratio between the number you must earn and the room you are given changes as you move up the list. This page puts every size side by side in dollars, converts each one into room per contract, and gives three checks that decide which size to buy without guessing.</p>
+  </div>
+</section>
+
+<section class="section tight">
+  <div class="wrap narrow">
+    <div class="keypoints">
+      <h2>Key takeaways</h2>
+      <ul>
+        <li>Sizes run from $25,000 to $300,000, with the target set at roughly 6% of the account at every tier.</li>
+        <li>The threshold rises from $1,000 to $4,000 and then stops, which makes the largest accounts the tightest in ratio.</li>
+        <li>Target divided by threshold gives the number of full drawdowns the account has to earn: 1.5 at $25,000 and 4.5 at $300,000.</li>
+        <li>The contract cap scales with size, so room per contract does not improve as fast as the dollar figures suggest.</li>
+        <li>The right size is the largest one whose threshold absorbs at least six consecutive losses at your real risk per trade.</li>
+        <li>The fee should be compared against the target, not against another firm's fee.</li>
+      </ul>
+    </div>
+    <div class="toc">
+      <p>Contents</p>
+      <ol>
+        <li><a href="#table">Every size in one table</a></li>
+        <li><a href="#ratio">The ratio that decides difficulty</a></li>
+        <li><a href="#room">Room per contract</a></li>
+        <li><a href="#cap">The contract cap by size</a></li>
+        <li><a href="#fee">Fee against target</a></li>
+        <li><a href="#multi">One large account or several small ones</a></li>
+        <li><a href="#choose">Three checks before you buy</a></li>
+        <li><a href="#records">Sizing from your own records</a></li>
+        <li><a href="#funded">What changes on the funded side</a></li>
+        <li><a href="#downsize">When to move down a size</a></li>
+        <li><a href="#questions">Common questions</a></li>
+      </ol>
+    </div>
+
+<h2 id="table">Every size in one table</h2>
+<p>The published parameters are per size, and reading them in one table is the fastest way to see that the structure is not proportional. Targets scale at about 6% throughout. The threshold does not: it climbs from $1,000 at the smallest size to $4,000 and then holds, while the account size keeps doubling.</p>
+<div class="table-scroll">
+  <table>
+    <thead>
+      <tr><th>Account</th><th>Target</th><th>Threshold</th><th>Daily limit (EOD)</th><th>Target ÷ threshold</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>$25,000</td><td>$1,500</td><td>$1,000</td><td>$500</td><td>1.5×</td></tr>
+      <tr><td>$50,000</td><td>$3,000</td><td>$2,000</td><td>$1,000</td><td>1.5×</td></tr>
+      <tr><td>$100,000</td><td>$6,000</td><td>$3,000</td><td>$1,500</td><td>2.0×</td></tr>
+      <tr><td>$150,000</td><td>$9,000</td><td>$4,000</td><td>$2,000</td><td>2.25×</td></tr>
+      <tr><td>$250,000</td><td>$15,000</td><td>$4,000</td><td>$2,000</td><td>3.75×</td></tr>
+      <tr><td>$300,000</td><td>$18,000</td><td>$4,000</td><td>$2,000</td><td>4.5×</td></tr>
+    </tbody>
+  </table>
+</div>
+<figure>
+  <img src="/assets/img/apex-size-ladder.svg" alt="Apex account sizes from 25000 to 300000 dollars with the target, the threshold and the ratio between them, rising from 1.5 times at 25000 to 4.5 times at 300000" width="1000" height="560" loading="lazy">
+  <figcaption>Six sizes, six different jobs. The bar is the amount of work per dollar of room.</figcaption>
+</figure>
+<p>Read down the last column. A $25,000 account must earn one and a half times its own threshold. A $300,000 account must earn four and a half times its own. The dollars are larger at the top of the table and the job is harder, which contradicts the intuition that a bigger account is a bigger opportunity with the same rules.</p>
+<p>Two caveats before using those figures. First, firms revise parameters, so confirm the row for the size in your cart on the plan page and keep a copy of it. Second, the daily limit column applies to the end-of-day plans; the intraday plans run without a separate daily figure, and the live threshold does that work instead. The <a href="/blog/apex-evaluation-rules-2026.html">evaluation rules page</a> covers the trail in detail.</p>
+
+<p>A third caveat is about the plan page itself. Each size is sold with its own parameters attached, and the same brand sells more than one product: an end-of-day trail and an intraday trail are different instruments at the same size. Before choosing a row in the table above, confirm which trail model the plan uses, because the threshold column describes the plan's own threshold and not a universal one. A trader who compares an end-of-day threshold on one size with an intraday threshold on another is comparing two products and calling it a size decision.</p>
+<p>The table also hides a decision that the firm leaves open. Where a size is offered with a monthly element and with a one-off fee, the same size appears twice at different prices for the same parameters. Choose on cost per expected pass rather than on the sticker, and remember that the monthly version rewards finishing quickly, which is the habit that breaks attempts at the end.</p>
+
+<h2 id="ratio">The ratio that decides difficulty</h2>
+<p>Target divided by threshold is the single most useful number on this page, because it converts two published figures into a statement about how many times the account has to survive. A ratio of 1.5 means the account could, in principle, be lost once and still have enough time to be rebuilt before the target is reached. A ratio of 4.5 means the account must earn four and a half times its own failure distance without ever touching it.</p>
+<p>The ratio also sets the number of trades. If your method risks a tenth of the threshold per trade, the expected number of trades to finish is ten times the ratio. At $25,000 that is fifteen trades; at $300,000 it is forty-five. A method with a 45% hit rate and a 2:1 reward has a positive expectancy and will still find forty-five trades a much harder sequence than fifteen, because the probability of a long enough losing streak inside the larger sample is higher.</p>
+<p>A third reading of the same ratio is the one that decides a purchase. Multiply the ratio by the number of attempts you expect to need. If your record says one pass in three attempts, a $50,000 account at a ratio of 1.5 costs four and a half ratios of work before the fee produces anything, and a $300,000 account at 4.5 costs thirteen and a half. The larger size does not reward a better trader; it multiplies whatever the record already says.</p>
+<p>There is a second, less obvious effect. The larger the ratio, the longer the account stays in the trailing phase, and the trailing phase is where the floor chases the peak. A $300,000 account spends most of its attempt with a floor rising beneath it, so the size that is safe on day one is too large by day twenty. Small accounts reach their target before the trail has had much time to bite, which is why they are the more forgiving instrument for the same method.</p>
+
+<h2 id="room">Room per contract</h2>
+<figure>
+  <img src="/assets/img/futures-contract-size.svg" alt="Micro and full-size Nasdaq contracts compared by dollar value per point, showing why the same stop in points produces different dollar risk per contract" width="940" height="520" loading="lazy">
+  <figcaption>The threshold is in dollars. Every sizing decision has to pass through the value of a point.</figcaption>
+</figure>
+<figure>
+  <img src="/assets/img/mnq-point-value.svg" alt="One Nasdaq micro point read four ways: dollars per contract, ticks, dollars on three contracts and dollars on ten contracts" width="940" height="520" loading="lazy">
+  <figcaption>Every row of the table below is this figure, scaled by the number of contracts held.</figcaption>
+</figure>
+<p>Converting the threshold into points is what makes it usable at the desk. The threshold is a dollar figure; a position is a number of contracts; and the distance between them is the points the market may travel against the position before the account ends.</p>
+<div class="table-scroll">
+  <table>
+    <thead>
+      <tr><th>Account</th><th>Threshold</th><th>1 contract</th><th>3 contracts</th><th>6 contracts</th><th>10 contracts</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>$25,000</td><td>$1,000</td><td>500 pts</td><td>167 pts</td><td>83 pts</td><td>50 pts</td></tr>
+      <tr><td>$50,000</td><td>$2,000</td><td>1,000 pts</td><td>333 pts</td><td>167 pts</td><td>100 pts</td></tr>
+      <tr><td>$100,000</td><td>$3,000</td><td>1,500 pts</td><td>500 pts</td><td>250 pts</td><td>150 pts</td></tr>
+      <tr><td>$150,000</td><td>$4,000</td><td>2,000 pts</td><td>667 pts</td><td>333 pts</td><td>200 pts</td></tr>
+      <tr><td>$300,000</td><td>$4,000</td><td>2,000 pts</td><td>667 pts</td><td>333 pts</td><td>200 pts</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>The point figures assume one MNQ, valued at $2 per point. Read the six-contract column against a normal session range: a Nasdaq opening hour regularly travels more than 167 points, so a $50,000 account holding six micros has less room than the market's ordinary noise. The same account at one contract has 1,000 points, which is a working stop by any standard.</p>
+<p>Two refinements on the research, and both change the answer at the desk. First, the point value differs by instrument, so a stop measured on the Nasdaq micro is not the same dollars as the same number of points on the S&amp;P micro. Do the conversion per instrument rather than once per account. Second, the room that matters is the room at the close, not the room at entry: on an end-of-day account the floor is recalculated from the settled balance, so a position held into the last minutes is measured against a floor that has not yet moved, and the loss it produces is deducted from a balance the floor will later follow.</p>
+<p>Note the last two rows. A $150,000 account and a $300,000 account carry the same threshold, so their point room at the same contract count is identical. What differs is the target: $9,000 against $18,000. Doubling the size doubles what must be earned while leaving the room unchanged, and that is the clearest statement of what the top of the range actually buys.</p>
+
+<h2 id="cap">The contract cap by size</h2>
+<p>Before the cap, one point about the two sizes at the top of the list. A $150,000 account and a $300,000 account carry the same threshold and the same daily limit, so the cap and the room per contract are the same. The only difference is the target. That means the entire extra fee at the top of the range buys a larger number to reach, not a larger cushion to reach it with, and any method that was stretched at $150,000 will fail at $300,000 for exactly the same reasons, only faster.</p>
+<p>Each size carries a maximum number of contracts held at once, and the cap scales upward with the account. The cap is a count of open contracts at any instant, including hedged positions, so two opposite contracts count as two.</p>
+<p>The cap and the threshold are not independent, and the interaction is where most sizing mistakes live. A cap of ten contracts on a $50,000 account permits a position whose 100-point stop is the account's whole room. The permission is real; using it is not survivable. What matters is the count at which the stop sits inside a third of the threshold, and that count is generally a third of the published cap.</p>
+<p>Practical rule for any size: take the threshold, divide by three, and divide again by your stop distance in points and by the value of a point. On a $100,000 account with a $3,000 threshold and a 120-point stop on MNQ, that is $1,000 divided by 240, which is four contracts. If the plan's cap is fifteen, the working number is still four. The <a href="/tools/position-size-calculator.html">position size calculator</a> does the same arithmetic from a dollar budget rather than from a contract limit.</p>
+
+<h2 id="fee">Fee against target</h2>
+<p>Prices move with promotions, and the only accurate figure is the one on the checkout page at the moment of purchase. What can be compared without a current price is the structure of the cost: what the fee buys, how many attempts it covers, and what the target is worth relative to it.</p>
+<p>Two comparisons are worth making before choosing a size. The first is fee per dollar of target. If a $50,000 account costs a given price for a $3,000 target and a $150,000 account costs roughly twice as much for a $9,000 target, the larger size is better value per dollar earned — but only if the probability of finishing is the same, and the ratio table says it is not.</p>
+<p>The second is cost per expected pass. If you finish roughly one attempt in three, the honest cost is three fees, and comparing that figure with the payout later available is the only comparison that reflects reality. Traders who compare sticker prices between firms are comparing the least informative number on the page.</p>
+<p>There is a fourth comparison that most buyers never run: the fee against the qualifying day. A size whose qualifying day is $300 asks for a method that produces $300 days. If your average winning day is $220, the larger size is a fee paid for an account that cannot pay out, whatever the target says. The fee is only worth paying at a size where both the evaluation and the payout side are reachable by the same method.</p>
+<p>A fifth, harder to price: the fee against the time. Every week an attempt stays open is a week of attention, and attention is the input that is actually finite. Two attempts bought at once need two sets of decisions per session during any week they overlap, and a trader running three accounts is usually trading one badly and two by luck. If the choice is between one larger size and two smaller ones, price in the hours.</p>
+<p>A third element deserves a line of its own: recurring charges. Where a size carries a monthly element, the cost of a slow attempt rises with every week it stays open, which creates pressure to finish quickly and therefore to increase size at exactly the wrong moment. A one-off fee on a smaller size is often the cheaper instrument for a paced plan.</p>
+
+<h2 id="multi">One large account or several small ones</h2>
+<figure>
+  <img src="/assets/img/apex-size-multi-vs-single.svg" alt="Two 25000 dollar Apex accounts with separate targets and thresholds compared with one 50000 dollar account that carries the same total threshold and a single larger target" width="1000" height="480" loading="lazy">
+  <figcaption>Same money, same total room, different number of ways to lose it.</figcaption>
+</figure>
+<p>The same money can buy one large evaluation or several small ones, and the ratio table makes the choice less obvious than it looks. Two $25,000 accounts carry $2,000 of combined threshold and two independent chances at a $1,500 target. One $50,000 account carries $2,000 of threshold and a single $3,000 target. The dollars are identical and the risk is not: independent attempts diversify a bad week, a single larger attempt concentrates it.</p>
+<p>There is a third arrangement that traders discover late: one large account traded at the risk of a small one. It keeps the lower fee per dollar of target, keeps a single set of numbers, and produces a curve made of many small days, which is exactly the shape the consistency test rewards. Its cost is time, because the target is reached at the pace of the smaller account. For a trader with a method that produces steady $200 days, that combination often passes and pays where two parallel attempts produce one pass and one blown account.</p>
+<p>Against that, the larger single account is cheaper per attempt and simpler to run, because one plan, one set of numbers and one payout schedule. Traders who have passed before and know their own variance usually prefer the concentration. Traders who have failed several attempts at one size are usually better served by two smaller attempts at the same total cost, because two accounts let one be traded conservatively while the other is traded to a deadline.</p>
+<p>Apex does allow multiple accounts, subject to the firm's own limits on how many may be held at once, so this is a real choice rather than a thought experiment. Confirm the current limit before buying a second one; the terms for holding several accounts are published separately from the evaluation parameters.</p>
+
+<h2 id="choose">Three checks before you buy</h2>
+<figure>
+  <img src="/assets/img/apex-size-pace-budget.svg" alt="Bar chart comparing a session pace of one tenth of the target with the daily loss limit at each Apex size, from 30 percent at 25000 dollars to 90 percent at 300000 dollars" width="1000" height="520" loading="lazy">
+  <figcaption>The green bar is what an average session must earn. The grey bar is what a bad one may cost.</figcaption>
+</figure>
+<p>Three checks, in this order, pick a size without guesswork.</p>
+<p><strong>One: consecutive losses.</strong> Take your real average risk per trade from your own records — not the figure you would like — and divide the threshold by it. If the result is below six, the size is too large for the method and the attempt is measuring luck. A trader risking $400 a trade needs a $2,400 threshold to survive six, which points at the $100,000 tier rather than the $50,000 one.</p>
+<p>One refinement on that check. Use the average loss from the last fifty trades rather than from the lifetime record, because a method that has been improving will look worse than it is and a method that has been degrading will look better. If the two averages differ by more than a third, the method is still changing and no size is safe to buy yet; the honest step is to trade a demo account at the intended risk until two consecutive months agree, then buy the size the stable figure points at.</p>
+<p><strong>Two: pace against the daily limit.</strong> Divide the target by ten to get a session pace, and compare it with the daily figure. If the pace is more than a third of the daily limit, no bad session is survivable and the plan is asking to be rushed. On a $50,000 account the pace is $300 against a $1,000 limit, a comfortable ratio. On a $300,000 account the pace is $1,800 against a $2,000 limit, which is a plan with no room for a bad morning.</p>
+<p>A last check of the paperwork costs nothing. Open the plan page for the size in the cart and read the four numbers aloud: target, threshold, daily limit and contract cap. If any of them differs from the table on this page, the table is the older document and the plan page governs. Sizes and parameters change with promotions, and a guide written in December cannot promise what a plan page says in March, so the number that counts is the one attached to the purchase.</p>
+<p><strong>Three: what the pass has to look like.</strong> A size whose target is reachable in two dominant sessions produces an account that may fail the consistency test at payout. A size whose target requires fifteen to twenty ordinary sessions produces a curve that pays out. If the method only produces large days, buy the smaller size and spread the target over more of them. The <a href="/blog/apex-payout-rules.html">payout rules</a> explain why the shape matters as much as the total.</p>
+
+<h2 id="records">Sizing from your own records</h2>
+<p>The three checks above work from published figures. The fourth check works from the only data that describes your method: the last two hundred trades, taken from a broker statement rather than from memory. Four numbers from that record pick a size with less guessing than any table.</p>
+<p>The first number is the average loss per trade, in dollars, including the trades that were cut early. Not the planned stop and not the best month. The second is the longest run of consecutive losses, in trades. The third is the average profit per winning day. The fourth is the share of the profit held by your best day over the sample.</p>
+<p>Those four answer the four questions the size asks. Average loss times the longest losing run gives the cash the account must absorb without ending, which is the threshold requirement. Average profit per winning day against the qualifying-day minimum says whether the size can pay out at all. The best-day share says whether the consistency test will hold.</p>
+<div class="table-scroll">
+  <table>
+    <thead>
+      <tr><th>From the record</th><th>Example figure</th><th>What it decides</th><th>Size it points to</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Average loss per trade</td><td>$380</td><td>Threshold must hold six losses</td><td>$100,000 ($3,000)</td></tr>
+      <tr><td>Longest losing run</td><td>7 trades</td><td>Threshold must hold the run, not the average</td><td>$100,000 ($3,000)</td></tr>
+      <tr><td>Average winning day</td><td>$180</td><td>Qualifying day at $200 or less</td><td>$50,000 or below</td></tr>
+      <tr><td>Best day share</td><td>41%</td><td>Under 50% before any added day</td><td>Any size, if the pace is kept</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>Those four rows disagree, and the disagreement is the answer. The loss figures point at $100,000 and the payout minimum points at $50,000. A trader in that position has two honest options: trade the $100,000 account at the risk that fits $50,000, which doubles the number of sessions needed, or buy the $50,000 account and accept a threshold that holds five losses rather than seven.</p>
+<p>Most traders take the third option, which is to buy the $100,000 account and keep the risk that produced the $380 average, and that is the same decision as buying a smaller cushion than the method needs. The records do not choose the size. They show which of the two numbers has to give.</p>
+<p>One correction is worth making before the arithmetic. If the record includes a period in which size was increased after a good week, the average loss is inflated by the same habit that will fail the evaluation, and the longest losing run is understated. Take the losses from the first half of the sample, before the increase, and use those. The <a href="/tools/rule-checklist-generator.html">rule checklist generator</a> turns the final figures into the list to check before buying.</p>
+
+<h2 id="funded">What changes on the funded side</h2>
+<p>Passing converts the account into a funded one with its own numbers, and the size you passed on is the size you keep. The threshold on the funded account stops rising at the starting balance plus $100 — $50,100 on a $50,000 account — once the peak reaches the starting balance plus the drawdown plus $100. From that point profit becomes real room rather than relocation, which is the first time in the account's life that retained profit makes it safer.</p>
+<p>The payout side then adds conditions that have nothing to do with the size of the account: five qualifying days at a minimum daily profit of $100 to $300 by size, a safety net to clear, a $500 minimum request, and the consistency test. Because the minimum daily profit rises with the size, a larger account needs larger days to qualify, and a trader whose method produces small steady sessions may find a smaller size easier to pay out even though it stalls earlier at the evaluation. The <a href="/blog/apex-payout-denied.html">payout refusal cases</a> show how that mismatch appears in practice.</p>
+<figure>
+  <img src="/assets/img/apex-size-payout-mins.svg" alt="Apex payout minimums by size: a qualifying day of 100 to 300 dollars, the safety net, and the minimum balance to request, which is the net plus 500 dollars" width="1000" height="500" loading="lazy">
+  <figcaption>The qualifying day is the number that separates the sizes after the pass. The balance is only a subtraction.</figcaption>
+</figure>
+<p>One consequence is worth stating plainly: the best size for passing is not always the best size for getting paid. If your method produces $150 days reliably, a $25,000 account qualifies on every one of them and a $150,000 account qualifies on none, because the minimum daily profit is $300 there. Choose the size on the payout side of the bridge as well as the evaluation side.</p>
+
+<section class="section tight">
+  <div class="wrap narrow">
+    <h2 id="downsize">When to move down a size</h2>
+<p>A trader who has failed twice at the same size should treat the third attempt as a test of the diagnosis rather than of the market. Moving down a size is the cheapest way to remove two variables at once: the ratio falls toward 1.5, and the qualifying day falls to $200 or $100, which makes the payout side easier for a method that produces modest days.</p>
+<p>The signal to move down is not a losing attempt. It is a losing attempt whose loss happened at the end, after the floor had risen close to the balance, or one that was ended by a rule rather than by the market. The first says the size was too large for the pace; the second says the plan was not read. Only the first is fixed by buying smaller, and the second is fixed by reading the plan page before paying for it.</p>
+<p>The cost of moving down is time. A $25,000 account takes the same number of sessions as a $50,000 one if the risk scales with the size, but it produces half the profit when the pass converts into a funded account, and the request cap ladder starts at the same $1,500 where the size allows it. Traders who intend to trade this for years usually settle one size below the largest they can afford precisely because the smaller one survives a month they did not plan for.</p>
+<p>Moving down is not a permanent admission. It is one funded cycle at a size that fits the method, which produces a payment history rather than a certificate. A trader who has been paid twice at $50,000 knows more about their own consistency than a trader holding a passed $300,000 evaluation that has never cleared its net.</p>
+<p>The opposite move — up a size after a pass — deserves the same restraint. Passing at $50,000 does not prove the method at $150,000, because the threshold there is twice the size against a target three times larger, and the qualifying day rises from $200 to $300. A trader whose sessions average $250 can pass a $50,000 attempt and struggle to qualify a single day at $150,000. Take one funded cycle at the size that worked before buying a larger evaluation.</p>
+
+<h2 id="questions">Common questions</h2>
+
+<details class="faq"><summary>What Apex account sizes are available?</summary><div class="faq-a"><p>$25,000, $50,000, $100,000, $150,000, $250,000 and $300,000 per account, with the target at about 6% of each. Confirm the exact list on the plan page, because the lineup changes with promotions.</p></div></details>
+
+<details class="faq"><summary>Do larger Apex accounts have larger drawdown?</summary><div class="faq-a"><p>Yes in dollars, no in ratio. The threshold rises from $1,000 to $4,000 and then stops, while the target keeps scaling. A $300,000 account carries the same $4,000 threshold as a $150,000 one but twice the target.</p></div></details>
+
+<details class="faq"><summary>Which size is easiest to pass?</summary><div class="faq-a"><p>The smaller ones, measured as target divided by threshold: 1.5× at $25,000 and $50,000, rising to 4.5× at $300,000. Fewer full drawdowns must be earned before the target is reached.</p></div></details>
+
+<details class="faq"><summary>How many contracts can I trade at each size?</summary><div class="faq-a"><p>The cap scales with the account and is published per plan. Use the working count instead: threshold divided by three, then divided by stop distance and point value. That number is usually about a third of the published cap.</p></div></details>
+
+<details class="faq"><summary>Can I hold more than one Apex account?</summary><div class="faq-a"><p>The firm allows multiple accounts within limits it publishes separately. Two small accounts at the same total cost as one larger one give two independent attempts, which usually suits a trader who has already failed at one size.</p></div></details>
+
+<details class="faq"><summary>Is a $300,000 Apex account harder than a $50,000 one?</summary><div class="faq-a"><p>Yes, in ratio. It asks for $18,000 against a $4,000 threshold, a ratio of 4.5, where the $50,000 account asks for $3,000 against $2,000, a ratio of 1.5. The same method needs three times the work and has the same room per dollar of target.</p></div></details>
+
+<details class="faq"><summary>Does the daily loss limit change with size?</summary><div class="faq-a"><p>On end-of-day plans it runs from $500 at $25,000 to $2,000 at $150,000 and above, and it stops rising at the same point as the threshold. The intraday plans carry no separate daily figure.</p></div></details>
+
+<details class="faq"><summary>What is the qualifying day minimum for each size?</summary><div class="faq-a"><p>$100 at $25,000, $200 at $50,000, $250 at $100,000 and $300 at $150,000 and above. Five such days are needed before a payout can be requested, and they need not be consecutive.</p></div></details>
+
+<details class="faq"><summary>Should I buy the size I want to trade or the size I can pass?</summary><div class="faq-a"><p>Buy the size that both passes and pays. The size is kept after the pass, so a size whose qualifying day your method cannot reach produces an account that trades but never withdraws.</p></div></details>
+
+<details class="faq"><summary>Does the fee change with account size?</summary><div class="faq-a"><p>Yes. Price rises with size and moves with promotions, so the only accurate figure is on the checkout page. Compare fee per dollar of target, then multiply by your expected number of attempts.</p></div></details>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="wrap cta-band-inner">
+    <div>
+      <h2>Any size, one flat fee</h2>
+      <p><strong>$220</strong> for an Apex evaluation at the size your method actually fits — not the largest one on the list.</p>
+    </div>
+    <a class="btn btn-primary" href="/contact.html">Start an evaluation</a>
+  </div>
+</section>
+
+<section class="section tight">
+  <div class="wrap narrow">
+    <h2>Related reading</h2>
+    <ul class="link-list">
+      <li><a href="/blog/apex-evaluation-rules-2026.html">Apex evaluation rules 2026</a></li>
+      <li><a href="/blog/apex-drawdown-rules-2026.html">Apex drawdown rules</a></li>
+      <li><a href="/blog/apex-payout-rules.html">Apex payout rules</a></li>
+      <li><a href="/blog/apex-payout-denied.html">Why an Apex payout gets denied</a></li>
+      <li><a href="/prop-firms/apex.html">Apex rules in cash</a></li>
+      <li><a href="/blog/how-much-is-one-micro-nq-point-worth.html">What an MNQ point is worth</a></li>
+      <li><a href="/tools/position-size-calculator.html">Position size calculator</a></li>
+      <li><a href="/tools/rule-checklist-generator.html">Rule checklist generator</a></li>
+      <li><a href="/prop-firm-rules-matrix.html">Prop firm rules matrix</a></li>
+      <li><a href="/passed-challenges.html">Passed challenges and certificates</a></li>
+    </ul>
+    <p class="disclaimer">Account sizes, targets, thresholds, daily limits and contract caps are set by the firm and revised without notice. The figures here describe the structure published by Apex Trader Funding and should be confirmed on the plan being purchased. ElitePropX is an independent service and is not affiliated with, endorsed by or sponsored by any proprietary trading firm. Trading futures involves substantial risk of loss; this page is general information, not financial advice.</p>
+  </div>
+</section>

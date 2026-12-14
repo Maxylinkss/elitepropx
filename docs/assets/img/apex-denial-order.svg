@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600" role="img" aria-label="The six conditions an Apex payout request passes in order: qualifying days, the safety net, the 500 dollar minimum, the consistency test, identity and payment details, and the request cap, each with the point at which it stops a request" font-family="Arial, Helvetica, 'Segoe UI', sans-serif">
+  <rect width="1000" height="600" fill="#fff"/>
+  <text x="50" y="52" font-size="13" font-weight="800" letter-spacing="3" fill="#0e9f6e">THE CHAIN</text>
+  <text x="50" y="88" font-size="28" font-weight="800" fill="#0b1220">Six conditions, checked in this order</text>
+  <text x="50" y="114" font-size="14" fill="#6b7a92">On a $50,000 funded account. The first three decide whether the request can exist at all.</text>
+
+  <g>
+    <rect x="60" y="140" width="500" height="58" rx="10" fill="#f4f7fc" stroke="#dbe3ef"/>
+    <circle cx="94" cy="169" r="15" fill="#0e9f6e"/>
+    <text x="94" y="174" font-size="13" font-weight="800" fill="#fff" text-anchor="middle">1</text>
+    <text x="126" y="166" font-size="13.5" font-weight="800" fill="#0b1220">Five qualifying days</text>
+    <text x="126" y="185" font-size="12" fill="#6b7a92">Each net close above $200 on a $50,000 account</text>
+    <text x="600" y="166" font-size="12" font-weight="700" fill="#d9534f">The button does not appear</text>
+    <text x="600" y="185" font-size="11.5" fill="#8a97ab">delay of 1 to 5 trading days</text>
+
+    <rect x="60" y="214" width="500" height="58" rx="10" fill="#f4f7fc" stroke="#dbe3ef"/>
+    <circle cx="94" cy="243" r="15" fill="#0e9f6e"/>
+    <text x="94" y="248" font-size="13" font-weight="800" fill="#fff" text-anchor="middle">2</text>
+    <text x="126" y="240" font-size="13.5" font-weight="800" fill="#0b1220">Balance above the safety net</text>
+    <text x="126" y="259" font-size="12" fill="#6b7a92">Drawdown plus $100 — $52,100 on this size</text>
+    <text x="600" y="240" font-size="12" font-weight="700" fill="#d9534f">No payout option</text>
+    <text x="600" y="259" font-size="11.5" fill="#8a97ab">delay of days to weeks</text>
+
+    <rect x="60" y="288" width="500" height="58" rx="10" fill="#f4f7fc" stroke="#dbe3ef"/>
+    <circle cx="94" cy="317" r="15" fill="#0e9f6e"/>
+    <text x="94" y="322" font-size="13" font-weight="800" fill="#fff" text-anchor="middle">3</text>
+    <text x="126" y="314" font-size="13.5" font-weight="800" fill="#0b1220">Profit above the net is at least $500</text>
+    <text x="126" y="333" font-size="12" fill="#6b7a92">Request minimum — $52,600 balance on this size</text>
+    <text x="600" y="314" font-size="12" font-weight="700" fill="#d9534f">Request is refused</text>
+    <text x="600" y="333" font-size="11.5" fill="#8a97ab">delay of 1 to 2 sessions</text>
+
+    <rect x="60" y="362" width="500" height="58" rx="10" fill="#fdf1f0" stroke="#e2a6a2"/>
+    <circle cx="94" cy="391" r="15" fill="#b7791f"/>
+    <text x="94" y="396" font-size="13" font-weight="800" fill="#fff" text-anchor="middle">4</text>
+    <text x="126" y="388" font-size="13.5" font-weight="800" fill="#0b1220">Best day under half the profit</text>
+    <text x="126" y="407" font-size="12" fill="#6b7a92">50% consistency, 30% on legacy accounts</text>
+    <text x="600" y="388" font-size="12" font-weight="700" fill="#b7791f">Refused on shape, not size</text>
+    <text x="600" y="407" font-size="11.5" fill="#8a97ab">ten ordinary days fix it</text>
+
+    <rect x="60" y="436" width="500" height="58" rx="10" fill="#f4f7fc" stroke="#dbe3ef"/>
+    <circle cx="94" cy="465" r="15" fill="#0e9f6e"/>
+    <text x="94" y="470" font-size="13" font-weight="800" fill="#fff" text-anchor="middle">5</text>
+    <text x="126" y="462" font-size="13.5" font-weight="800" fill="#0b1220">Identity and payment match</text>
+    <text x="126" y="481" font-size="12" fill="#6b7a92">Name, address and method against the record</text>
+    <text x="600" y="462" font-size="12" font-weight="700" fill="#d9534f">Held in review</text>
+    <text x="600" y="481" font-size="11.5" fill="#8a97ab">calendar days, no trading reason</text>
+
+    <rect x="60" y="510" width="500" height="58" rx="10" fill="#f4f7fc" stroke="#dbe3ef"/>
+    <circle cx="94" cy="539" r="15" fill="#0e9f6e"/>
+    <text x="94" y="544" font-size="13" font-weight="800" fill="#fff" text-anchor="middle">6</text>
+    <text x="126" y="536" font-size="13.5" font-weight="800" fill="#0b1220">Request within the cap</text>
+    <text x="126" y="555" font-size="12" fill="#6b7a92">$1,500 on the first request, $3,000 by the sixth</text>
+    <text x="600" y="536" font-size="12" font-weight="700" fill="#0b1220">Paid at the cap</text>
+    <text x="600" y="555" font-size="11.5" fill="#8a97ab">the excess stays in the account</text>
+  </g>
+</svg>
