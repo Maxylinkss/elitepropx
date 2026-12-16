@@ -59,9 +59,7 @@ schemaService: true
     </div>
     <h2 id="families">Three families, one decision</h2>
     <p>The family choice at Phidias is really a question about the floor. A static floor is the easiest rulebook in this market to trade against, because the room to fail is fixed at purchase and every dollar of profit is banked. A trailing floor is harder, because profit raises the level the account cannot fall below, and a good week leaves less margin than it appears to.</p>
-    <p><strong>Express to Live</strong> is the static family, sold from $25,000 to $150,000 with a drawdown of $500 to $1,000. It has no minimum trading days, no consistency rate and no daily loss limit. Passing the evaluation moves the account to a Cash stage, and reaching the Cash target unlocks the switch to a live funded account.</p>
-    <p><strong>Fundamental</strong> is the conventional family, from $50,000 to $150,000, with an end-of-day trailing drawdown of $2,500 to $4,500 and a three-day minimum. It trades intraday only and pays 80/20.</p>
-    <p><strong>Premium</strong> shares Fundamental's targets and drawdown but allows overnight and weekend holds, requires a single trading day, funds the Cash account in a day, pays out every five days and escalates the split from 75% to 100% across the first five payouts.</p>
+    <p>The range runs from the $25,000 Express tier up to $150,000 on all three families. Express to Live uses a static <strong>$500–$1,000</strong> drawdown; Fundamental and Premium sit at <strong>$2,500–$4,500</strong> trailing from the close. Only Premium allows positions to be held overnight and over the weekend, and only Express to Live avoids a minimum-day count. The table below compares the rules directly, and the <a href="/blog/phidias-prop-firm-review.html">Phidias prop firm review</a> sets out each family in full.</p>
     <div class="table-scroll">
       <table>
         <thead>
@@ -80,8 +78,7 @@ schemaService: true
     </div>
     <p>For a service pass the ordering is unusual. The family with the smallest target and the easiest rulebook is Express to Live, but its drawdown is tiny in dollar terms — $500 on a $25,000 account, $1,000 on a $150,000 one — so the difficulty is concentrated in position sizing rather than in the target. Fundamental and Premium are more forgiving in dollars and less forgiving in structure, because the floor moves.</p>
     <h2 id="e2l">Express to Live: the floor that never moves</h2>
-    <p>A static drawdown is a fixed liquidation level: starting capital minus the drawdown amount, and it stays there for the whole evaluation. On a $50,000 Express to Live account with a $650 drawdown, the failure level is $49,350 from the first session to the last, whether the balance is $49,400 or $54,000.</p>
-    <p>That single property changes the plan more than any other rule in this market. A trailing floor tightens as the account earns, so risk per trade has to fall through the attempt. A static floor does not, so risk per trade can stay constant, and the losing sequence the account can absorb is the same in week four as in week one.</p>
+    <p>Express to Live fixes its liquidation level when the account opens. A $50,000 account with a $650 drawdown fails at $49,350 whatever the balance later becomes, so the cushion grows while the line stays put. That is the opposite of a trailing rulebook, where every new gain lifts the line and narrows the space left for error. The table below shows the fixed floor against a rising balance.</p>
     <div class="table-scroll">
       <table>
         <thead>
@@ -98,8 +95,7 @@ schemaService: true
     <p>The plan handles that by treating the early sessions as the expensive ones. Risk per trade in week one is set from the static buffer rather than from the target, and the pace is deliberately slower than the arithmetic allows, because the buffer does not grow with profit — it only appears to. A trader who increases size once the account is $1,500 up is not risking the same money; they are risking a gain that the floor never recognised.</p>
     <p>There is one more wrinkle worth knowing before a purchase. Express to Live's drawdown is small relative to its target — $650 against $2,500 on the $50,000 — which is a ratio of under 4:1. That ratio is why the family can be passed in a handful of sessions and also why a single oversized position is fatal. The plan's job on this account is to reach a target that is nearly four times the buffer without ever letting one trade risk more than a tenth of it.</p>
     <h2 id="trailing">Fundamental and Premium: the floor that follows</h2>
-    <p>Fundamental and Premium use an end-of-day trailing drawdown, calculated from the day's closing balance. The drawdown only moves up, and only after a close that sets a new peak, so an intraday gain that is given back before the bell does not raise the floor.</p>
-    <p>Take a $100,000 Fundamental account with a $3,000 drawdown and a $6,000 target. On day one it fails at $97,000. If the account closes at $101,000, the floor moves to $98,000; at $103,000, to $100,000. The distance from the peak is always $3,000, and the distance from the starting balance falls by exactly the profit booked.</p>
+    <p>On Fundamental and Premium the floor follows the closing balance. A new end-of-day peak lifts it by the same amount at that close: a $100,000 Fundamental account with a $3,000 drawdown sits on $97,000 at the start and on $100,000 once a close reaches $103,000. Intraday swings that fade before the bell do not move the level, as the table shows.</p>
     <div class="table-scroll">
       <table>
         <thead>
@@ -114,14 +110,13 @@ schemaService: true
       </table>
     </div>
     <p>The table is the argument for reducing size through the attempt. A $300 risk per trade is ten losses of tolerance at the start and ten losses at the end, because the distance to the floor never changes — but the equity cushion above the starting balance disappears, which means the last ten losses are paid out of profit rather than out of the firm's buffer.</p>
-    <p>Premium differs from Fundamental in three ways that matter to a plan. It permits overnight and weekend holds, so a position can be carried through a gap rather than flattened; it requires a single trading day, so the calendar is compressed; and its split escalates across the first five payouts, from 75% to 100%, which changes the economics of the funded stage rather than the evaluation.</p>
+    <p>Three differences on Premium affect the service plan: positions can be carried overnight and across the weekend, a single trading day is enough, and the profit split steps up over the first five payouts. Those points change how the funded stage is handled, while the evaluation is sized the same way as Fundamental.</p>
     <figure>
       <img src="/assets/img/model-fit-flow.svg" alt="Flow diagram contrasting a Phidias static drawdown with an end-of-day trailing drawdown" width="980" height="470" loading="lazy">
-      <figcaption>Static floors keep their distance; trailing floors close it. The plan changes with the arrow.</figcaption>
+      <figcaption>Two floor models, one decision: fixed against end-of-day trailing. The sizing implications differ by family.</figcaption>
     </figure>
     <h2 id="sizing">Sizing contracts when there is no daily stop</h2>
-    <p>With no daily loss limit on any Phidias family, the only intraday brake is the one written into the plan. That makes sizing the entire risk system rather than half of it, and it makes the position cap the second check rather than the first.</p>
-    <p>Position caps scale with the account. Express to Live runs from two E-minis or twenty micros on the $25,000 to nine E-minis or ninety micros on the $150,000. Premium runs to ten E-minis or one hundred micros on the $50,000 and seventeen or one hundred seventy on the $150,000. Those numbers are ceilings, not targets, and a plan that reaches them routinely is a plan with no margin for a wider stop.</p>
+    <p>No family sets a daily loss cap, so the session brake must come from the plan. Position sizing carries the whole of the risk control, with the contract ceiling acting as a backstop rather than the primary limit. The figures below show how wide that ceiling opens at each tier.</p>
     <p>The method is the same as at any futures firm and worth restating because it decides the outcome. A tick is a fixed dollar amount — $1.25 on MES, $2 on MNQ, $0.50 on MYM — so a stop distance converts to a dollar risk per contract, and division gives the contract count. On a $650 Express buffer with $65 of risk per trade, a 12-tick MES stop supports four contracts; on a $3,000 Fundamental buffer with $300 of risk, the same stop supports twenty.</p>
     <div class="table-scroll">
       <table>

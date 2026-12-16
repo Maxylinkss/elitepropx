@@ -565,12 +565,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://elitepropx.com/blog/passing-prop-firm-services.html</loc>
-    <lastmod>2026-11-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://elitepropx.com/blog/pay-to-pass-prop-firm-challenge.html</loc>
     <lastmod>2026-10-27</lastmod>
     <changefreq>monthly</changefreq>
@@ -791,6 +785,12 @@
     <lastmod>2026-11-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://elitepropx.com/blog/topstep-payout-rules.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://elitepropx.com/blog/topstep-vs-tradify-comparison.html</loc>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="540" viewBox="0 0 1000 540" role="img" aria-label="Two Topstep payout paths compared: the Standard path needs five winning days of 150 dollars and caps a request at 50 percent of the balance up to 2000 dollars; the Consistency path needs three trading days and a best day at or below 40 percent, with a cap up to 3000 dollars on a 50 thousand dollar account" font-family="Arial, Helvetica, 'Segoe UI', sans-serif">
+  <rect width="1000" height="540" fill="#fff"/>
+  <text x="50" y="52" font-size="13" font-weight="800" letter-spacing="3" fill="#0e9f6e">TWO PATHS</text>
+  <text x="50" y="88" font-size="28" font-weight="800" fill="#0b1220">One payout, two doors into it</text>
+  <text x="50" y="116" font-size="14" fill="#6b7a92">Choose the path before the request. The account is opened on one of them, and the gate is different.</text>
+
+  <rect x="50" y="146" width="430" height="316" rx="14" fill="#f4f7fc" stroke="#dbe3ef"/>
+  <text x="76" y="180" font-size="17" font-weight="800" fill="#0b1220">Standard path</text>
+  <text x="76" y="204" font-size="13" fill="#6b7a92">The volume route. Days, not shape.</text>
+  <text x="76" y="240" font-size="15" font-weight="800" fill="#0e9f6e">5 winning days of $150+</text>
+  <text x="76" y="264" font-size="13" fill="#3d4a61">Net profit per day. Not consecutive.</text>
+  <text x="76" y="284" font-size="13" fill="#3d4a61">Day locks at 4:00 PM CT.</text>
+  <text x="76" y="316" font-size="15" font-weight="800" fill="#0e9f6e">Request up to 50% of the balance</text>
+  <text x="76" y="340" font-size="13" fill="#3d4a61">Capped per request, by account size.</text>
+  <text x="76" y="360" font-size="13" fill="#3d4a61">$2,000 on a $50K, $3,000 on a $100K,</text>
+  <text x="76" y="380" font-size="13" fill="#3d4a61">$5,000 on a $150K.</text>
+  <text x="76" y="412" font-size="13" fill="#3d4a61">No consistency arithmetic at the request.</text>
+  <text x="76" y="440" font-size="12" fill="#6b7a92">Best for: steady $150 to $400 days</text>
+
+  <rect x="520" y="146" width="430" height="316" rx="14" fill="#f4f7fc" stroke="#dbe3ef"/>
+  <text x="546" y="180" font-size="17" font-weight="800" fill="#0b1220">Consistency path</text>
+  <text x="546" y="204" font-size="13" fill="#6b7a92">The shape route. Fewer days, higher cap.</text>
+  <text x="546" y="240" font-size="15" font-weight="800" fill="#0e9f6e">3 trading days, 1 trade each</text>
+  <text x="546" y="264" font-size="13" fill="#3d4a61">Plus a best day at or below 40% of profit.</text>
+  <text x="546" y="284" font-size="13" fill="#3d4a61">$2,000 best day needs $5,000 total.</text>
+  <text x="546" y="316" font-size="15" font-weight="800" fill="#0e9f6e">Request up to 50% of the balance</text>
+  <text x="546" y="340" font-size="13" fill="#3d4a61">Cap is higher on the same account:</text>
+  <text x="546" y="360" font-size="13" fill="#3d4a61">$3,000 on a $50K, $4,000 on a $100K,</text>
+  <text x="546" y="380" font-size="13" fill="#3d4a61">$6,000 on a $150K.</text>
+  <text x="546" y="412" font-size="13" fill="#3d4a61">The request is a test of the profit shape.</text>
+  <text x="546" y="440" font-size="12" fill="#6b7a92">Best for: even days, one flat leader</text>
+
+  <text x="50" y="500" font-size="13.5" fill="#3d4a61">The path is fixed by the account, not chosen at the request. A trader on Standard who wants the higher cap needs the Consistency path from the start.</text>
+  <text x="50" y="524" font-size="12" fill="#6b7a92">Figures from the Topstep Payout Policy, checked 16 December 2026. Caps shown are without the optional Daily Loss Limit add-on.</text>
+</svg>

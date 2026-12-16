@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-label="Balance curve on a 50 thousand dollar Express Funded Account. Before the first payout the loss limit trails 2000 dollars below the balance; after a 3000 dollar payout the loss limit is zero and the balance itself is the floor" font-family="Arial, Helvetica, 'Segoe UI', sans-serif">
+  <rect width="1000" height="560" fill="#fff"/>
+  <text x="50" y="48" font-size="13" font-weight="800" letter-spacing="3" fill="#0e9f6e">THE RESET</text>
+  <text x="50" y="84" font-size="26" font-weight="800" fill="#0b1220">After the first payout, the balance is the floor</text>
+  <text x="50" y="110" font-size="13.5" fill="#6b7a92">The Maximum Loss Limit is a store of room under the balance. A payout spends it.</text>
+
+  <line x1="110" y1="460" x2="950" y2="460" stroke="#c9d4e5"/>
+  <line x1="110" y1="140" x2="110" y2="460" stroke="#c9d4e5"/>
+  <g font-size="11" fill="#6b7a92" text-anchor="end">
+    <text x="98" y="464">$0</text>
+    <text x="98" y="412">$1,000</text>
+    <text x="98" y="360">$2,000</text>
+    <text x="98" y="308">$3,000</text>
+    <text x="98" y="256">$4,000</text>
+    <text x="98" y="204">$5,000</text>
+    <text x="98" y="152">$6,000</text>
+  </g>
+
+  <!-- trailing loss limit before the payout: balance minus 2000, clamped at zero -->
+  <polyline points="110,460 260,460 310,444 360,404 410,372 450,348 490,304"
+            fill="none" stroke="#e0a800" stroke-width="2.5" stroke-dasharray="7 5"/>
+
+  <!-- balance before the payout -->
+  <polyline points="110,460 160,432 210,404 260,372 310,340 360,308 410,276 450,244 490,200"
+            fill="none" stroke="#0b1220" stroke-width="3"/>
+  <!-- the payout -->
+  <line x1="490" y1="200" x2="505" y2="304" stroke="#c0392b" stroke-width="2.5"/>
+  <circle cx="490" cy="200" r="4.5" fill="#0b1220"/>
+  <!-- balance after the payout -->
+  <polyline points="505,304 545,296 590,284 635,272 680,260 725,248 760,240"
+            fill="none" stroke="#0b1220" stroke-width="3"/>
+  <!-- loss limit at zero after the payout -->
+  <line x1="505" y1="457" x2="950" y2="457" stroke="#c0392b" stroke-width="2.5"/>
+
+  <!-- notes: before -->
+  <g>
+    <text x="128" y="176" font-size="12" font-weight="800" fill="#a97f00">BEFORE THE PAYOUT</text>
+    <text x="128" y="198" font-size="12" fill="#3d4a61">Loss limit $2,000, and it trails</text>
+    <text x="128" y="216" font-size="12" fill="#3d4a61">the end-of-day balance.</text>
+    <text x="128" y="234" font-size="12" fill="#3d4a61">The dashed line is that floor.</text>
+  </g>
+  <!-- notes: after -->
+  <g>
+    <text x="560" y="352" font-size="12" font-weight="800" fill="#c0392b">AFTER THE PAYOUT</text>
+    <text x="560" y="374" font-size="12" fill="#3d4a61">Loss limit $0, permanently.</text>
+    <text x="560" y="392" font-size="12" fill="#3d4a61">Every dollar lost now comes out</text>
+    <text x="560" y="410" font-size="12" fill="#3d4a61">of the balance itself.</text>
+    <text x="560" y="434" font-size="11.5" fill="#6b7a92">Request $3,000 of a $6,000 balance</text>
+    <text x="560" y="450" font-size="11.5" fill="#6b7a92">leaves $3,000 and no room beneath it.</text>
+  </g>
+  <!-- the drop -->
+  <text x="470" y="170" font-size="12" font-weight="700" fill="#c0392b" text-anchor="end">request $3,000</text>
+  <text x="470" y="188" font-size="11.5" fill="#6b7a92" text-anchor="end">balance and floor both fall</text>
+
+  <text x="110" y="486" font-size="11.5" fill="#6b7a92">Balance above zero on a $50,000 Express Funded Account</text>
+
+  <g font-size="12">
+    <line x1="110" y1="518" x2="140" y2="518" stroke="#0b1220" stroke-width="3"/>
+    <text x="148" y="522" fill="#3d4a61">Balance</text>
+    <line x1="240" y1="518" x2="270" y2="518" stroke="#e0a800" stroke-width="2.5" stroke-dasharray="7 5"/>
+    <text x="278" y="522" fill="#3d4a61">Loss limit before the payout</text>
+    <line x1="500" y1="518" x2="530" y2="518" stroke="#c0392b" stroke-width="2.5"/>
+    <text x="538" y="522" fill="#3d4a61">Loss limit after the payout</text>
+  </g>
+  <text x="50" y="552" font-size="11.5" fill="#6b7a92">Illustrative path. Topstep resets the Maximum Loss Limit to $0 permanently after a payout, and it stays there if it is already zero.</text>
+</svg>

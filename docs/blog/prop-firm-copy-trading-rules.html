@@ -143,7 +143,7 @@
 <p>Firms do not need special software. They hold the full order record for every account, and copied trades leave a signature in that record: entries within a few seconds of each other, identical lot or contract sizes scaled by a fixed ratio, identical stop and target distances, and exits at the same prices.</p>
 <p>Three of those together are enough to raise a flag. The timing distribution is the strongest signal, because independent traders entering the same setup will scatter across minutes and seconds while a copier cluster will not. The proportionality is the second, since a copy that scales by a fixed multiplier produces position sizes in an exact ratio across accounts, visible in a single query.</p>
 <p>A third signal is instrument and time-of-day clustering, which is why copied accounts tend to be flagged as a group rather than individually. Firms also compare IP and device data where their terms allow it, though the order record alone is usually sufficient and is much easier to defend when a finding is challenged.</p>
-<p>Detection mostly happens at review rather than in real time, which is why an account can trade for months before a finding appears. The <a href="/blog/passing-prop-firm-services.html">explanation of how passing services operate</a> covers the distinction between a service that trades an account under an assigned arrangement and a copier that duplicates an external decision.</p>
+<p>Detection mostly happens at review rather than in real time, which is why an account can trade for months before a finding appears. The <a href="/services/passing-prop-firm-services.html">explanation of how passing services operate</a> covers the distinction between a service that trades an account under an assigned arrangement and a copier that duplicates an external decision.</p>
 
 <h2 id="ea">A copier is not an EA</h2>
 <p>The two are governed by different clauses and traders routinely defend one using the other. An expert advisor executes a strategy written in code on the account itself; a copier transmits an already-decided trade from one place to another. A firm that permits EAs has not thereby permitted copy trading, and a firm that permits a copier across your own accounts has not permitted an EA under the same clause.</p>
@@ -239,7 +239,7 @@
       <li><a href="/blog/account-sharing-prop-firm-rules.html">Account sharing rules</a></li>
       <li><a href="/blog/how-to-get-multiple-funded-accounts.html">Multiple accounts at one firm</a></li>
       <li><a href="/blog/ftmo-challenge-passing.html">Passing with an EA</a></li>
-      <li><a href="/blog/passing-prop-firm-services.html">How passing services work</a></li>
+      <li><a href="/services/passing-prop-firm-services.html">How passing services work</a></li>
       <li><a href="/blog/prop-firm-challenge-rules-explained.html">Hedging rules</a></li>
       <li><a href="/blog/prop-firm-challenge-rules-explained.html">Martingale rules</a></li>
       <li><a href="/blog/myfxbook-verified-passing.html">Verified results</a></li>

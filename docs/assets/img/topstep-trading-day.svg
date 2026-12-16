@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470" role="img" aria-label="The Topstep trading day in four steps: the session opens at 5 PM Central, closes at 3:10 PM, the winning day locks at 4 PM, and a request made after 5 PM belongs to the next trading day" font-family="Arial, Helvetica, 'Segoe UI', sans-serif">
+  <rect width="1000" height="470" fill="#fff"/>
+  <text x="50" y="48" font-size="13" font-weight="800" letter-spacing="3" fill="#0e9f6e">THE CLOCK</text>
+  <text x="50" y="84" font-size="26" font-weight="800" fill="#0b1220">One trading day, four moments</text>
+  <text x="50" y="110" font-size="13.5" fill="#6b7a92">All times are Central. The day that a request is made does not count toward the next set of winning days.</text>
+
+  <g font-size="12">
+    <rect x="50" y="140" width="205" height="180" rx="14" fill="#f4f7fc" stroke="#dbe3ef"/>
+    <circle cx="80" cy="170" r="15" fill="#0e9f6e"/>
+    <text x="80" y="175" font-size="13" font-weight="800" fill="#fff" text-anchor="middle">1</text>
+    <text x="106" y="175" font-size="15" font-weight="800" fill="#0b1220">5:00 PM</text>
+    <text x="70" y="206" fill="#3d4a61">The session opens. Profit</text>
+    <text x="70" y="228" fill="#3d4a61">from here belongs to the</text>
+    <text x="70" y="250" fill="#3d4a61">new trading day, even</text>
+    <text x="70" y="272" fill="#3d4a61">though the clock says</text>
+    <text x="70" y="292" fill="#3d4a61">yesterday evening.</text>
+
+    <rect x="275" y="140" width="205" height="180" rx="14" fill="#f4f7fc" stroke="#dbe3ef"/>
+    <circle cx="305" cy="170" r="15" fill="#0e9f6e"/>
+    <text x="305" y="175" font-size="13" font-weight="800" fill="#fff" text-anchor="middle">2</text>
+    <text x="331" y="175" font-size="15" font-weight="800" fill="#0b1220">3:10 PM</text>
+    <text x="295" y="206" fill="#3d4a61">The session closes. Open</text>
+    <text x="295" y="228" fill="#3d4a61">positions are settled by</text>
+    <text x="295" y="250" fill="#3d4a61">the platform, and the</text>
+    <text x="295" y="272" fill="#3d4a61">day's net figure stops</text>
+    <text x="295" y="292" fill="#3d4a61">moving.</text>
+
+    <rect x="500" y="140" width="205" height="180" rx="14" fill="#f4f7fc" stroke="#dbe3ef"/>
+    <circle cx="530" cy="170" r="15" fill="#0e9f6e"/>
+    <text x="530" y="175" font-size="13" font-weight="800" fill="#fff" text-anchor="middle">3</text>
+    <text x="556" y="175" font-size="15" font-weight="800" fill="#0b1220">4:00 PM</text>
+    <text x="520" y="206" fill="#3d4a61">The day locks. If net was</text>
+    <text x="520" y="228" fill="#3d4a61">$150 or more, it counts</text>
+    <text x="520" y="250" fill="#3d4a61">toward the five. A later</text>
+    <text x="520" y="272" fill="#3d4a61">loss cannot undo a day</text>
+    <text x="520" y="292" fill="#3d4a61">that already counted.</text>
+
+    <rect x="725" y="140" width="225" height="180" rx="14" fill="#fff8e6" stroke="#e0a800"/>
+    <circle cx="755" cy="170" r="15" fill="#e0a800"/>
+    <text x="755" y="175" font-size="13" font-weight="800" fill="#fff" text-anchor="middle">4</text>
+    <text x="781" y="175" font-size="15" font-weight="800" fill="#0b1220">After 5:00 PM</text>
+    <text x="745" y="206" fill="#3d4a61">A request made after</text>
+    <text x="745" y="228" fill="#3d4a61">5:00 PM belongs to the</text>
+    <text x="745" y="250" fill="#3d4a61">next trading day, and</text>
+    <text x="745" y="272" fill="#3d4a61">that day is excluded</text>
+    <text x="745" y="292" fill="#3d4a61">from the next count.</text>
+  </g>
+
+  <text x="50" y="362" font-size="13.5" fill="#3d4a61">The clock is why two traders with the same request get different dates. A request at 5:59 PM on Monday</text>
+  <text x="50" y="384" font-size="13.5" fill="#3d4a61">is a Tuesday request, so Tuesday is spent and the new count of five starts on Wednesday. Request</text>
+  <text x="50" y="406" font-size="13.5" fill="#3d4a61">during the session, not after it, and the lost day disappears from the calendar.</text>
+  <text x="50" y="438" font-size="12" fill="#6b7a92">Times and the exclusion rule from the Topstep Payout Policy, checked 16 December 2026.</text>
+</svg>

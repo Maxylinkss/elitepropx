@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="500" viewBox="0 0 1000 500" role="img" aria-label="Four Topstep payout methods with the time each takes and its fee: prop to brokerage same day with no fee, Aeropay instant with no Topstep fee, ACH one to three business days for 30 dollars, and wire five to ten business days for 30 dollars" font-family="Arial, Helvetica, 'Segoe UI', sans-serif">
+  <rect width="1000" height="500" fill="#fff"/>
+  <text x="50" y="48" font-size="13" font-weight="800" letter-spacing="3" fill="#0e9f6e">PAYMENT</text>
+  <text x="50" y="84" font-size="26" font-weight="800" fill="#0b1220">Four ways out, three of them for US traders</text>
+  <text x="50" y="110" font-size="13.5" fill="#6b7a92">The fee is charged per request, so a larger request pays less in percentage terms. The minimum request is $125.</text>
+
+  <g font-size="13">
+    <rect x="50" y="140" width="900" height="66" rx="10" fill="#f4f7fc" stroke="#dbe3ef"/>
+    <text x="72" y="168" font-size="14.5" font-weight="800" fill="#0b1220">Prop-to-Brokerage</text>
+    <text x="72" y="190" font-size="12" fill="#6b7a92">US only</text>
+    <text x="330" y="168" fill="#3d4a61">Same day if requested by 12 PM CT</text>
+    <text x="330" y="190" font-size="12" fill="#6b7a92">Into a Topstep Brokerage account</text>
+    <text x="700" y="168" font-size="14" font-weight="800" fill="#0e9f6e">No fee</text>
+    <text x="700" y="190" font-size="12" fill="#6b7a92">Fastest route</text>
+
+    <rect x="50" y="218" width="900" height="66" rx="10" fill="#f4f7fc" stroke="#dbe3ef"/>
+    <text x="72" y="246" font-size="14.5" font-weight="800" fill="#0b1220">Aeropay</text>
+    <text x="72" y="268" font-size="12" fill="#6b7a92">US only</text>
+    <text x="330" y="246" fill="#3d4a61">Instant after approval, if the bank supports it</text>
+    <text x="330" y="268" font-size="12" fill="#6b7a92">Bank link through Aerosync</text>
+    <text x="700" y="246" font-size="14" font-weight="800" fill="#0e9f6e">No Topstep fee</text>
+    <text x="700" y="268" font-size="12" fill="#6b7a92">Bank may charge its own</text>
+
+    <rect x="50" y="296" width="900" height="66" rx="10" fill="#f4f7fc" stroke="#dbe3ef"/>
+    <text x="72" y="324" font-size="14.5" font-weight="800" fill="#0b1220">ACH</text>
+    <text x="72" y="346" font-size="12" fill="#6b7a92">US only</text>
+    <text x="330" y="324" fill="#3d4a61">1 to 3 business days</text>
+    <text x="330" y="346" font-size="12" fill="#6b7a92">After internal approval</text>
+    <text x="700" y="324" font-size="14" font-weight="800" fill="#c0392b">$30</text>
+    <text x="700" y="346" font-size="12" fill="#6b7a92">Deducted from the request</text>
+
+    <rect x="50" y="374" width="900" height="66" rx="10" fill="#f4f7fc" stroke="#dbe3ef"/>
+    <text x="72" y="402" font-size="14.5" font-weight="800" fill="#0b1220">Wire</text>
+    <text x="72" y="424" font-size="12" fill="#6b7a92">International</text>
+    <text x="330" y="402" fill="#3d4a61">5 to 10 business days</text>
+    <text x="330" y="424" font-size="12" fill="#6b7a92">Wise was unavailable in November 2026</text>
+    <text x="700" y="402" font-size="14" font-weight="800" fill="#c0392b">$30</text>
+    <text x="700" y="424" font-size="12" fill="#6b7a92">Bank may add a receiving fee</text>
+  </g>
+  <text x="50" y="474" font-size="12" fill="#6b7a92">Times are estimates and exclude weekends and public holidays. Internal approval can take 1 to 3 business days on its own. Checked 16 December 2026.</text>
+</svg>
