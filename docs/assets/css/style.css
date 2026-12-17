@@ -216,6 +216,7 @@ html { scroll-padding-top: 84px; }
 .hero h1 em { font-style: normal; color: var(--accent); }
 .hero p { color: #c3cfe2; font-size: 1.08rem; max-width: 42ch; }
 .hero .lede { color: #cbd7e8; max-width: 48ch; line-height: 1.68; text-wrap: pretty; }
+.hero .lede strong { color: #fff; }
 
 .kicker {
   display: inline-flex; align-items: center; gap: 0.55rem;
