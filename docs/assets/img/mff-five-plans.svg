@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-label="The five MyFundedFutures plan families compared: Signature, Builder, Rapid, Rapid EOD and Pro, showing sizes, floor type, daily brake, consistency cap and profit split" font-family="Arial, Helvetica, 'Segoe UI', sans-serif">
+  <rect width="1000" height="560" fill="#fff"/>
+  <text x="50" y="48" font-size="13" font-weight="800" letter-spacing="3" fill="#0e9f6e">MFF FUNDING PLANS</text>
+  <text x="50" y="84" font-size="27" font-weight="800" fill="#0b1220">Five plan families, five different rulebooks</text>
+  <text x="50" y="110" font-size="14" fill="#6b7a92">The plan name decides the floor, the daily brake, the consistency cap and the split.</text>
+
+  <g>
+    <rect x="50" y="136" width="170" height="348" rx="12" fill="#f4f7fc" stroke="#dbe3ef"/>
+    <text x="64" y="170" font-size="17" font-weight="800" fill="#0b1220">Signature</text>
+    <text x="64" y="192" font-size="12" fill="#6b7a92">$5K, $10K, $20K</text>
+    <path d="M64 207H206" stroke="#dbe3ef"/>
+    <text x="64" y="232" font-size="11" fill="#6b7a92">Floor</text>
+    <text x="64" y="250" font-size="12.5" fill="#3d4a61">Static</text>
+    <text x="64" y="284" font-size="11" fill="#6b7a92">Daily brake</text>
+    <text x="64" y="302" font-size="12.5" fill="#3d4a61">None</text>
+    <text x="64" y="336" font-size="11" fill="#6b7a92">Consistency</text>
+    <text x="64" y="354" font-size="12.5" fill="#3d4a61">None</text>
+    <text x="64" y="388" font-size="11" fill="#6b7a92">Split</text>
+    <text x="64" y="406" font-size="12.5" font-weight="700" fill="#0e9f6e">80%</text>
+    <text x="64" y="458" font-size="10.5" fill="#6b7a92">Small sizes only</text>
+  </g>
+
+  <g>
+    <rect x="232" y="136" width="170" height="348" rx="12" fill="#f4f7fc" stroke="#dbe3ef"/>
+    <text x="246" y="170" font-size="17" font-weight="800" fill="#0b1220">Builder</text>
+    <text x="246" y="192" font-size="12" fill="#6b7a92">$25K–$150K</text>
+    <path d="M246 207H388" stroke="#dbe3ef"/>
+    <text x="246" y="232" font-size="11" fill="#6b7a92">Floor</text>
+    <text x="246" y="250" font-size="12.5" fill="#3d4a61">EOD trailing</text>
+    <text x="246" y="284" font-size="11" fill="#6b7a92">Daily brake</text>
+    <text x="246" y="302" font-size="12.5" fill="#3d4a61">Soft pause</text>
+    <text x="246" y="336" font-size="11" fill="#6b7a92">Consistency</text>
+    <text x="246" y="354" font-size="12.5" fill="#3d4a61">50% at payout</text>
+    <text x="246" y="388" font-size="11" fill="#6b7a92">Split</text>
+    <text x="246" y="406" font-size="12.5" font-weight="700" fill="#0e9f6e">80%</text>
+    <text x="246" y="458" font-size="10.5" fill="#6b7a92">Pause, not breach</text>
+  </g>
+
+  <g>
+    <rect x="414" y="136" width="170" height="348" rx="12" fill="#f4f7fc" stroke="#dbe3ef"/>
+    <text x="428" y="170" font-size="17" font-weight="800" fill="#0b1220">Rapid</text>
+    <text x="428" y="192" font-size="12" fill="#6b7a92">$25K–$150K</text>
+    <path d="M428 207H570" stroke="#dbe3ef"/>
+    <text x="428" y="232" font-size="11" fill="#6b7a92">Floor</text>
+    <text x="428" y="250" font-size="12.5" fill="#3d4a61">EOD &#8594; intraday</text>
+    <text x="428" y="284" font-size="11" fill="#6b7a92">Daily brake</text>
+    <text x="428" y="302" font-size="12.5" fill="#3d4a61">None</text>
+    <text x="428" y="336" font-size="11" fill="#6b7a92">Consistency</text>
+    <text x="428" y="354" font-size="12.5" fill="#3d4a61">50% in eval</text>
+    <text x="428" y="388" font-size="11" fill="#6b7a92">Split</text>
+    <text x="428" y="406" font-size="12.5" font-weight="700" fill="#0e9f6e">90%</text>
+    <text x="428" y="458" font-size="10.5" fill="#6b7a92">Daily cadence</text>
+  </g>
+
+  <g>
+    <rect x="596" y="136" width="170" height="348" rx="12" fill="#f4f7fc" stroke="#dbe3ef"/>
+    <text x="610" y="170" font-size="17" font-weight="800" fill="#0b1220">Rapid EOD</text>
+    <text x="610" y="192" font-size="12" fill="#6b7a92">$25K, $50K</text>
+    <path d="M610 207H752" stroke="#dbe3ef"/>
+    <text x="610" y="232" font-size="11" fill="#6b7a92">Floor</text>
+    <text x="610" y="250" font-size="12.5" fill="#3d4a61">EOD trailing</text>
+    <text x="610" y="284" font-size="11" fill="#6b7a92">Daily brake</text>
+    <text x="610" y="302" font-size="12.5" fill="#3d4a61">None</text>
+    <text x="610" y="336" font-size="11" fill="#6b7a92">Consistency</text>
+    <text x="610" y="354" font-size="12.5" fill="#3d4a61">30% in eval</text>
+    <text x="610" y="388" font-size="11" fill="#6b7a92">Split</text>
+    <text x="610" y="406" font-size="12.5" font-weight="700" fill="#0e9f6e">90%</text>
+    <text x="610" y="458" font-size="10.5" fill="#6b7a92">30% best-day cap</text>
+  </g>
+
+  <g>
+    <rect x="778" y="136" width="170" height="348" rx="12" fill="#f4f7fc" stroke="#dbe3ef"/>
+    <text x="792" y="170" font-size="17" font-weight="800" fill="#0b1220">Pro</text>
+    <text x="792" y="192" font-size="12" fill="#6b7a92">$50K–$150K</text>
+    <path d="M792 207H934" stroke="#dbe3ef"/>
+    <text x="792" y="232" font-size="11" fill="#6b7a92">Floor</text>
+    <text x="792" y="250" font-size="12.5" fill="#3d4a61">EOD trailing</text>
+    <text x="792" y="284" font-size="11" fill="#6b7a92">Daily brake</text>
+    <text x="792" y="302" font-size="12.5" fill="#3d4a61">None</text>
+    <text x="792" y="336" font-size="11" fill="#6b7a92">Consistency</text>
+    <text x="792" y="354" font-size="12.5" fill="#3d4a61">50% in eval</text>
+    <text x="792" y="388" font-size="11" fill="#6b7a92">Split</text>
+    <text x="792" y="406" font-size="12.5" font-weight="700" fill="#0e9f6e">80%</text>
+    <text x="792" y="458" font-size="10.5" fill="#6b7a92">Payout every 14 days</text>
+  </g>
+
+  <text x="50" y="522" font-size="13" fill="#3d4a61">Consistency is the best day divided by total profit for the period. It gates the pass on three plans and the payout on Builder.</text>
+  <text x="50" y="544" font-size="11.5" fill="#6b7a92">Figures from MyFundedFutures' help centre, checked 14 December 2026. Confirm the plan page before buying.</text>
+</svg>

@@ -7,7 +7,7 @@ h1: MFF funding: MyFundedFutures rules, targets and payouts
 kicker: Firm rulebook
 crumb: MFF
 priority: 0.8
-updated: 2026-12-14
+updated: 2026-12-17
 sources: mff
 ---
 
@@ -15,7 +15,7 @@ sources: mff
   <div class="wrap narrow">
     <p class="kicker">Verified against MyFundedFutures' help centre</p>
     <h1>MFF funding: MyFundedFutures rules, targets and payouts</h1>
-    <p class="lede">MFF funding is the state a trader reaches after passing a MyFundedFutures evaluation: a funded futures account, a profit split and a payout cycle. MyFundedFutures sells five plan families, and they do not share one rulebook — the floor moves on most of them, the consistency cap changes by plan, and the payout buffer decides when the first request is allowed. This page states the dollars for each size, then the three terms that decide whether a pass becomes money.</p>
+    <p class="lede">MFF funding is the state a trader reaches after passing a MyFundedFutures evaluation: a funded futures account, a profit split and a payout cycle. MyFundedFutures sells five plan families, and they do not share one rulebook: the floor moves on most of them, the consistency cap changes by plan, and the payout buffer decides when the first request is allowed. This page states the dollars for each size, then the terms that decide whether a pass becomes money.</p>
     <h2>MFF funding at a glance</h2>
     <ul>
       <li><strong>Market:</strong> US futures, not forex. NinjaTrader, Tradovate, Rithmic and TradingView front ends.</li>
@@ -23,6 +23,7 @@ sources: mff
       <li><strong>Loss floor:</strong> static on Signature, end-of-day trailing on Builder, Rapid EOD and Pro, and intraday once a Rapid account is funded.</li>
       <li><strong>Targets:</strong> $1,500 on a $25K, $3,000 on a $50K, $6,000 on a $100K and $9,000 on a $150K.</li>
       <li><strong>Profit split:</strong> 80% on Signature, Builder and Pro, 90% on Rapid and Rapid EOD.</li>
+      <li><strong>Payout buffer:</strong> cleared before the first request on Builder, Rapid, Rapid EOD and Pro.</li>
     </ul>
   </div>
 </section>
@@ -36,12 +37,15 @@ sources: mff
   <li>Most MFF plans trail the loss floor from peak equity. A 6% rule on paper becomes a 6% rule from the high, not from the start.</li>
   <li>Payout buffers, not the target, are what delay the first withdrawal: $2,100 to $4,600 on Rapid and Pro before a request is allowed.</li>
   <li>Futures sizing is in contracts, so the daily pause is a dollar figure per plan rather than one percentage across the firm.</li>
+  <li>Every size carries a 6% profit target. The floor is 4% of the balance at $25K and $50K and 3% at $100K and $150K.</li>
+  <li>Rapid changes its floor rule at the moment of funding: end-of-day in the evaluation, intraday on the funded account.</li>
 </ul>
 </div>
 
 <h2 id="what">What MFF funding means</h2>
 <p>MyFundedFutures is a futures prop firm. Its evaluation asks for a dollar target on a simulated futures account and gives a funded account when the target is reached without breaking the loss rules. That funded account is what traders call MFF funding. It is not a transfer of capital; it is an account the firm pays a share of profit from, under a set of conditions that continue after the pass.</p>
 <p>The reason to state that plainly is that the funding conditions decide the value of the pass. A trader who reaches a $3,000 target on a $50K Builder account has passed, but the first payout on that plan also needs the buffer cleared. The evaluation and the payout are two different tests, and only the second one produces money.</p>
+<p>The firm is not a broker and does not hold a customer's cash balance. A funded account is a simulated trading account with a profit split attached, run on third-party futures platforms. The practical result is that every term on this page is a rule about that simulated balance: how much of it may be lost, how much may be withdrawn, and on what calendar. There is no interest, no custody and no deposit protection to think about, because the balance is not a bank deposit.</p>
 
 <h2 id="plans">The five plans side by side</h2>
 <p>Plan names matter here more than at most firms, because the drawdown model changes with the plan rather than with the account size. The rows below describe published plan shapes; confirm the current schedule before buying, since firms change plan menus.</p>
@@ -59,7 +63,20 @@ sources: mff
     </tbody>
   </table>
 </div>
-<p>The consistency column is the one that decides payouts rather than passes. A 30% cap on Rapid EOD means no single day may produce more than 30% of the profit — a rule that a fast, concentrated run breaks even when the target is met.</p>
+<figure>
+  <img src="/assets/img/mff-five-plans.svg" alt="The five MyFundedFutures plan families compared: Signature, Builder, Rapid, Rapid EOD and Pro, with sizes, floor type, daily brake, consistency cap and profit split" width="1000" height="560" loading="lazy">
+  <figcaption>Five plan names, five combinations of floor, brake, consistency cap and split. The name on the checkout page is the rulebook.</figcaption>
+</figure>
+<p>The consistency column is the one that decides payouts rather than passes. A 30% cap on Rapid EOD means no single day may produce more than 30% of the profit, a rule that a fast, concentrated run breaks even when the target is met.</p>
+<p>Notice what the table does not contain: a time limit. No plan in the lineup puts an expiry on the attempt. The only clock a trader faces is an inactivity clause on Rapid EOD, which can act on an account that goes seven days without a trade. The absence of a deadline is a comfort for part-time traders, and it is also a trap: an attempt left open and unattended is still an open risk position to the plan even when nothing is happening in it.</p>
+
+<h2 id="which-plan">Which plan fits which trader</h2>
+<p>Reading the table from left to right gives five different products, and most bad outcomes at this firm come from buying the plan whose headline sounded best rather than the plan whose rules fit the way the trader already trades. The match is defined by three questions: does the strategy survive a trailing floor, does it produce big days, and how often does the trader need cash out.</p>
+<p><strong>Signature</strong> is the only family with a static maximum loss, and it sells only small accounts: $5K, $10K and $20K. It has no daily limit, no consistency test and an 80% split. A trader who wants a simple first funded account, or who wants to test a process on a small balance without a floor that moves, is the natural buyer. The limit is size: a small dollar target also means a small dollar payout, and the minimum request starts at $100 on the $5K.</p>
+<p><strong>Builder</strong> is the volume plan. It covers $25K to $150K, uses an end-of-day floor, adds a soft daily pause and checks a 50% consistency rate at the payout rather than on the pass. It is the usual fit for a trader who makes steady small gains and wants a one-time fee without a hard brake. The catch is the payout stage: passing can happen on one large day, but withdrawing later cannot.</p>
+<p><strong>Rapid</strong> is the 90% plan with a daily payout rhythm, and it is the one that changes most when the evaluation ends. It has no daily brake, a 50% consistency test during the evaluation, and it moves from an end-of-day floor to an intraday one once funded. It fits traders who keep risk tight inside the session and who can accept a floor that tracks the best unrealised point of the funded account. It does not fit a trader who lets winners run untouched and then gives most of them back.</p>
+<p><strong>Rapid EOD</strong> is the strictest test in the lineup: a 30% best-day cap, four minimum trading days and a smaller menu of two sizes. It rewards a trader who trades every day and spreads profit evenly. It punishes the trader who relies on one standout session. If the plan page says Rapid EOD, the pacing matters more than the target does.</p>
+<p><strong>Pro</strong> pairs end-of-day floors with no daily limit, a 50% evaluation cap and the slowest payout rhythm: one request every fourteen calendar days. It has a high payout ceiling and a $1,000 minimum request. It suits a trader with larger balances who values end-of-day rules and does not need frequent withdrawals.</p>
 
 <h2 id="sizes">Targets and limits by account size</h2>
 <div class="table-scroll">
@@ -75,11 +92,40 @@ sources: mff
     </tbody>
   </table>
 </div>
-<p>Read the contract cap before sizing a plan. On a $50K Rapid account, 5 mini contracts is a different risk unit from 4 on Builder, and the difference is deliberate — the plan with the higher split carries the tighter cap.</p>
+<p>Read the contract cap before sizing a plan. On a $50K Rapid account, 5 mini contracts is a different risk unit from 4 on Builder, and the difference is deliberate: the plan with the higher split carries the tighter cap.</p>
+<figure>
+  <img src="/assets/img/mff-targets-vs-loss.svg" alt="Bar chart of MyFundedFutures profit targets and maximum loss by account size: 1,500 against 1,000 on 25K, 3,000 against 2,000 on 50K, 6,000 against 3,000 on 100K and 9,000 against 4,500 on 150K" width="1000" height="580" loading="lazy">
+  <figcaption>Every size asks for 6% of the balance. The floor tightens from 4% to 3% when the size reaches six figures.</figcaption>
+</figure>
+<p>Two numbers in this table explain the whole ladder. The target is 6% of the starting balance at every size: $1,500 on $25K, $3,000 on $50K, $6,000 on $100K and $9,000 on $150K. The floor is not flat: it is 4% of the balance on the two smaller sizes and 3% on the two larger ones. So the $25K and $50K accounts ask for profit at twice the rate of the floor, while the $100K and $150K accounts ask for profit at double the floor.</p>
+<p>That makes the bigger accounts less forgiving in proportion, not more forgiving. A trader who moves up from a $50K to a $100K has doubled the dollar target and the dollar swings, while the floor as a share of the balance has fallen from 4% to 3%. The test does not become easier with size; it becomes larger and slightly tighter at the same time.</p>
+<p>There is a known exception that trips up anyone comparing prices from memory. The Builder 50K is sold in an add-on version with a $3,000 target against a $1,500 loss limit. That is a 2-to-1 target-to-floor ratio instead of 1.5-to-1. The lower entry price is paid for in room, and a trader who compares only the fee will think the add-on is the better buy when it is the harder test.</p>
 
 <h2 id="drawdown">The trailing floor, and the funded surprise</h2>
-<p>On Builder, Rapid EOD and Pro the maximum loss trails the highest equity. A $2,000 threshold on a $50K account starts $2,000 under the balance and moves up with every new high. After a $1,500 gain it sits $500 under the peak, which leaves $500 of room from the starting balance — a third of the original room. Size the trades from the moving floor, not from the balance printed on the dashboard.</p>
+<p>On Builder, Rapid EOD and Pro the maximum loss trails the highest equity. A $2,000 threshold on a $50K account starts $2,000 under the balance and moves up with every new high. After a $1,500 gain it sits $500 under the peak, which leaves $500 of room from the starting balance, a third of the original room. Size the trades from the moving floor, not from the balance printed on the dashboard.</p>
 <p>Rapid adds a second step that catches traders who pass. The evaluation floor is end-of-day, but the funded account switches to an intraday trailing threshold. A trader who passed on an end-of-day rule can lose the funded account on a rule that never applied during the test. The <a href="/prop-firm-rules-matrix.html">prop firm rules matrix</a> tracks which firms make that switch.</p>
+
+<h2 id="worked-floor">A worked end-of-day floor example</h2>
+<p>Dollar examples make the trail clearer than a percentage ever will. Take a $50K Builder account with a $2,000 end-of-day floor. The floor starts at $48,000, which is $2,000 under the $50,000 starting balance. Each number below is the closing balance, because an end-of-day floor only looks at the close.</p>
+<figure>
+  <img src="/assets/img/mff-eod-floor.svg" alt="Line chart of a 50K Builder account over five closes: balance rises from 50,000 to 52,700 while the end-of-day floor steps from 48,000 to 50,700 and stays flat after a losing close" width="1000" height="560" loading="lazy">
+  <figcaption>The floor follows new closing highs only. A losing close leaves it where it stood, and the room below the balance gets thinner.</figcaption>
+</figure>
+<p>Day one closes at $50,800 after a $800 gain. The floor moves to $48,800, so room below the balance stays at $2,000. Day two closes at $52,000 after a $1,200 gain. The floor moves to $50,000, and room is still $2,000. Day three closes at $51,400 after a $600 loss. The floor does not move down; it stays at $50,000, and room falls to $1,400. Day four closes at $51,800, above day three but below the earlier high of $52,000, so the floor stays put and room recovers to $1,800. Day five closes at $52,700, a new high, and the floor rises to $50,700 with room back at $2,000.</p>
+<p>Three lessons sit in those five sessions. First, a trailing floor never gives room back when the balance falls; it only waits for a new high before it moves again. Second, the room under the account is smallest right after a loss, which is exactly the moment a trader is most tempted to win it back at the same size. Third, the distance to the target does not shrink at the same rate as the floor rises: after day two the trader is $3,000 closer to the target and still has the same $2,000 of room, but the account is now risking $2,000 of retained profit rather than $2,000 of the firm's starting buffer.</p>
+<p>That last point is why size has to come down as the account climbs. If the plan risks a fixed dollar amount per trade, say $400, the account survives five losses at the start and three losses after day two. Halving the risk to $200 restores the earlier tolerance. The floor did not change its rule; the trader changed the unit, which is the only lever the rule leaves open.</p>
+<p>The funded account makes the same arithmetic sharper on Rapid. There the floor follows the peak of unrealised equity once the account is funded. A trade that runs $900 into profit lifts the floor by $900 even if the trader closes at $200. The room that the bucket gave back is gone for the life of the account. A trader who tends to hold through a round trip should assume the funded floor is already at the best print, not at the close.</p>
+
+<h2 id="daily-pause">The Builder daily pause as a session budget</h2>
+<p>Builder is the one plan in the lineup with a daily loss rule, and the rule is a pause rather than a breach. When the daily loss reaches the published amount, the session stops and the account stays alive. The next session starts with a fresh allowance. That single design choice changes how a session should be planned, because a stop that ends the day is a budget, not a failure.</p>
+<figure>
+  <img src="/assets/img/mff-daily-pause.svg" alt="Horizontal bar chart of the Builder daily pause against the maximum loss by size: 600 of 1,000 on 25K, 1,000 of 2,000 on 50K, 1,750 of 3,000 on 100K and 2,500 of 4,500 on 150K" width="1000" height="540" loading="lazy">
+  <figcaption>The green bar is the session budget. The whole bar is the account's floor. The pause covers 50% to 60% of it.</figcaption>
+</figure>
+<p>The published pause amounts are $600 on the $25K, $1,000 on the $50K, $1,750 on the $100K and $2,500 on the $150K. Each is roughly half to three fifths of the maximum loss on the same size. That ratio is the number to plan around, because it means the daily brake protects the account from one terrible session but cannot protect it from two ordinary bad ones.</p>
+<p>Work it through on the $25K. The floor is $1,000 and the pause is $600. A trader who loses three $200 trades in a session reaches the pause and the day ends with the account still at $24,400 against a floor of $24,000. The next morning a second full pause day takes the balance to $23,800, below the floor, and the attempt is over. Two disciplined days at the limit end a small Builder account even though neither day broke a rule on its own.</p>
+<p>The plan that follows is simple and written in advance. Size risk per trade at one third of the pause at most, so three full losses reach the daily brake rather than blow past it. Stop the session at about 80% of the pause so that slippage and commissions do not push the last trade over. And treat a pause day as a signal to review the week's unit rather than as proof that the method has stopped working.</p>
+<p>On Rapid, Rapid EOD and Pro there is no daily pause at all. A trader who needs an external brake has to set one in the platform or keep one on paper. The absence of a daily limit is not permission to hold a position through a losing news print; it just moves the brake from the firm's dashboard to the trader's own routine.</p>
 
 <h2 id="payouts">What MFF funding pays, and when</h2>
 <div class="table-scroll">
@@ -98,16 +144,73 @@ sources: mff
 </div>
 <p>The buffer is not a fee and it is not lost; it stays in the account as a cushion above the starting balance. But it does mean the first payout is not available the moment the account turns green. On a 50K Rapid, the first real withdrawal needs $2,100 of retained profit, even though the evaluation target was $3,000 and the advertised cadence is daily.</p>
 
+<h2 id="first-payout">The first payout, step by step</h2>
+<figure>
+  <img src="/assets/img/mff-payout-buffers.svg" alt="Diagram of the first payout on a 50K Rapid account: funded profit reaches 2,100 dollars held as buffer, then a 500 dollar request is allowed, with the buffer by plan listed beside it" width="1000" height="560" loading="lazy">
+  <figcaption>Buffer first, request second. The first cash needs $2,600 of funded profit to pay out $500 on a 50K Rapid.</figcaption>
+</figure>
+<p>A first payout on a 50K Rapid runs through five conditions in order, and each one has a dollar figure attached. The account must be funded and active. Profit since funding must reach $2,100, which is the buffer and stays in the account. The request must be at least $500 above that buffer, so the funded account needs $2,600 of profit before the first $500 can leave. The daily cadence then allows a new request no sooner than 24 hours after the first trade. And the payout is made at the 90% split, so a $500 request pays $450 to the trader.</p>
+<p>Other plans move the same sequence around. On Builder the first-payout ceiling is $1,000 on the 25K and $2,000 on the 50K regardless of the balance, the buffer must be cleared first, and the consistency test of 50% applies at the payout. On Pro the minimum request is $1,000, requests are spaced 14 calendar days apart and the buffer is the larger ladder. Signature has no buffer stated and the smallest requests are allowed from the first profit.</p>
+<p>Two funded-stage details are worth writing down before the first request rather than after it. Builder resets the maximum loss limit to $100 after the first payout, which turns the account into a much tighter risk vehicle than it was before the withdrawal. And the firm says most requests are approved instantly, with manual review taking six to twelve business hours on weekdays. Neither detail changes the arithmetic of the buffer; both change what a trader should expect from the week after the first payout.</p>
+<p>The habit that makes the first payout painless is boring: finish identity and payment verification while the account is being built, keep a one-line log of daily profit so the buffer and the best-day share are known without waiting for a dashboard refresh, and request a little above the minimum rather than draining the account on the first attempt. The buffer is a cushion; leaving it in place is what keeps the funded account alive for the second request.</p>
+
+<h2 id="consistency">Consistency at payout, with worked ratios</h2>
+<p>Consistency is the clause traders most often meet without warning. The rule has one formula everywhere at MyFundedFutures: the largest single day's profit divided by total profit for the measured period must not exceed the plan's cap. The cap differs by plan and the stage at which it is checked, so the same trader can pass one plan without noticing it and be held back on another by it.</p>
+<figure>
+  <img src="/assets/img/mff-consistency-caps.svg" alt="Table of total profit needed for a given best day under a 30 percent and a 50 percent consistency cap: at 30 percent a 2,000 dollar best day needs 6,667 dollars total, at 50 percent it needs 4,000 dollars" width="1000" height="540" loading="lazy">
+  <figcaption>The best day does not have to be smaller. The total has to be bigger, and the table shows how much bigger.</figcaption>
+</figure>
+<p>Read the 30% column first because it binds hardest. On Rapid EOD the pass itself is capped at 30%, and four minimum trading days apply. A trader who makes $2,000 on one session and reaches the $3,000 target on the $50K is at 67% of total profit, far above the line. The pass is delayed until profit grows to $6,667, or the best day is diluted by enough ordinary sessions to bring the share under 30%. A $1,500 best day needs $5,000 of total profit; a $1,000 best day needs $3,333.</p>
+<p>The 50% column covers Rapid and Pro during the evaluation and Builder at the payout. Here a $2,000 best day clears once total profit reaches $4,000, and a $1,500 day clears at $3,000. That is why a trader can hit the $3,000 target on a Rapid account with three $1,000 days and pass immediately, while a trader with one $2,000 day and a $1,000 day has not yet cleared the gate.</p>
+<p>Two properties of the rule matter more than the arithmetic. First, exceeding the cap does not fail the account; it postpones the pass or the request, and the remedy is always more ordinary profit rather than a smaller best day. Second, the measurement period restarts for each payout cycle, so a trader who passed with an even distribution can still break the rule on the funded account by having one big Friday against a small cycle total. The defence is to plan the cap into the week from the first session: decide the largest day the cycle can afford, then keep single-day profit under it.</p>
+
+<h2 id="contracts">Contracts and sizing on a dollar floor</h2>
+<p>MFF funding is counted in contracts, so every dollar rule on this page has to be converted into a position size before the open. The plan tables give the ceiling: 3 mini or 30 micro on a $25K Rapid, 2 mini or 20 micro on a $25K Builder, 5 mini or 50 micro on a $50K Rapid, 4 mini or 40 micro on a $50K Builder, 8 mini or 80 micro on a $100K Rapid, 6 mini or 60 micro on a $100K Builder, 10 mini or 100 micro on a $150K Rapid, 9 mini or 90 micro on a $150K Builder. A micro is one tenth of a mini, which is why the two numbers always sit in a ten-to-one pair.</p>
+<p>The ceiling is not a recommendation. On a $25K Builder account with 2 mini contracts allowed, two mini NQ positions can eat most of a $1,000 floor in one ordinary session, because a mini index contract moves $20 a point. The same risk expressed in micros gives the trader room to scale in and out and to survive a stop-out without touching the floor. The <a href="/tools/position-size-calculator.html">position size calculator</a> converts a dollar stop into a contract count, and the guide to <a href="/blog/best-micro-futures-for-small-accounts.html">micro futures for small accounts</a> lists the tick values behind those numbers.</p>
+<p>Worked rule of thumb: keep the risk of a single trade at 1% of the start balance or less, which is $250 on a $25K, $500 on a $50K, $1,000 on a $100K and $1,500 on a $150K. That leaves four losing trades inside a $1,000 floor on the $25K and eight inside a $2,000 floor on the $50K. On Builder, cap each session at a third of the daily pause so that three full losses end the day at the brake, not past it.</p>
+<p>The plan matters as much as the count. Rapid's higher split comes with a tighter contract cap than Builder at the same size, so a trader switching from Builder to Rapid should check the table before assuming the same size is allowed. On the funded account the cap can also change with the balance, so recalculate the position size after each payout rather than carrying the pre-payout number forward.</p>
+
 <h2 id="pass">Passing an MFF evaluation</h2>
 <p>Three numbers decide an MFF attempt: the distance to the trailing floor, the target that remains and the contracts the plan allows. Check them before each session rather than after a losing run. A $3,000 floor with $500 risk per loss is six losses; after a $1,500 gain it is three at the same size, and cutting the unit to $250 brings it back to six.</p>
 <p>Where the pass is handled for you, the work is the same rule work done in advance: the plan terms are read, the account is issued in your name, and the fee is flat at <strong>$220</strong> with retries on rule breaches covered and no profit split. The <a href="/blog/how-to-pass-prop-firm-challenge-2026.html">how to pass a prop firm challenge</a> guide has the calendar for it.</p>
-<p>If the plan you are considering is a two-step CFD rulebook instead, the <a href="/prop-firms/ftmo.html">FTMO rules</a> page and the <a href="/prop-firms/apex.html">Apex Trader Funding</a> page state those floors in the same format, so the three can be compared row by row.</p>
+<p>If the plan you are considering is a two-step CFD rulebook instead, the <a href="/prop-firms/ftmo.html">FTMO rules</a> page and the <a href="/prop-firms/apex.html">Apex Trader Funding</a> page state those floors in the same format, so the three can be compared row by row. MyFundedFutures also publishes a UK FCA CFD arm under a different licence, but the futures plans on this page are what traders mean by MFF funding.</p>
+
+<h2 id="first-fortnight">The first fortnight after funding</h2>
+<p>The two weeks after a pass are where most of a funded account's value is decided, because the rules change and the trader's habits do not. A plan for those fourteen sessions is worth more than another review of the evaluation rules.</p>
+<p><strong>Sessions one to three: keep the same unit.</strong> The single most common funded mistake is raising contract size because the word "funded" appeared on the dashboard. The floor has not widened and the target has not disappeared; on Rapid the floor has actually tightened to an intraday trail. Trade the first week at the evaluation's final size or smaller, and record the closing balance after every session.</p>
+<p><strong>Sessions four to eight: build the buffer.</strong> On a 50K Rapid that means the account must be $2,100 above its starting balance before any request is possible. Treat the buffer as the new target, because it is the figure that gates the first withdrawal. Meanwhile check the best-day share every evening: on Builder the 50% payout test applies to the cycle, and a single large day early makes the rest of the cycle harder to pass later.</p>
+<p><strong>Sessions nine to fourteen: request and re-plan.</strong> Once the buffer is cleared and the minimum request is covered, submit the request a little above the minimum and keep the remaining balance as the cushion. Then read the funded terms again, because two things change after the first payout: on Builder the loss limit resets to $100, and on every plan the cycle measurements restart from zero. The second cycle is not a repeat of the first; it starts with a smaller account and the same rules.</p>
+<p>A simple log keeps all of this visible: date, closing balance, profit that day, best-day share so far, distance to the floor, and whether the buffer is cleared. Six columns written by hand after each session answer every question the payout screen will ask, and they answer them before the request is made rather than after it is refused.</p>
+
+<h2 id="failures">Where MFF funding attempts fail</h2>
+<p>Failures at this firm cluster around a small number of predictable moments rather than around market opinions that turned out wrong. The list below is ordered by how much time the mistake costs.</p>
+<ul>
+  <li><strong>The dominant day.</strong> One huge session passes a looser plan and then blocks a 30% or 50% cap, forcing weeks of dilution before the pass or payout clears.</li>
+  <li><strong>Sizing from the balance instead of the floor.</strong> The floor has trailed upward with every new high, so the room below the account is smaller than the dashboard's starting balance suggests.</li>
+  <li><strong>Treating the daily pause as a target.</strong> On Builder a full pause day is survivable; two inside a small floor are not, and neither day broke a rule.</li>
+  <li><strong>Forgetting the funded switch on Rapid.</strong> The evaluation floor is end-of-day; the funded floor is intraday, and an open winner that comes back still lifts it.</li>
+  <li><strong>Planning cash flow from the target.</strong> The first request waits for the buffer plus the minimum, not for the profit number that passed the evaluation.</li>
+  <li><strong>Buying the largest size that clears the card.</strong> The $150K doubles the dollar swings of the $50K while the floor tightens from 4% to 3% of the balance.</li>
+  <li><strong>Missing the inactivity clause.</strong> Rapid EOD can act on an account that goes seven days without a trade, which catches setup-driven traders who pause during quiet weeks.</li>
+  <li><strong>Raising size after the first payout.</strong> The cycle restarted and the cushion is thinner; the request is income, not a new high-water mark.</li>
+</ul>
+<p>None of these is a market call that went wrong. Each one is a reading or planning failure that shows up in a journal, and each is cheap to prevent with the weekly check described above: compare the planned unit with the realised unit, the planned session count with the actual, and the distance to the floor with the size being traded.</p>
+
+<h2 id="costs">What an attempt costs, and how to choose a size</h2>
+<p>MyFundedFutures charges a one-time evaluation fee and no activation fee. List prices run from roughly $105 for the smallest Evaluation Builder size to the high $400s for the largest, before the promotions the firm runs almost continuously. Resets are plan-dependent and often discounted. There is no monthly subscription, so a slow attempt has no calendar cost, and the real cost of a failure is the reset fee plus the calendar time.</p>
+<p>Choosing a size should start from the dollar swings a trader can actually hold, not from the biggest number the card allows. Every size asks for the same 6% profit target, so the difficulty in percentage terms is flat at the bottom of the ladder and slightly tighter at the top because the floor falls from 4% to 3%. What changes with size is the absolute cost of a single mistake. A $150K account with a $4,500 floor and 9 mini contracts on Builder will punish an ordinary sizing error three times more in dollars than a $50K with a $2,000 floor.</p>
+<p>A practical rule is to buy the size whose floor equals the risk the plan already takes over a normal losing run. The <a href="/tools/prop-firm-profit-calculator.html">profit and payout calculator</a> and <a href="/tools/maximum-loss-calculator.html">maximum loss calculator</a> model both figures, and the <a href="/prop-firm-rules-matrix.html">rules matrix</a> puts the MFF figures beside the other futures firms for a row-by-row check. If the evaluation will be traded by someone else, the fee is a flat <strong>$220</strong> at any firm and any size, with retries covered and the funded account issued in the client's name; the firm's own evaluation fee is separate and paid to the firm.</p>
 
 <h2 id="faq">Frequently asked about MFF funding</h2>
-<details class="faq"><summary>What does MFF funding mean?</summary><div class="faq-a"><p>It means a MyFundedFutures evaluation has been passed and a funded futures account has been issued. The account pays a profit split — 80% on most plans, 90% on Rapid — once the payout conditions are met.</p></div></details>
+<details class="faq"><summary>What does MFF funding mean?</summary><div class="faq-a"><p>It means a MyFundedFutures evaluation has been passed and a funded futures account has been issued. The account pays a profit split, 80% on most plans and 90% on Rapid, once the payout conditions are met.</p></div></details>
 <details class="faq"><summary>Is MFF a forex or a futures firm?</summary><div class="faq-a"><p>Futures. Trades run on NinjaTrader, Tradovate, Rithmic or TradingView, and size is counted in contracts rather than lots. That makes the session and the sizing unit different from any forex evaluation.</p></div></details>
 <details class="faq"><summary>Does the loss limit trail on MFF?</summary><div class="faq-a"><p>On Builder, Rapid EOD and Pro it trails the highest equity. Signature uses a static maximum loss. Rapid switches from an end-of-day floor in the evaluation to an intraday floor once funded.</p></div></details>
 <details class="faq"><summary>How much do I need to make before the first payout?</summary><div class="faq-a"><p>The target first, then the buffer. On a 50K Rapid the buffer is $2,100 of retained profit before a request is allowed, and the smallest request is $500 above that.</p></div></details>
+<details class="faq"><summary>What is the payout buffer on a 50K Rapid?</summary><div class="faq-a"><p>$2,100. That amount must stay in the funded account above the starting balance, and the first request has to be at least $500 on top of it, so the funded account needs $2,600 of profit for a first $500 request.</p></div></details>
+<details class="faq"><summary>Which MFF plan has the 30% consistency rule?</summary><div class="faq-a"><p>Rapid EOD applies a 30% best-day cap during the evaluation, along with four minimum trading days. Builder applies a 50% cap at the payout, and Rapid and Pro apply 50% during the evaluation.</p></div></details>
+<details class="faq"><summary>Does MFF have a daily loss limit?</summary><div class="faq-a"><p>Only Builder does, and it is a soft pause: $600 on the 25K, $1,000 on the 50K, $1,750 on the 100K and $2,500 on the 150K. Reaching it stops the session and the account stays open. Rapid, Rapid EOD and Pro have no daily loss limit.</p></div></details>
+<details class="faq"><summary>How much does an MFF evaluation cost?</summary><div class="faq-a"><p>List prices start around $105 at the smallest size and reach the high $400s at $150,000, before promotions. There is no activation fee when the evaluation is passed, and resets are plan-dependent.</p></div></details>
+<details class="faq"><summary>What split does MyFundedFutures pay?</summary><div class="faq-a"><p>90% to the trader on Rapid and Rapid EOD, and 80% on Signature, Builder and Pro. The split is taken from profit at payout and is not charged as a separate fee.</p></div></details>
 <details class="faq"><summary>Can a passing service work with MFF?</summary><div class="faq-a"><p>The service is flat $220 for any firm and any size, with retries covered, provided the firm's third-party clause permits it. That clause is checked and stated in writing before payment, because enforcement after funding is the most expensive outcome for a client.</p></div></details>
 
 <div class="callout">
@@ -130,8 +233,9 @@ sources: mff
   <div class="wrap narrow">
     <h2>Related reading</h2>
     <ul class="link-list">
+      <li><a href="/blog/mff-payout-rules.html">MFF payout rules 2026: buffers, splits and request limits</a></li>
       <li><a href="/blog/apex-payout-rules.html">Apex payout rules 2026</a></li>
-      <li><a href="/prop-firms/">All five firm rulebooks</a></li>
+      <li><a href="/prop-firms/">All firm rulebooks</a></li>
       <li><a href="/blog/my-funded-futures-review.html">MyFundedFutures review: every plan and payout term</a></li>
       <li><a href="/prop-firm-rules-matrix.html">Prop firm rules matrix</a></li>
       <li><a href="/prop-firms/apex.html">Apex Trader Funding rules and thresholds</a></li>
@@ -142,6 +246,6 @@ sources: mff
       <li><a href="/methodology.html">How the figures on this site are checked</a></li>
       <li><a href="/prop-firms/mff-funding.html">mff funding</a></li>
     </ul>
-    <p class="disclaimer">MyFundedFutures is named for identification only. This page describes published plan mechanics and is not a review, an endorsement or financial advice. Figures were checked on 14 December 2026 and firms revise parameters without notice; confirm every number on the plan you are buying. Trading futures involves substantial risk of loss.</p>
+    <p class="disclaimer">MyFundedFutures is named for identification only. This page describes published plan mechanics and is not a review, an endorsement or financial advice. Figures were checked on 17 December 2026 and firms revise parameters without notice; confirm every number on the plan you are buying. Trading futures involves substantial risk of loss.</p>
   </div>
 </section>

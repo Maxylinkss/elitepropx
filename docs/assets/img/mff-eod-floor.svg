@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-label="Line chart of a 50K Builder account over five closes: balance rises from 50,000 to 52,700 while the end-of-day floor steps from 48,000 to 50,700 and stays flat after a losing close" font-family="Arial, Helvetica, 'Segoe UI', sans-serif">
+  <rect width="1000" height="560" fill="#fff"/>
+  <text x="50" y="48" font-size="13" font-weight="800" letter-spacing="3" fill="#0e9f6e">TRAILING FLOOR</text>
+  <text x="50" y="84" font-size="27" font-weight="800" fill="#0b1220">How the end-of-day floor moves on a $50K Builder</text>
+  <text x="50" y="110" font-size="14" fill="#6b7a92">Floor starts $2,000 under the balance. Every new closing high lifts it by the same amount.</text>
+
+  <g stroke="#e6ecf5" stroke-width="1">
+    <path d="M80 220H900"/>
+    <path d="M80 282.5H900"/>
+    <path d="M80 345H900"/>
+    <path d="M80 407.5H900"/>
+    <path d="M80 470H900" stroke="#cfd8e6"/>
+  </g>
+  <g font-size="11.5" fill="#6b7a92" text-anchor="end">
+    <text x="70" y="224">$52K</text>
+    <text x="70" y="286.5">$51K</text>
+    <text x="70" y="349">$50K</text>
+    <text x="70" y="411.5">$49K</text>
+    <text x="70" y="474">$48K</text>
+  </g>
+
+  <path d="M110 470H250V420H390V345H810V301H880" fill="none" stroke="#e0a34a" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M110 345L250 295L390 220L530 257.5L670 232.5L810 176.25" fill="none" stroke="#0e9f6e" stroke-width="3.5" stroke-linejoin="round"/>
+  <g fill="#0e9f6e">
+    <circle cx="110" cy="345" r="5"/>
+    <circle cx="250" cy="295" r="5"/>
+    <circle cx="390" cy="220" r="5"/>
+    <circle cx="530" cy="257.5" r="5"/>
+    <circle cx="670" cy="232.5" r="5"/>
+    <circle cx="810" cy="176.25" r="5"/>
+  </g>
+
+  <text x="118" y="335" font-size="12" fill="#0e9f6e">$50,000</text>
+  <text x="258" y="285" font-size="12" fill="#0e9f6e">$50,800</text>
+  <text x="398" y="210" font-size="12" fill="#0e9f6e">$52,000</text>
+  <text x="538" y="248" font-size="12" fill="#0e9f6e">$51,400</text>
+  <text x="678" y="222" font-size="12" fill="#0e9f6e">$51,800</text>
+  <text x="760" y="166" font-size="12" fill="#0e9f6e">$52,700</text>
+
+  <text x="150" y="402" font-size="12" fill="#9a6a2a">floor $48,000</text>
+  <text x="420" y="337" font-size="12" fill="#9a6a2a">floor $50,000 held while the balance falls</text>
+  <text x="700" y="362" font-size="12" fill="#9a6a2a">floor rises to $50,700</text>
+
+  <g font-size="12.5" fill="#3d4a61" text-anchor="middle">
+    <text x="110" y="498">start</text>
+    <text x="250" y="498">close +$800</text>
+    <text x="390" y="498">close +$1,200</text>
+    <text x="530" y="498">close -$600</text>
+    <text x="670" y="498">close +$400</text>
+    <text x="810" y="498">close +$900</text>
+  </g>
+
+  <text x="50" y="532" font-size="12.5" fill="#3d4a61">After the losing close on day 3 the floor stays at $50,000. It only moves when a session closes at a new high.</text>
+</svg>

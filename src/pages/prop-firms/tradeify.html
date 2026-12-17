@@ -1,0 +1,267 @@
+---
+title: "Tradeify Rules 2026: Growth, Select, Floors and Payouts"
+desc: "Tradeify rules in dollars: Growth and Select targets by size, the end-of-day floor enforced all day, the soft daily limit, the 4:45 PM flatten and the funded lock."
+path: /prop-firms/tradeify.html
+type: page
+h1: Tradeify rules: Growth, Select, the trailing floor and the funded lock
+kicker: Firm rulebook
+crumb: Tradeify
+priority: 0.8
+updated: 2026-12-17
+---
+
+<section class="page-head">
+  <div class="wrap narrow">
+    <p class="kicker">Verified against Tradeify's published plan terms</p>
+    <h1>Tradeify rules: Growth, Select, the trailing floor and the funded lock</h1>
+    <p class="lede">Tradeify is a futures prop firm that sells one evaluation in two families. <strong>Growth</strong> adds a soft daily loss limit that pauses the day; <strong>Select</strong> has no daily limit but tests a best-day consistency rate. Both flatten every position at 4:45 PM Eastern, both trail the loss floor from the highest end-of-day balance, and both turn a pass into a funded account whose floor locks once profit clears the drawdown by $100. This page converts that rulebook into dollars: the tiers, the targets, the floor arithmetic, the session you actually get, and the funded stage.</p>
+    <h2>Tradeify rules at a glance</h2>
+    <ul>
+      <li><strong>Evaluation:</strong> one phase, one-time fee, no activation charge after passing.</li>
+      <li><strong>Families:</strong> Growth with a soft daily limit, Select with a 40% best-day consistency rule.</li>
+      <li><strong>Tiers:</strong> $25K, $50K, $100K and $150K, with targets from $1,500 to $9,000.</li>
+      <li><strong>Floor:</strong> end-of-day trailing, enforced all day in the sense that the session can never trade below it.</li>
+      <li><strong>Session:</strong> every position is flat by 4:45 PM Eastern.</li>
+      <li><strong>Funded:</strong> Select traders choose Select Flex or Select Daily on passing, and the floor locks once profit exceeds the drawdown by $100.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap narrow prose">
+    <h2>What Tradeify is, and what an evaluation is scored on</h2>
+    <p>Tradeify sells a simulated futures evaluation, not a live brokerage account. A trader buys a tier in a chosen family, reaches a dollar profit target without breaking the dollar loss rules, and receives a funded simulated account that pays a share of profit under the funded-stage terms. Trades run on futures platforms in US index and commodity contracts, so position size is counted in contracts and the risk on a single trade is a dollar figure per tick rather than a percentage of a balance.</p>
+    <p>The rulebook is unusually short, which is a real feature. There is no news-trading ban, no weekend holding to worry about because nothing is held overnight, and no strategy menu to interpret. What decides almost every outcome is the combination of three things: the family (Growth or Select), the trailing floor, and the 4:45 PM flatten, which turns the end-of-day balance into the only balance the floor ever sees.</p>
+    <p>Because the floor is set from the close, the evaluation rewards a trader who finishes sessions deliberately. An unrealised winner does not lift the floor, and an unrealised loser does not end the account, so the number that matters at 4:45 PM is the closing balance. A trader arriving from an intraday-trailing firm often carries habits that cost money here in the wrong direction: cutting good sessions early for fear of a tick-by-tick floor that this firm does not use.</p>
+
+    <h2>Growth or Select: the choice that shapes the attempt</h2>
+    <figure>
+      <img src="/assets/img/tradeify-growth-vs-select.svg" alt="Tradeify Growth and Select families compared: Growth has a soft daily loss limit that pauses the day, no evaluation consistency rule and a trailing floor; Select has no daily limit, a 40 percent best-day consistency rule and a trailing floor" width="1000" height="560" loading="lazy">
+      <figcaption>Two families, one evaluation shape. Growth brakes a bad day; Select paces a good one.</figcaption>
+    </figure>
+    <p>The family is chosen before the attempt starts and it changes what failure looks like. Growth carries a daily loss limit that is a <em>soft</em> breach: reaching it stops trading for the day and the account stays open. Select carries no daily brake, and instead applies a consistency rule to the evaluation: no single day may produce more than 40% of total profit, with a 50% version available as an add-on. Both walk on the same trailing floor.</p>
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr><th>Question</th><th>Growth</th><th>Select</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Daily loss limit</td><td>Yes, soft breach, pauses the day</td><td>None</td></tr>
+          <tr><td>Consistency during the evaluation</td><td>None</td><td>40% best day (50% add-on)</td></tr>
+          <tr><td>Hard floor</td><td>Trailing drawdown only</td><td>Trailing drawdown only</td></tr>
+          <tr><td>Fastest plausible pass</td><td>One strong session</td><td>A paced series of days</td></tr>
+          <tr><td>Failure mode to fear</td><td>Two full daily losses inside the total buffer</td><td>One oversized position, or a profit pattern that breaks the rate</td></tr>
+          <tr><td>Best fit</td><td>Traders whose edge arrives in a few sessions</td><td>Traders who trade every day and dislike being stopped</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>The practical test is simple. If the strategy tends to have occasional heavy losing days, Growth is the safer family because the pause stops the bleeding before the floor does. If the strategy trades every day and the main risk is one oversized winner or loser, Select is the better fit because it has no daily stop to interrupt a normal session and its consistency rule forces profit to be spread across days rather than concentrated in one.</p>
+    <figure>
+      <img src="/assets/img/consistency-rule.svg" alt="Diagram of a consistency rule comparing the largest day's profit with the total profit of a cycle" width="940" height="540" loading="lazy">
+      <figcaption>Select measures the best day against the cycle total. More ordinary days, not a smaller winner, is the fix.</figcaption>
+    </figure>
+    <p>One warning about the consistency rule on Select: exceeding the cap does not fail the account. It delays the pass until more ordinary profit dilutes the best day. A trader with a $2,000 best day needs $5,000 of total profit for a 40% ratio, so on a $50K Select account with a $3,000 target the pass arrives later than the target does. That is a scheduling effect, not a fine, and it should be planned for from the first session.</p>
+
+    <h2>Tiers, targets and position caps</h2>
+    <figure>
+      <img src="/assets/img/challenge-math.svg" alt="A futures challenge target converted into dollars of profit and the number of sessions needed at a modest daily pace" width="940" height="500" loading="lazy">
+      <figcaption>The target is a fixed dollar amount. The contract count that reaches it safely is the real planning number.</figcaption>
+    </figure>
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr><th>Tier</th><th>Target</th><th>Growth drawdown</th><th>Growth daily limit</th><th>Select drawdown</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>$25,000</td><td>$1,500</td><td>$1,000</td><td>$600</td><td>$1,000</td></tr>
+          <tr><td>$50,000</td><td>$3,000</td><td>$2,000</td><td>$1,250</td><td>$2,000</td></tr>
+          <tr><td>$100,000</td><td>$6,000</td><td>$3,500</td><td>$2,500</td><td>$3,000</td></tr>
+          <tr><td>$150,000</td><td>$9,000</td><td>Not offered</td><td>$3,750</td><td>$4,500</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Read the table in two directions. Across the row, Growth gives a slightly larger drawdown than Select at $100,000 ($3,500 against $3,000) and a daily limit that sits at roughly two thirds of that drawdown. Down the column, every tier asks for 6% of the starting balance in profit, so the percentage test is the same at $25,000 and at $150,000. The dollar swings are what change: a $9,000 target on the top tier is three times the dollars of the $3,000 target on the middle one, and a trader who flinches at a $2,000 drawdown will not trade the larger account well.</p>
+    <p>The contract caps are published per plan and platform and should be checked on the plan page before sizing. Two rules of thumb make them easy to live with. First, the cap is a ceiling, not a recommendation: a trader allowed three mini contracts on a $25,000 account does not have to use them, and the same risk expressed in micro contracts leaves room to manage the position. Second, position size has to fall as the trailing floor rises, because the dollar distance from the balance to the floor shrinks with every new closing high. The <a href="/tools/position-size-calculator.html">position size calculator</a> converts a dollar stop into contracts in one step.</p>
+
+    <h2>The end-of-day trail, enforced all day</h2>
+    <p>The Tradeify floor trails the highest end-of-day balance. Two halves of that sentence matter equally. "Highest end-of-day balance" means the floor only moves when a session closes at a new high, and the close is a 4:45 PM Eastern close because that is when every position is flattened. "Trailing" means the floor never moves down. Once it rises it stays, even when the account gives back profit in later sessions.</p>
+    <p>Work it on a $100,000 Select account with a $3,000 floor. Start: balance $100,000, floor $97,000, room $3,000. After a $2,000 closing day: balance $102,000, floor $99,000, room still $3,000. After a $4,000 closing day from there: balance $104,000, floor $101,000, room still $3,000. Reach the target with a $6,000 cumulative gain: balance $106,000, floor $103,000, and room is $3,000 on paper, but the account is now defending $6,000 of retained profit with a $3,000 cushion.</p>
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr><th>Point in the attempt</th><th>End-of-day balance</th><th>Floor after the close</th><th>Room from the floor</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Start</td><td>$100,000</td><td>$97,000</td><td>$3,000</td></tr>
+          <tr><td>After a $2,000 day</td><td>$102,000</td><td>$99,000</td><td>$3,000</td></tr>
+          <tr><td>After a $4,000 day</td><td>$104,000</td><td>$101,000</td><td>$3,000</td></tr>
+          <tr><td>After a $6,000 day: target reached</td><td>$106,000</td><td>$103,000</td><td>$3,000</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>The word "enforced all day" in the section title is the part traders misread. The floor is measured from the end-of-day balance, but it is live during the session: a position that trades down through the floor level at 11:00 AM ends the account there and then, even if the balance would have recovered by the close. The trail is set at the close; the floor itself is a hard line all day. That is why the right mental model is a fixed line under the session that the trader can read at the open, not a moving target intraday.</p>
+
+    <h2>The soft daily limit on Growth</h2>
+    <p>Growth adds one rule Select does not have: a daily loss limit that pauses the session when it is reached. The published figures are $600 on the $25,000 tier, $1,250 on the $50,000, $2,500 on the $100,000 and $3,750 on the $150,000. Reaching the limit does not end the account; trading stops for the day and resumes at the next session.</p>
+    <p>Because the breach is soft, the temptation is to treat the limit as a target. That is a mistake with arithmetic behind it. On the $25,000 tier the daily limit of $600 sits inside a $1,000 drawdown. Two full limit days take $1,200 out of the account inside a $1,000 floor, which ends the attempt even though neither day broke a rule on its own. The same pattern repeats up the ladder: two full daily losses on the $50,000 spend $2,500 against a $2,000 drawdown.</p>
+    <p>The plan therefore treats the daily limit as a ceiling to stay well under. Size risk per trade at one third of the limit or less, so three full losses reach the brake rather than blowing past it, and stop the session at about 80% of the limit so that slippage and commissions do not push the last trade over. On Select the same discipline has to be imposed voluntarily, because there is no brake at all.</p>
+    <p>One timing detail is worth knowing: published terms say that once profit reaches 6% the daily limit rises to match the drawdown, and on some programmes it is removed entirely, effective from the next session. The change applies to the following session rather than the current one, so a trader who crosses the threshold on Thursday still trades Friday under Thursday's rule.</p>
+
+    <h2>Flat by 4:45 PM Eastern, every session</h2>
+    <figure>
+      <img src="/assets/img/futures-contract-size.svg" alt="A Tradeify dollar drawdown converted into points of room for micro and full size index futures at one, two and four contracts" width="940" height="500" loading="lazy">
+      <figcaption>Flat by 4:45 PM Eastern means the closing balance is unambiguous, which is what the floor trails from.</figcaption>
+    </figure>
+    <p>Every trade must be closed by 4:45 PM Eastern on every account. That is fifteen minutes before the equity index futures session ends, and it is a hard rule rather than a platform default. Positions held into the close are closed by the firm, and repeated behaviour of that kind is reviewed at payout even when no published number was breached.</p>
+    <p>The flatten defines the product the trader is buying. A swing trader who needs to hold through the overnight session or over the weekend cannot express that strategy at Tradeify at all. A trader who works a day job and trades the evening session has a different product here from a firm that allows overnight holding: the tradable window is the New York cash session plus whatever the earlier overnight session offers, and the London open on index futures is a thinner book with wider spreads.</p>
+    <p>It also makes the floor arithmetic honest. Because nothing is held overnight, the end-of-day balance is the balance after the flatten, with no gap risk and no gap opportunity. A strategy built on earnings gaps, weekend news or overnight trend is not available on this account, and a trader who tries to approximate it by holding into 4:45 PM is choosing a conduct review rather than a trade.</p>
+    <p>Inside the session, the daily limit and the trailing floor interact in a way worth planning for. The floor is fixed all day and the daily limit is fixed for the day. A session that opens $800 down on Growth has already spent a large share of a $1,250 daily budget, and the room to the floor is smaller than it was at the open. The first decision each morning is therefore always the same pair of numbers: the distance from the balance to the floor, and the share of that distance this session is allowed to spend.</p>
+
+    <h2>The funded stage: Flex, Daily and the lock</h2>
+    <figure>
+      <img src="/assets/img/tradeify-floor-lock.svg" alt="Line chart of a 100,000 dollar Tradeify funded account: the balance rises to 104,800 dollars and the trailing floor steps up from 97,000 to 100,200 dollars where it locks once profit exceeds the 3,000 dollar drawdown by 100 dollars" width="1000" height="560" loading="lazy">
+      <figcaption>After the lock the funded account behaves like a static-drawdown account. Until then the trail keeps running.</figcaption>
+    </figure>
+    <p>Passing a Tradeify evaluation does not produce a live brokerage account. It produces a simulated funded account, and the first decision on that account is the payout path. Select traders choose between <strong>Select Flex</strong> and <strong>Select Daily</strong> on passing, and the choice is permanent. The names describe cadence rather than risk: Flex pays on a flexible schedule tied to trading activity, Daily pays on a fixed daily rhythm. The capital, drawdown and consistency rules are the same on both paths, so the decision is about how the trader wants to be paid rather than what the trader is allowed to do.</p>
+    <p>The more important funded-stage change is the lock. During the evaluation the floor trails indefinitely. Once the funded account's profit exceeds the drawdown amount by $100, the floor stops moving; it also stops at the first payout request if that comes first. After the lock the account behaves like a static-drawdown account: the failure level is fixed and profit no longer raises it.</p>
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr><th>Funded tier</th><th>Drawdown</th><th>Lock triggers at profit of</th><th>Floor after the lock</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>$25,000</td><td>$1,000</td><td>$1,100</td><td>Starting balance minus $1,000</td></tr>
+          <tr><td>$50,000</td><td>$2,000</td><td>$2,100</td><td>Starting balance minus $2,000</td></tr>
+          <tr><td>$100,000 Select</td><td>$3,000</td><td>$3,100</td><td>Starting balance minus $3,000</td></tr>
+          <tr><td>$150,000 Select</td><td>$4,500</td><td>$4,600</td><td>Starting balance minus $4,500</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Read the third column as the new first target on the funded account. A $100,000 Select trader who passed with a $6,000 gain starts the funded cycle at zero profit, and the floor keeps trailing until profit reaches $3,100. That is the same treadmill the evaluation had, for roughly half the distance. After the lock the floor is fixed: the published rule sets it at the starting balance minus the drawdown amount, so a $100,000 account that lost $3,000 would be at its floor.</p>
+    <p>The catch is the period before the lock. A newly funded account is still trailing, so the first weeks after a pass carry the same risk as the evaluation, with one difference: the account now has a payout worth protecting. The plan treats the pre-lock period as an extension of the evaluation rather than as a reward, keeps the same risk unit, and does not raise size because the word "funded" has appeared on the dashboard.</p>
+    <p>Tradeify publishes its payout caps, minimums and cadence per funded path, and they differ by account size and by path. The number that matters for planning is not the headline split but the combination: the minimum profit required before a request, the share of profit that may leave in one request, and the number of days required between requests. A generous split with a small per-request cap can pay less over a quarter than a smaller split without one, and a daily cadence that requires a minimum balance above the starting capital is not really daily for a new account. The <a href="/blog/tradeify-payout-rules.html">Tradeify payout rules page</a> works through that chain in detail.</p>
+
+    <h2>What an attempt costs</h2>
+    <figure>
+      <img src="/assets/img/payout-timeline.svg" alt="A generic payout timeline from profit built through the buffer stage to an approved request and the payment in the bank" width="1000" height="420" loading="lazy">
+      <figcaption>One fee at the start, one fee per reset, and no charge when the account is funded.</figcaption>
+    </figure>
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr><th>Cost line</th><th>Published position</th><th>What it means for a plan</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Evaluation fee</td><td>One-time, varies by size and family</td><td>The only mandatory cost before a pass</td></tr>
+          <tr><td>Activation fee</td><td>None</td><td>Passing does not trigger another payment</td></tr>
+          <tr><td>Monthly subscription</td><td>Not the model</td><td>A slow attempt has no calendar cost</td></tr>
+          <tr><td>Reset or new attempt</td><td>Paid again</td><td>The real cost of a failure</td></tr>
+          <tr><td>Platform and data</td><td>Separate</td><td>A cheap account with a monthly data bill is not cheap</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>The arithmetic of expected cost is the same here as at any one-time-fee firm: the evaluation fee multiplied by the number of attempts, plus resets. A trader who passes on the third attempt has spent three fees, not one. A trader who passes first time has spent one. The difference is the whole margin on a small account, which is why the reset price belongs in the decision even though it is not the headline number.</p>
+    <p>The tier choice hides a second cost that the price list does not show. Since the target is a fixed dollar figure and the fee climbs with size, the price of each target dollar falls as the tier rises, which makes the biggest account look the cheapest per dollar. It is also the account with the largest absolute swings. The apparent bargain disappears if one bad week fails the attempt, because the fee is then paid again at the same size.</p>
+    <p>Promotions are frequent and distort comparison in the usual way. A discounted price is not a permanent price, and a trader who buys one size up because a code made it affordable has still bought a larger test. Account size should be chosen on risk tolerance, and the code should be treated as a discount on the decision already made rather than as a reason to change it.</p>
+
+    <h2>News, hedging, automation and conduct</h2>
+    <p>Tradeify's published rules permit holding through news on the evaluation, which is unusual enough in this industry to be worth stating plainly: no restricted window around CPI or FOMC releases is listed. The conduct clauses sit elsewhere, in the areas where firms usually reserve discretion: hedging, account sharing, automated trading and behaviour that looks like manufacturing a payout rather than trading.</p>
+    <p>Hedging is the clause most likely to catch a multi-account trader. Positions in the same instrument held on different accounts at the firm, or the same trader's accounts at different firms, cannot be used to hold opposite sides of the same instrument, and the firm treats offsetting positions in correlated products as the same behaviour. A trader running several evaluations at once should treat the whole set as one book rather than as independent attempts.</p>
+    <p>Automation is the area where the published rules and practice are furthest apart, as they are at most futures firms. The safe reading is that fully automated trading is not the product, and that a purchased expert advisor running unattended on a Tradeify account is a conduct risk regardless of what a forum post says. A trader who wants a tool for order entry or risk management should ask support to confirm the specific tool in writing, and keep the answer.</p>
+    <p>Conduct is reviewed at payout rather than at signup. That is the standard model, and it gives the firm discretion a trader cannot fully audit in advance. The defence is to stay away from the behaviours the terms name: martingale-style recovery, account sharing, trading designed to manufacture a payout rather than express a view, and any use of a second person on the account. The terms on third-party trading decide whether a passing service can be used at all, and that question must be answered in writing before any payment.</p>
+
+    <h2>Who Tradeify fits, and who it does not</h2>
+    <p>The natural Tradeify customer closes every trade before the bell anyway and wants a compact rulebook with a single fee on entry. A trader whose edge shows up in a few New York sessions and who prefers no daily stopper to a tight one is the Select profile. A trader who cares more about payout rhythm and a fixed funded path than about a long list of account options is the other fit.</p>
+    <p>It does not fit three profiles. The swing trader cannot use it: overnight and weekend holding are unavailable, and no amount of skill compensates for a product that cannot express the strategy. The trader whose worst sessions are genuinely catastrophic needs a daily brake; Growth provides one, but the limit sits inside the drawdown and two bad days can end a small account. The trader who wants the largest account for the smallest fee will find that Tradeify's tiers are priced sensibly, but the fee-per-target ratio favours discipline over size.</p>
+    <p>Between the families, the guidance is direct. Choose Growth if the strategy's bad days are frequent and shallow, because the soft breach pauses the session before the trailing floor is reached. Choose Select if the strategy trades every day and the risk is a single oversized position, because there is no daily stop and the consistency rate forces profit to spread. Do not choose Select because it has a bigger drawdown on the $100,000 tier; choose it because the absence of a daily limit matches the plan.</p>
+
+    <h2>Planning a Tradeify pass</h2>
+    <p>A pass plan is five numbers written down before the first session: the tier and family, the risk per trade, a personal daily stop, a weekly loss stop, and the closing-balance milestones that tell the trader to cut size. The arithmetic below uses a $100,000 Select account with a $3,000 floor and a $6,000 target.</p>
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr><th>Week</th><th>Balance at start</th><th>Floor</th><th>Risk unit</th><th>Work</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>One</td><td>$100,000</td><td>$97,000</td><td>$350</td><td>Five sessions, three green</td></tr>
+          <tr><td>Two</td><td>$101,800</td><td>$98,800</td><td>$300</td><td>Four green sessions, unit cut</td></tr>
+          <tr><td>Three</td><td>$103,400</td><td>$100,400</td><td>$250</td><td>Three sessions inside the 40% cap</td></tr>
+          <tr><td>Four</td><td>$105,500</td><td>$102,500</td><td>$200</td><td>Two sessions to the target</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>The risk unit falls each week because the floor rises. At the start the account has $3,000 of room; after week one it still has $3,000 of room, but that room now sits under $1,800 of retained profit, and the plan defends the profit by cutting the size of each trade. This is the single habit that separates traders who pass on a trailing floor from traders who give back a good first week.</p>
+    <p>Three checkpoints keep the plan honest. Before each session, calculate the distance from the balance to the floor and compare it with the risk unit; if the unit is more than a tenth of the room, cut it. After each session, check the best-day share on Select against the 40% cap and write the closing balance into the log. At the end of each week, recalculate whether the current unit still leaves at least six losing trades inside the room.</p>
+    <p>Where the pass is handled for a fee, the work is the same rule work done in advance: the family and tier terms are read, the account is issued in the trader's name, and the fee is flat at <strong>$220</strong> with retries on rule breaches covered and no profit split. The <a href="/blog/tradeify-challenge-passing.html">Tradeify challenge passing guide</a> covers the pacing in more detail, and the <a href="/blog/how-to-pass-prop-firm-challenge-2026.html">how to pass a prop firm challenge</a> guide has the general calendar.</p>
+
+    <h2>Tradeify against Apex, Topstep and MyFundedFutures</h2>
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr><th>Detail</th><th>Tradeify</th><th>Topstep</th><th>Apex</th><th>MyFundedFutures</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Evaluation shape</td><td>One phase, two families</td><td>Combine, one phase</td><td>One phase</td><td>One phase, five plan families</td></tr>
+          <tr><td>Daily rule</td><td>Growth soft pause; Select none</td><td>Optional daily loss limit</td><td>Plan-dependent</td><td>Builder soft pause; others none</td></tr>
+          <tr><td>Floor model</td><td>End-of-day trailing, locks when funded profit clears drawdown by $100</td><td>End-of-day trailing, locks at the starting balance</td><td>EOD or intraday trailing, safety net</td><td>Static or end-of-day trailing; Rapid intraday when funded</td></tr>
+          <tr><td>Overnight holding</td><td>No, flat at 4:45 PM Eastern</td><td>No</td><td>Plan-dependent</td><td>Allowed</td></tr>
+          <tr><td>Consistency</td><td>40% on Select in evaluation</td><td>55% best day in the Combine</td><td>50% at payout</td><td>30% or 50% by plan</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>The comparison that matters most to a futures trader is the first row of differences: Tradeify is the firm of the session. Nothing held overnight, flat at 4:45 PM Eastern, and an end-of-day floor that only sees the close. A trader whose method lives inside the New York session gets a clean, short rulebook. A trader whose method needs overnight risk has to choose another firm entirely.</p>
+    <p>The second difference is the family structure. No other firm in this table sells a soft daily pause on one family and a consistency pace on the other. In practice that gives a trader a cleaner choice: pick Growth when the danger is a bad day, Select when the danger is a bad pattern.</p>
+    <p>The third is the funded lock. Tradeify's lock is triggered by profit exceeding the drawdown by $100, or by the first payout if that comes first. Topstep's floor locks at the starting balance during the evaluation, while Apex and MyFundedFutures keep trailing in different ways. The figures for each firm are in the <a href="/prop-firm-rules-matrix.html">prop firm rules matrix</a>, with the Apex side in the <a href="/blog/apex-payout-rules.html">Apex payout rules</a> page and the MFF side in the <a href="/prop-firms/mff-funding.html">MFF funding</a> page.</p>
+
+    <h2>Verifying the terms before you pay</h2>
+    <p>Tradeify revises plan menus and parameters, so the figures on this page carry the date they were checked (17 December 2026) and the source links at the foot of other firm pages show the pattern to follow: read the plan page for the exact tier and family being bought, confirm the drawdown and daily limit on that page, and confirm the funded terms before starting the evaluation rather than after passing.</p>
+    <p>Four questions are worth asking in writing before a fee is paid. Which family and tier am I buying, and is the daily limit or consistency rate on that exact row? What is the lock trigger and the floor after the lock? What are the payout minimum, cap and cadence on the funded path I would choose? And do the terms permit a third-party trader on the evaluation?</p>
+    <p>That last question decides whether a passing service can be used at all, and it must be answered before any payment, including ours. Where the terms prohibit it, the site says so in writing and does not take the job; the <a href="/risk-disclosure.html">risk disclosure</a> explains how that check works. If the evaluation is to be passed for you, the flat <strong>$220</strong> covers the attempt, retries while the evaluation runs, and the terms check in advance, with the funded account issued in the client's name; the <a href="/blog/tradeify-evaluation.html">Tradeify evaluation page</a> sets out what is covered, and the <a href="/contact.html">contact page</a> starts the check.</p>
+
+  </div>
+</section>
+
+<section class="section tight">
+  <div class="wrap narrow">
+    <h2>Frequently asked about Tradeify</h2>
+    <details class="faq"><summary>What is the difference between Tradeify Growth and Select?</summary><div class="faq-a"><p>Growth has a soft daily loss limit that pauses the session and no evaluation consistency rule. Select has no daily limit and a 40% best-day consistency rule during the evaluation. Both use the same end-of-day trailing floor and the 4:45 PM Eastern flatten.</p></div></details>
+    <details class="faq"><summary>Does Tradeify allow overnight or weekend holding?</summary><div class="faq-a"><p>No. Every position must be closed by 4:45 PM Eastern, and the firm closes positions held into the close. The end-of-day balance after the flatten is the balance the floor trails from.</p></div></details>
+    <details class="faq"><summary>How does the Tradeify trailing drawdown work?</summary><div class="faq-a"><p>The floor trails the highest end-of-day balance and never moves down. It is live during the session as a hard line, so trading through the floor level ends the account even if the balance would recover by the close. On the funded account the floor locks once profit exceeds the drawdown by $100, or at the first payout.</p></div></details>
+    <details class="faq"><summary>Is the Tradeify daily loss limit a hard breach?</summary><div class="faq-a"><p>No. On Growth the daily limit is a soft breach: reaching it stops trading for the day and the account stays open for the next session. Two full limit days inside the total drawdown can still end a small account.</p></div></details>
+    <details class="faq"><summary>Does Tradeify allow news trading?</summary><div class="faq-a"><p>The published evaluation rules do not list a news-trading ban or a restricted window around releases, unlike many CFD firms. Conduct clauses still cover hedging, account sharing and automated trading, and those are reviewed at payout.</p></div></details>
+    <details class="faq"><summary>Can I hold hedged positions across accounts?</summary><div class="faq-a"><p>No. Opposite positions in the same instrument or in correlated products across accounts are treated as hedging and are prohibited. A trader running several accounts should treat them as one book.</p></div></details>
+    <details class="faq"><summary>What happens after I pass a Tradeify evaluation?</summary><div class="faq-a"><p>A funded simulated account is issued. Select traders choose Select Flex or Select Daily on passing, and the floor keeps trailing until profit exceeds the drawdown by $100 or until the first payout, whichever comes first. After the lock the floor is fixed.</p></div></details>
+    <details class="faq"><summary>How much does a Tradeify evaluation cost?</summary><div class="faq-a"><p>The evaluation fee is one-time and varies by tier and family, with no activation fee after passing and no monthly subscription. Resets and new attempts are paid again, so the reset price belongs in the cost of a failure.</p></div></details>
+    <details class="faq"><summary>Which account size should I buy?</summary><div class="faq-a"><p>Buy the tier whose dollar drawdown matches the losing run the strategy already takes. Every tier asks for 6% profit, while the dollar swings rise with size, so the right tier is set by tolerance for dollar moves rather than by the fee per target.</p></div></details>
+    <details class="faq"><summary>Can someone else trade my Tradeify account?</summary><div class="faq-a"><p>Third-party trading is governed by Tradeify's terms of use, and the clause has to be read in writing before any service is paid for. Where the terms prohibit it, a pass on the account can be questioned at payout, which is the most expensive outcome.</p></div></details>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="wrap cta-band-inner">
+    <div>
+      <h2>Any firm, any size, one flat $220</h2>
+      <p>Tradeify, Apex, Topstep, FTMO and 20+ firms. Retries covered, no profit split, the funded account in your name.</p>
+    </div>
+    <a class="btn btn-primary" href="/contact.html">Start an evaluation</a>
+  </div>
+</section>
+
+<section class="section tight">
+  <div class="wrap narrow">
+    <h2>Related reading</h2>
+    <ul class="link-list">
+      <li><a href="/blog/tradeify-payout-rules.html">Tradeify payout rules: Flex, Daily and the lock</a></li>
+      <li><a href="/blog/tradeify-challenge-passing.html">Tradeify challenge passing: the pacing plan</a></li>
+      <li><a href="/blog/tradeify-prop-firm-review.html">Tradeify review: two families, one session clock</a></li>
+      <li><a href="/blog/tradeify-evaluation.html">Tradeify evaluation passed for a flat $220</a></li>
+      <li><a href="/prop-firms/mff-funding.html">MFF funding: MyFundedFutures rules and payouts</a></li>
+      <li><a href="/prop-firms/topstep.html">Topstep rules and the Combine</a></li>
+      <li><a href="/blog/apex-payout-rules.html">Apex payout rules 2026</a></li>
+      <li><a href="/prop-firm-rules-matrix.html">Prop firm rules matrix</a></li>
+      <li><a href="/tools/rule-checklist-generator.html">Rule checklist generator</a></li>
+      <li><a href="/blog/how-to-pass-prop-firm-challenge-2026.html">how to pass a prop firm challenge</a></li>
+    </ul>
+    <p class="disclaimer">Tradeify is named for identification only. This page describes published plan mechanics and is not a review, an endorsement or financial advice. Figures were checked on 17 December 2026 and firms revise parameters without notice; confirm every number on the plan you are buying. Trading futures involves substantial risk of loss.</p>
+  </div>
+</section>

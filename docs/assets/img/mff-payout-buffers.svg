@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-label="Diagram of the first payout on a 50K Rapid account: funded profit reaches 2,100 dollars held as buffer, then a 500 dollar request is allowed, with the buffer by plan listed beside it" font-family="Arial, Helvetica, 'Segoe UI', sans-serif">
+  <rect width="1000" height="560" fill="#fff"/>
+  <text x="50" y="48" font-size="13" font-weight="800" letter-spacing="3" fill="#0e9f6e">PAYOUT BUFFERS</text>
+  <text x="50" y="84" font-size="27" font-weight="800" fill="#0b1220">What the first withdrawal really needs</text>
+  <text x="50" y="110" font-size="14" fill="#6b7a92">Clear the buffer, then request the minimum on top. The evaluation target is not the payout target.</text>
+
+  <text x="50" y="152" font-size="13.5" font-weight="800" fill="#0b1220">Funded profit on a 50K Rapid before the first $500 request</text>
+  <rect x="50" y="170" width="695" height="44" rx="4" fill="#e0a34a"/>
+  <rect x="745" y="170" width="165" height="44" rx="4" fill="#0e9f6e"/>
+  <text x="66" y="198" font-size="14" font-weight="800" fill="#fff">Buffer held in the account: $2,100</text>
+  <text x="755" y="198" font-size="12.5" font-weight="800" fill="#fff">$500 request</text>
+  <g font-size="12" fill="#6b7a92">
+    <text x="50" y="238">$0</text>
+    <text x="745" y="238" text-anchor="middle">$2,100</text>
+    <text x="910" y="238" text-anchor="end">$2,600</text>
+  </g>
+
+  <rect x="50" y="270" width="430" height="222" rx="12" fill="#f4f7fc" stroke="#dbe3ef"/>
+  <text x="72" y="302" font-size="15" font-weight="800" fill="#0b1220">Rapid and Rapid EOD</text>
+  <text x="72" y="330" font-size="12.5" fill="#3d4a61">Buffer by size: $2,100 · $3,100 · $4,600</text>
+  <text x="72" y="356" font-size="12.5" fill="#3d4a61">50K Rapid and 50K Rapid EOD: $2,100</text>
+  <text x="72" y="388" font-size="12.5" fill="#3d4a61">Split: 90% to the trader</text>
+  <text x="72" y="414" font-size="12.5" fill="#3d4a61">Cadence: daily, 24 hours after the first trade</text>
+  <text x="72" y="440" font-size="12.5" fill="#3d4a61">Minimum request: $500 above the buffer</text>
+  <text x="72" y="470" font-size="11.5" fill="#6b7a92">The buffer stays in the account. It is not a fee.</text>
+
+  <rect x="520" y="270" width="430" height="222" rx="12" fill="#f4f7fc" stroke="#dbe3ef"/>
+  <text x="542" y="302" font-size="15" font-weight="800" fill="#0b1220">Other plans</text>
+  <text x="542" y="334" font-size="12.5" fill="#3d4a61">Signature — no buffer stated; from $100 (5K) or $250 (10K/20K)</text>
+  <text x="542" y="366" font-size="12.5" fill="#3d4a61">Builder — must clear the buffer; cap $1,000 (25K) or $2,000 (50K)</text>
+  <text x="542" y="398" font-size="12.5" fill="#3d4a61">Pro — buffer by size: $2,100 · $3,100 · $4,600</text>
+  <text x="542" y="424" font-size="12.5" fill="#3d4a61">Pro — minimum request $1,000, every 14 calendar days</text>
+  <text x="542" y="450" font-size="12.5" fill="#3d4a61">Split: 80% on Signature, Builder and Pro</text>
+  <text x="542" y="480" font-size="11.5" fill="#6b7a92">Buffer terms differ by plan, so check the name first.</text>
+
+  <text x="50" y="530" font-size="12.5" fill="#3d4a61">The first request is paid on what sits above the buffer. A 50K Rapid at $2,600 of profit can request $500 and keep $2,100.</text>
+</svg>

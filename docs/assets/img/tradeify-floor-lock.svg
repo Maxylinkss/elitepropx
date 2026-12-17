@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-label="Line chart of a 100,000 dollar Tradeify funded account: the balance rises to 104,800 dollars and the trailing floor steps up from 97,000 to 100,200 dollars where it locks once profit exceeds the 3,000 dollar drawdown by 100 dollars" font-family="Arial, Helvetica, 'Segoe UI', sans-serif">
+  <rect width="1000" height="560" fill="#fff"/>
+  <text x="50" y="48" font-size="13" font-weight="800" letter-spacing="3" fill="#0e9f6e">FUNDED LOCK</text>
+  <text x="50" y="84" font-size="27" font-weight="800" fill="#0b1220">The floor trails until it locks</text>
+  <text x="50" y="110" font-size="14" fill="#6b7a92">On the funded account the floor stops moving once profit exceeds the drawdown by $100, or at the first payout.</text>
+
+  <g stroke="#e6ecf5" stroke-width="1">
+    <path d="M80 160H880"/>
+    <path d="M80 195.3H880"/>
+    <path d="M80 230.6H880"/>
+    <path d="M80 265.9H880"/>
+    <path d="M80 301.2H880"/>
+    <path d="M80 336.5H880"/>
+    <path d="M80 371.8H880"/>
+    <path d="M80 407.1H880"/>
+    <path d="M80 442.4H880" stroke="#cfd8e6"/>
+  </g>
+  <g font-size="11.5" fill="#6b7a92" text-anchor="end">
+    <text x="70" y="164">$105K</text>
+    <text x="70" y="234.6">$103K</text>
+    <text x="70" y="305.2">$101K</text>
+    <text x="70" y="375.8">$99K</text>
+    <text x="70" y="446.4">$97K</text>
+  </g>
+
+  <path d="M90 442.4H185V423.2H280V404H470V375.8H565V332.4H850V332.4" fill="none" stroke="#e0a34a" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M90 336.5L185 315.3L280 294.2L375 301.2L470 265.9L565 223.5L660 227.1L755 188.2L850 166.9" fill="none" stroke="#0e9f6e" stroke-width="3.5" stroke-linejoin="round"/>
+  <g fill="#0e9f6e">
+    <circle cx="90" cy="336.5" r="4.5"/>
+    <circle cx="185" cy="315.3" r="4.5"/>
+    <circle cx="280" cy="294.2" r="4.5"/>
+    <circle cx="375" cy="301.2" r="4.5"/>
+    <circle cx="470" cy="265.9" r="4.5"/>
+    <circle cx="565" cy="223.5" r="4.5"/>
+    <circle cx="660" cy="227.1" r="4.5"/>
+    <circle cx="755" cy="188.2" r="4.5"/>
+    <circle cx="850" cy="166.9" r="4.5"/>
+  </g>
+
+  <path d="M565 150V332" stroke="#6b7a92" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <text x="575" y="146" font-size="12.5" font-weight="700" fill="#3d4a61">lock: profit reaches $3,100</text>
+  <text x="160" y="430" font-size="12" fill="#9a6a2a">floor trails the close</text>
+  <text x="585" y="322" font-size="12" fill="#9a6a2a">floor locked at $100,200</text>
+  <text x="700" y="160" font-size="12" fill="#0e9f6e">balance $104,800</text>
+
+  <g font-size="12" fill="#3d4a61" text-anchor="middle">
+    <text x="90" y="488">start</text>
+    <text x="185" y="488">+600</text>
+    <text x="280" y="488">+1,200</text>
+    <text x="375" y="488">+1,000</text>
+    <text x="470" y="488">+2,000</text>
+    <text x="565" y="488">+3,200</text>
+    <text x="660" y="488">+3,100</text>
+    <text x="755" y="488">+4,200</text>
+    <text x="850" y="488">+4,800</text>
+  </g>
+
+  <text x="50" y="526" font-size="12.5" fill="#3d4a61">At $100K the drawdown is $3,000, so the lock triggers at $3,100 of profit. Before that the floor trails every new closing high.</text>
+  <text x="50" y="548" font-size="11.5" fill="#6b7a92">Illustrative closes on a $100K Select funded account. Lock rule from Tradeify's published terms, checked 12 December 2026.</text>
+</svg>

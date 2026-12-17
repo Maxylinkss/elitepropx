@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="540" viewBox="0 0 1000 540" role="img" aria-label="Table of total profit needed for a given best day under a 30 percent and a 50 percent consistency cap: at 30 percent a 2,000 dollar best day needs 6,667 dollars total, at 50 percent it needs 4,000 dollars" font-family="Arial, Helvetica, 'Segoe UI', sans-serif">
+  <rect width="1000" height="540" fill="#fff"/>
+  <text x="50" y="48" font-size="13" font-weight="800" letter-spacing="3" fill="#0e9f6e">CONSISTENCY AT PAYOUT</text>
+  <text x="50" y="84" font-size="27" font-weight="800" fill="#0b1220">The best day has to fit inside the total</text>
+  <text x="50" y="110" font-size="14" fill="#6b7a92">Best-day share = largest single day divided by total profit for the measured period.</text>
+
+  <rect x="50" y="140" width="900" height="46" rx="8" fill="#0b1220"/>
+  <text x="70" y="169" font-size="13" font-weight="800" fill="#fff">Largest single day</text>
+  <text x="430" y="169" font-size="13" font-weight="800" fill="#fff" text-anchor="middle">Total needed at a 30% cap</text>
+  <text x="790" y="169" font-size="13" font-weight="800" fill="#fff" text-anchor="middle">Total needed at a 50% cap</text>
+
+  <g stroke="#dbe3ef">
+    <rect x="50" y="196" width="900" height="52" rx="6" fill="#f4f7fc" stroke="#dbe3ef"/>
+    <rect x="50" y="258" width="900" height="52" rx="6" fill="#fff" stroke="#dbe3ef"/>
+    <rect x="50" y="320" width="900" height="52" rx="6" fill="#f4f7fc" stroke="#dbe3ef"/>
+    <rect x="50" y="382" width="900" height="52" rx="6" fill="#fff" stroke="#dbe3ef"/>
+  </g>
+  <g font-size="15" font-weight="800" fill="#0b1220">
+    <text x="70" y="228">$1,000</text>
+    <text x="70" y="290">$1,500</text>
+    <text x="70" y="352">$2,000</text>
+    <text x="70" y="414">$2,500</text>
+  </g>
+  <g font-size="15" fill="#3d4a61" text-anchor="middle">
+    <text x="430" y="228">$3,333</text>
+    <text x="430" y="290">$5,000</text>
+    <text x="430" y="352">$6,667</text>
+    <text x="430" y="414">$8,333</text>
+    <text x="790" y="228">$2,000</text>
+    <text x="790" y="290">$3,000</text>
+    <text x="790" y="352">$4,000</text>
+    <text x="790" y="414">$5,000</text>
+  </g>
+
+  <text x="50" y="472" font-size="13" fill="#3d4a61">Rapid EOD caps the evaluation at 30%. Builder checks 50% at payout. Rapid and Pro check 50% during the evaluation.</text>
+  <text x="50" y="498" font-size="13" fill="#3d4a61">The cap does not fail the account when it is exceeded. It delays the pass or the request until the total catches up.</text>
+  <text x="50" y="524" font-size="11.5" fill="#6b7a92">Calculation: largest day &#247; total profit. Totals are rounded to the nearest dollar.</text>
+</svg>

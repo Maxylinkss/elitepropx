@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="540" viewBox="0 0 1000 540" role="img" aria-label="Horizontal bar chart of the Builder daily pause against the maximum loss by size: 600 of 1,000 on 25K, 1,000 of 2,000 on 50K, 1,750 of 3,000 on 100K and 2,500 of 4,500 on 150K" font-family="Arial, Helvetica, 'Segoe UI', sans-serif">
+  <rect width="1000" height="540" fill="#fff"/>
+  <text x="50" y="48" font-size="13" font-weight="800" letter-spacing="3" fill="#0e9f6e">BUILDER DAILY PAUSE</text>
+  <text x="50" y="84" font-size="27" font-weight="800" fill="#0b1220">The pause is a session budget, not a loss limit</text>
+  <text x="50" y="110" font-size="14" fill="#6b7a92">Reaching it stops the day. It does not end the account.</text>
+
+  <rect x="690" y="142" width="12" height="12" rx="2" fill="#0e9f6e"/>
+  <text x="708" y="153" font-size="11.5" fill="#3d4a61">Daily pause</text>
+  <rect x="810" y="142" width="12" height="12" rx="2" fill="#dfe6f0"/>
+  <text x="828" y="153" font-size="11.5" fill="#3d4a61">Maximum loss</text>
+
+  <text x="50" y="196" font-size="15" font-weight="800" fill="#0b1220">$25K</text>
+  <rect x="140" y="176" width="160" height="26" rx="4" fill="#dfe6f0"/>
+  <rect x="140" y="176" width="96" height="26" rx="4" fill="#0e9f6e"/>
+  <text x="148" y="194" font-size="12" font-weight="700" fill="#fff">$600 pause</text>
+  <text x="310" y="194" font-size="12" fill="#6b7a92">floor $1,000</text>
+
+  <text x="50" y="266" font-size="15" font-weight="800" fill="#0b1220">$50K</text>
+  <rect x="140" y="246" width="320" height="26" rx="4" fill="#dfe6f0"/>
+  <rect x="140" y="246" width="160" height="26" rx="4" fill="#0e9f6e"/>
+  <text x="310" y="264" font-size="12.5" font-weight="700" fill="#0e9f6e">$1,000 pause</text>
+  <text x="470" y="264" font-size="12" fill="#6b7a92">floor $2,000</text>
+
+  <text x="50" y="336" font-size="15" font-weight="800" fill="#0b1220">$100K</text>
+  <rect x="140" y="316" width="480" height="26" rx="4" fill="#dfe6f0"/>
+  <rect x="140" y="316" width="280" height="26" rx="4" fill="#0e9f6e"/>
+  <text x="430" y="334" font-size="12.5" font-weight="700" fill="#0e9f6e">$1,750 pause</text>
+  <text x="630" y="334" font-size="12" fill="#6b7a92">floor $3,000</text>
+
+  <text x="50" y="406" font-size="15" font-weight="800" fill="#0b1220">$150K</text>
+  <rect x="140" y="386" width="720" height="26" rx="4" fill="#dfe6f0"/>
+  <rect x="140" y="386" width="400" height="26" rx="4" fill="#0e9f6e"/>
+  <text x="550" y="404" font-size="12.5" font-weight="700" fill="#0e9f6e">$2,500 pause</text>
+  <text x="688" y="404" font-size="12" fill="#6b7a92">floor $4,500</text>
+
+  <text x="50" y="464" font-size="13" fill="#3d4a61">The pause covers 50% to 60% of the maximum loss on Builder. Two full pause days leave very little room inside the floor.</text>
+  <text x="50" y="490" font-size="11.5" fill="#6b7a92">Figures from MyFundedFutures' help centre, checked 14 December 2026. The pause is a Builder rule; Rapid and Pro have no daily limit.</text>
+</svg>
