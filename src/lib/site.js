@@ -48,6 +48,9 @@ const site = {
     // StockTwits: live profile @elitepropx with bio + website link
     // (rel="noopener nofollow"). Created 19 Dec 2026.
     'https://stocktwits.com/elitepropx',
+    // Pinterest business profile "ElitePropX" (@okekejenny54) with bio and
+    // website link (rel="noopener noreferrer", no nofollow). Created 19 Dec 2026.
+    'https://www.pinterest.com/okekejenny54/',
   ],
   themeColor: '#0b1220',
   ogImage: '/assets/img/og/default.svg',
