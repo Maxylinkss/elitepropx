@@ -9,7 +9,7 @@ crumb: Tradify challenge passing
 section: Firm guides
 sectionUrl: /blog/
 date: 2026-10-19
-updated: 2026-10-19
+updated: 2026-12-19
 priority: 0.7
 schemaService: true
 generator: content-system
@@ -55,6 +55,7 @@ generator: content-system
   <li><a href="#costs">The subscription as a deadline</a></li>
   <li><a href="#mistakes">Six process failures to rule out</a></li>
   <li><a href="#fit">When this rulebook fits a method</a></li>
+  <li><a href="#sizes">Tradify challenge rules by account size</a></li>
 </ol>
 </div>
 
@@ -179,6 +180,26 @@ generator: content-system
 <p>The test is a simulation of the exact rules on your last hundred trades: apply the trail, the session stop and the buffer rule mechanically, and record the maximum drawdown and the number of sessions survived. If the simulation breaches, the real attempt will too, and the strategy is not the variable to change.</p>
 <p>If it survives, the process is the edge: recalculate the buffer each morning, respect the session budget, build the target in small blocks, and treat the final week as paperwork. None of that is exciting, and all of it is repeatable, which is what a two-loss-rule product is built to reward.</p>
 
+<h2 id="sizes">Tradify challenge rules by account size</h2>
+<p>Every figure on this page is an illustrative model built on a $100,000 account with a $2,500 trailing threshold, a $5,000 target and a $1,500 session stop. The live schedule scales those four numbers with the account tier, and futures evaluations are normally sold in four steps &mdash; $25,000, $50,000, $100,000 and $150,000 &mdash; so a trader comparing sizes is comparing the same rulebook at four different dollar budgets. The table sets out what changes and what does not.</p>
+<div class="table-scroll">
+  <table>
+    <thead>
+      <tr><th>Rule</th><th>How it scales with the tier</th><th>What it decides in the plan</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Profit target</td><td>A dollar figure that rises with the account size</td><td>The number of sessions at the chosen pace, and therefore how long the trail has to be survived</td></tr>
+      <tr><td>Trailing threshold</td><td>A dollar figure tied to the tier</td><td>The risk budget for the whole attempt and the size of the risk unit</td></tr>
+      <tr><td>Session stop</td><td>A dollar figure per trading day</td><td>The losses a single session can absorb, and the per-trade risk that follows from it</td></tr>
+      <tr><td>Consistency test</td><td>A percentage of total profit, so it does not change with size</td><td>The daily profit cap and the number of sessions needed to dilute the best day</td></tr>
+      <tr><td>Minimum trading days</td><td>Listed as undefined on the published shape</td><td>Whether the calendar is the trader's to set; confirm on the plan page</td></tr>
+      <tr><td>Billing</td><td>Monthly subscription, independent of size</td><td>The cost of every extra week the attempt runs</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>The ratios are the part that transfers between tiers. In the $100,000 model the target is twice the trailing threshold and the session stop is 60% of it. If a tier doubles both the threshold and the target &mdash; say $5,000 of room and a $10,000 target &mdash; the risk unit doubles to $500 at a ten-loss tolerance and the session stop should be doubled to $3,000 to keep the same number of losses per day. A trader who moves up a size without re-running that multiplication has halved the number of losses the account can absorb without deciding to.</p>
+<p>The smallest tiers are where the session stop binds hardest. When the daily stop sits at 60% of the trailing threshold, two full daily losses leave almost no room in the account, so the practical daily budget has to be a fraction of the published stop &mdash; the 80% rule used in the plan above exists for that reason. On the largest tiers the stop is proportionally further from the floor and the consistency percentage becomes the more active constraint, because a larger target is easier to reach in one dominant session. Confirm the current dollar figures for the exact tier and program on the firm's own plan page before paying; the rule shapes here are the part that does not move. The <a href="/blog/topstep-vs-tradify-comparison.html">Topstep vs Tradify comparison</a> sets the same tier ladder against a Combine, and the <a href="/prop-firm-rules-matrix.html">prop firm rules matrix</a> places it beside other futures firms.</p>
+
 <section class="section tight">
   <div class="wrap narrow">
     <h2 id="questions">Common questions</h2>
@@ -194,6 +215,14 @@ generator: content-system
 <details class="faq"><summary>Does the daily reset affect a position held overnight?</summary><div class="faq-a"><p>It can. A position opened before the session roll and closed after it may be counted in either session depending on the firm's definition, which changes whether a loss is a warning or a breach. Confirm the reset time and avoid holding across it if the rule is unclear.</p></div></details>
 
 <details class="faq"><summary>Is monthly billing cheaper than a one-off evaluation?</summary><div class="faq-a"><p>It depends on duration. A one-month subscription is cheaper than most one-off evaluations; a four-month attempt is not. Since a correctly sized futures attempt usually finishes inside two months, the subscription is often the better product for a disciplined trader.</p></div></details>
+
+<details class="faq"><summary>What are the Tradify challenge rules?</summary><div class="faq-a"><p>The published shape is a futures evaluation with two loss rules: a trailing threshold that follows the equity high across the attempt, and a session stop that ends a single trading day. A consistency test applies, the minimum trading-day count is listed as undefined, billing is monthly, and payouts follow qualifying days on Tradovate, TradingView and NinjaTrader.</p></div></details>
+
+<details class="faq"><summary>What is the profit target on Tradify?</summary><div class="faq-a"><p>It is published as a dollar target per account tier. In the illustrative $100,000 model used throughout this guide the target is $5,000 against a $2,500 trailing threshold, a 2:1 ratio. Confirm the dollar figure for the tier you are buying on the firm's own plan page, because the published schedule changes.</p></div></details>
+
+<details class="faq"><summary>Does Tradify have a daily loss limit?</summary><div class="faq-a"><p>Yes. A session stop ends the trading day when it is reached. In the $100,000 model it is $1,500, which at a $250 risk unit is six losses before the session closes. The stop sits at 60% of the trailing threshold, so a full daily loss uses more than half of the account's total buffer.</p></div></details>
+
+<details class="faq"><summary>How much does a Tradify challenge cost?</summary><div class="faq-a"><p>Billing is a monthly subscription rather than a one-time fee, so the cost depends on how many weeks the attempt runs. The cost section above uses an illustrative $160 a month plus a $45 data fee, which makes a one-month pass about $205 and a four-month attempt about $820 before any reset fee.</p></div></details>
   </div>
 </section>
 

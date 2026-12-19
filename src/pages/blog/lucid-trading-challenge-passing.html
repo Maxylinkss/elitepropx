@@ -9,7 +9,7 @@ crumb: Lucid Trading challenge passing
 section: Firm guides
 sectionUrl: /blog/
 date: 2026-10-19
-updated: 2026-10-19
+updated: 2026-12-19
 priority: 0.7
 schemaService: true
 generator: content-system
@@ -55,6 +55,7 @@ generator: content-system
   <li><a href="#costs">Subscription maths over a year</a></li>
   <li><a href="#mistakes">Failure patterns worth recognising early</a></li>
   <li><a href="#fit">Matching the product to a method</a></li>
+  <li><a href="#sizes">Lucid Trading challenge rules by account size</a></li>
 </ol>
 </div>
 
@@ -180,6 +181,25 @@ generator: content-system
 <p>The test is a two-week simulation of the exact rules, not a backtest of the strategy. Apply the trail, the daily stop and the buffer rule to your last hundred trades and see whether the simulation survives. If it does, the plan is a fit. If it does not, no amount of discipline will change the arithmetic, and a different plan is the correct answer.</p>
 <p>If it is a fit, the process is the whole edge: recalculate the buffer, halve the unit when the room compresses, build the profit in small blocks, and treat the final week as paperwork. None of that is exciting, and all of it is repeatable, which is what a trailing rulebook is designed to reward.</p>
 
+<h2 id="sizes">Lucid Trading challenge rules by account size</h2>
+<p>Lucid sells four account sizes &mdash; $25,000, $50,000, $100,000 and $150,000 &mdash; across five programs. The profit targets and the trailing threshold both scale with the size, so the ratio between them stays roughly constant while the dollar figures a trader actually manages change by a factor of six. The table below applies the published schedule to each tier. Confirm the exact plan name in the dashboard before buying, because two accounts of the same size can carry different drawdown mechanics.</p>
+<div class="table-scroll">
+  <table>
+    <thead>
+      <tr><th>Account size</th><th>Profit target</th><th>Maximum loss (trailing)</th><th>Target-to-loss ratio</th><th>Position cap (minis / micros)</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>$25,000</td><td>$1,250</td><td>$1,000</td><td>1.25 : 1</td><td>2 / 20</td></tr>
+      <tr><td>$50,000</td><td>$2,500 &ndash; $3,000</td><td>$2,000</td><td>1.25 &ndash; 1.5 : 1</td><td>4 / 40</td></tr>
+      <tr><td>$100,000</td><td>$6,000</td><td>$3,000</td><td>2 : 1</td><td>6 / 60</td></tr>
+      <tr><td>$150,000</td><td>$9,000</td><td>$4,500</td><td>2 : 1</td><td>10 / 100</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>Read the ratio column as a difficulty score. At $25,000 the target is $1,250 against a $1,000 trail, so the account has to earn 1.25 times its risk budget to pass. At $100,000 the target is $6,000 against a $3,000 trail, so the requirement doubles to twice the risk budget. Larger Lucid accounts are not simply scaled copies of the small ones &mdash; they ask for more in proportion, which is why the six-week plan above is built on the $100,000 model and should be re-run at the size actually bought.</p>
+<p>The daily loss limit scales with the tier as well, running from about $600 on the $25,000 account to about $2,700 on the $150,000 one, and it is a soft limit: reaching it pauses trading for the day rather than closing the account. A handful of plans are sold without one. Either way the daily figure is the session budget, and on the smallest tier it sits at 60% of the total trail &mdash; two full daily losses would exhaust the account.</p>
+<p>Two mechanics decide how the trail behaves on whichever tier you choose. An end-of-day trail moves the floor once, at the close, on the settled balance; an intraday trail moves it continuously, and on the plans that use it the floor stops trailing once the account is $100 above its starting balance. That lock matters most in the last third of the target, where an unlimited trail would keep lifting the failure point with every new high. Whichever version applies, the sizing rule from the sections above does not change: divide the remaining room by the number of losses the method must survive, then convert to contracts by tick value. The <a href="/blog/lucid-trading-prop-firm.html">Lucid Trading prop firm review</a> sets out the five programs in full, and the <a href="/prop-firm-comparison-2026.html">prop firm comparison</a> places the ladder beside its competitors.</p>
+
 <section class="section tight">
   <div class="wrap narrow">
     <h2 id="questions">Common questions</h2>
@@ -195,6 +215,14 @@ generator: content-system
 <details class="faq"><summary>What does the consistency test measure?</summary><div class="faq-a"><p>It limits how much of the total profit can come from a single day or a small number of days. A pass built on one oversized index session can satisfy the target and still fail the distribution check at payout.</p></div></details>
 
 <details class="faq"><summary>Does a one-time fee make a slow attempt cheaper?</summary><div class="faq-a"><p>Yes, relative to a subscription. Lucid prices evaluations as a one-time fee, so duration does not add cost and a six-week attempt costs the same as a two-week one. The cost that does rise is the reset fee for each failed attempt, which is why sizing to survive the trail matters more than finishing quickly.</p></div></details>
+
+<details class="faq"><summary>What are the Lucid Trading challenge rules?</summary><div class="faq-a"><p>The evaluation asks for a profit target against a trailing maximum loss, applies a daily loss limit that pauses the session when reached, and adds a consistency condition of up to 50% on the evaluation. There is no minimum trading-day count, and the supported platforms are Tradovate, TradingView and NinjaTrader. The rules that bind depend on the program &mdash; LucidPro, LucidFlex, LucidDaily, LucidDirect or LucidMaxx &mdash; so confirm the plan name before paying.</p></div></details>
+
+<details class="faq"><summary>What is the profit target on a $50,000 Lucid Trading account?</summary><div class="faq-a"><p>Between $2,500 and $3,000 depending on the program, against a $2,000 trailing maximum loss and a position cap of 4 minis or 40 micros. The same tier carries a $2,500 target on one program and $3,000 on another, which is why the plan name in the dashboard is the version that counts.</p></div></details>
+
+<details class="faq"><summary>Does Lucid Trading have a daily loss limit?</summary><div class="faq-a"><p>Yes on most plans, and it is soft: hitting it pauses trading for the rest of the day instead of closing the account. Published limits run from about $600 on the $25,000 account to about $2,700 on the $150,000 one, and a few plans are sold without one. The maximum loss limit still sits underneath, so a paused day is a warning rather than a rescue.</p></div></details>
+
+<details class="faq"><summary>How much is the Lucid Trading challenge?</summary><div class="faq-a"><p>Published evaluation prices run from roughly $89 at the $25,000 size to about $410 at $150,000 before promotions, with resets from about $50 to $250 by size and program. Lucid runs discounts often enough that the list price is rarely what a trader pays, so confirm the current figure at checkout.</p></div></details>
   </div>
 </section>
 

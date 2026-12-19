@@ -9,7 +9,7 @@ crumb: FundedNext challenge
 section: Firm guides
 sectionUrl: /blog/
 date: 2026-10-19
-updated: 2026-10-23
+updated: 2026-12-19
 priority: 0.8
 sources: fundednext
 schemaService: true
@@ -48,6 +48,7 @@ schemaService: true
         <li><a href="#failures">The six ways attempts fail</a></li>
         <li><a href="#funded">From pass to payout</a></li>
         <li><a href="#compare">FundedNext against the field</a></li>
+        <li><a href="#sizes">FundedNext challenge rules by account size</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
       </ol>
     </div>
@@ -219,6 +220,27 @@ schemaService: true
   </div>
 </section>
 
+<h2 id="sizes">FundedNext challenge rules by account size</h2>
+<p>Both Stellar models are written in percentages, so the rules scale in a straight line and only the dollar figures change. What does not scale is the pressure those figures create: a 3% daily limit on a $6,000 account is $180 a session, which one micro contract can consume, while the same 3% on $200,000 is $6,000. The table applies the published percentages of each model to the six sizes on the price list.</p>
+<div class="table-scroll">
+  <table>
+    <thead>
+      <tr><th>Account size</th><th>1-Step target (10%)</th><th>2-Step phase 1 (8%)</th><th>2-Step phase 2 (5%)</th><th>1-Step max loss (6%)</th><th>2-Step max loss (10%)</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>$6,000</td><td>$600</td><td>$480</td><td>$300</td><td>$360</td><td>$600</td></tr>
+      <tr><td>$15,000</td><td>$1,500</td><td>$1,200</td><td>$750</td><td>$900</td><td>$1,500</td></tr>
+      <tr><td>$25,000</td><td>$2,500</td><td>$2,000</td><td>$1,250</td><td>$1,500</td><td>$2,500</td></tr>
+      <tr><td>$50,000</td><td>$5,000</td><td>$4,000</td><td>$2,500</td><td>$3,000</td><td>$5,000</td></tr>
+      <tr><td>$100,000</td><td>$10,000</td><td>$8,000</td><td>$5,000</td><td>$6,000</td><td>$10,000</td></tr>
+      <tr><td>$200,000</td><td>$20,000</td><td>$16,000</td><td>$10,000</td><td>$12,000</td><td>$20,000</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>Read the two models across one row. On $100,000 the one-step asks for $10,000 inside a $6,000 maximum loss and a $3,000 daily limit; the two-step splits $8,000 and $5,000 inside a $10,000 maximum loss and a $5,000 daily limit. In ratio terms the one-step demands 1.67 dollars of profit for every dollar of total risk, the two-step 1.3, and the daily budget the trader has to work inside is almost half as large on the one-step. That is the arithmetic behind the earlier finding that the shorter model is the tighter one.</p>
+<p>The small rows are where the percentages mislead. On the $6,000 account the one-step daily limit is $180 and the two-step daily limit is $300, so the plan's risk per trade has to be measured in tens of dollars and a single MNQ contract with a 15-tick stop already risks $30. On the $200,000 account the same models allow $6,000 and $10,000 a day, which is enough room for a normal unit to breathe &mdash; but only if the unit is recalculated from the dollar limits rather than carried up from a smaller size.</p>
+<p>Two administrative rules sit on top of the table. The one-step needs two qualifying days and the two-step five per phase, so the faster-looking model still asks for a short sample. And the consistency measure &mdash; Quick Strike under 30% &mdash; applies in both models and in every reward cycle, which means the daily profit cap described above is not optional on either column. The <a href="/blog/fundednext-review.html">FundedNext review</a> prices every size and explains the add-ons, and the <a href="/prop-firms/fundednext.html">FundedNext Stellar rulebook</a> works the two-step through in cash.</p>
+
 <section class="section">
   <div class="wrap narrow">
     <h2 id="faq">Frequently asked about FundedNext</h2>
@@ -235,6 +257,14 @@ schemaService: true
     <details class="faq"><summary>Should I run two evaluations at once?</summary><div class="faq-a"><p>No. Correlated positions across accounts can be read as hedging, and split attention produces worse execution on both. Sequential funding — pass one, trade it, then add a second — is slower to start and faster to reach a first payout.</p></div></details>
     <details class="faq"><summary>Can a passing service trade a FundedNext evaluation?</summary><div class="faq-a"><p>We work with any firm, including those that prohibit third-party trading, and we tell the client in writing what the clause says before payment. Many firms prohibit it, and a funded account passed in breach of the terms can be voided at payout, so the risk sits with the client. The <a href="/blog/best-prop-firm-passing-services.html">service reviews</a> explain how the disclosure works.</p></div></details>
     <details class="faq"><summary>What is the most common cause of failure?</summary><div class="faq-a"><p>Position size relative to the daily budget, followed by continuing after the daily limit has been reached. Both are arithmetic problems that a written plan prevents and no amount of market analysis fixes.</p></div></details>
+
+    <details class="faq"><summary>What are the FundedNext challenge rules?</summary><div class="faq-a"><p>Stellar 1-Step: 10% profit target, 3% daily loss limit, 6% maximum loss and two minimum trading days. Stellar 2-Step: 8% then 5% profit targets, 5% daily loss limit, 10% maximum loss and five minimum days per phase. Neither model has a time limit, both keep Quick Strike under 30%, and the base reward share is 80%.</p></div></details>
+
+    <details class="faq"><summary>What is the FundedNext profit target on a $100,000 account?</summary><div class="faq-a"><p>$10,000 on the one-step, or $8,000 in phase one and $5,000 in phase two on the two-step &mdash; 13% in total across the two phases. The dollar figures on the other sizes are in the account-size table above.</p></div></details>
+
+    <details class="faq"><summary>How much is the FundedNext challenge on a $100,000 account?</summary><div class="faq-a"><p>Published prices are $549.99 for the two-step and $569.99 for the one-step, before promotions and add-ons. The range runs from $59.99 on a $6,000 account to $999.99&ndash;$1,099.99 on $200,000, and the fee is charged per attempt rather than monthly.</p></div></details>
+
+    <details class="faq"><summary>Does FundedNext have a time limit?</summary><div class="faq-a"><p>No on either Stellar model: the targets do not expire. The calendar is replaced by minimum trading days &mdash; two on the one-step and five per phase on the two-step &mdash; and a qualifying day only counts once at least one trade has been opened and closed.</p></div></details>
   </div>
 </section>
 
@@ -271,3 +301,4 @@ schemaService: true
     <p class="disclaimer">FundedNext and other firms are named for identification only. ElitePropX is an independent service and is not affiliated with, endorsed by or sponsored by any proprietary trading firm. Targets, drawdown rules and payout conditions change; verify them against the firm's current terms. Trading involves substantial risk of loss.</p>
   </div>
 </section>
+
