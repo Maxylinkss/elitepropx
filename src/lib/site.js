@@ -69,6 +69,12 @@ const site = {
     // Flipboard profile "ElitePropX" (@elitepropx) with bio mentioning
     // elitepropx.com. Created 19 Dec 2026 (account still unverified).
     'https://flipboard.com/@elitepropx',
+    // Peerlist "Jenny Okeke" (@elitepropx) — headline + website link to
+    // elitepropx.com (rel="noreferrer nofollow ugc"). Verified 19 Dec 2026.
+    'https://peerlist.io/elitepropx',
+    // MQL5 profile "Okeke Jenny" (elitepropx) — company/position, About me
+    // and Website contact link to elitepropx.com. Verified 19 Dec 2026.
+    'https://www.mql5.com/en/users/elitepropx',
   ],
   themeColor: '#0b1220',
   ogImage: '/assets/img/og/default.svg',
