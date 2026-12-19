@@ -9,7 +9,7 @@ crumb: Topstep challenge
 section: Firm guides
 sectionUrl: /blog/
 date: 2026-10-14
-updated: 2026-12-05
+updated: 2026-12-19
 priority: 0.8
 ---
 
@@ -43,6 +43,7 @@ priority: 0.8
         <li><a href="#pacing">Pacing a 10–18 day pass</a></li>
         <li><a href="#mistakes">Where Combine attempts fail</a></li>
         <li><a href="#payout">From Combine to payout</a></li>
+        <li><a href="#sizes">Topstep Combine rules by account size</a></li>
       </ol>
     </div>
     <div class="callout">
@@ -190,6 +191,23 @@ priority: 0.8
     <p><strong>Contract caps.</strong> Maximum position size per instrument is often stated in the terms rather than on the evaluation page. Trading a permitted instrument at twice the permitted size is a breach, and it is one of the most common accidental ones because the cap is easy to exceed on a fast-moving contract.</p>
     <p><strong>Daily session count.</strong> A plan that trades four or five sessions a week rather than every available session produces a slower pass and a materially lower breach rate. Rest is not a cost on a trailing account; it is a control, because every session moves the floor or consumes budget, and sessions with no clear plan do one or the other without adding profit.</p>
     <p><strong>Holding overnight and over weekends.</strong> Policies differ and the fees or restrictions attached to them can convert a technically valid position into a rule breach. Where the plan permits holding, it accounts for the gap risk explicitly; where the firm restricts it, the position is flat before the close rather than left to chance.</p>
+<h2 id="sizes">Topstep Combine rules by account size</h2>
+<p>The Combine's dollar figures scale with the account tier, and the percentages behind them do not. Reading the three tiers side by side is the quickest way to see which constraint binds on the size being bought.</p>
+<div class="table-scroll">
+  <table>
+    <thead>
+      <tr><th>Rule</th><th>$50,000 Combine</th><th>$100,000 Combine</th><th>$150,000 Combine</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Profit target</td><td>$3,000</td><td>$6,000</td><td>$9,000</td></tr>
+      <tr><td>Trailing maximum loss</td><td>$2,000</td><td>$3,000</td><td>$4,500</td></tr>
+      <tr><td>Optional daily loss limit</td><td>$1,000</td><td>$2,000</td><td>$3,000</td></tr>
+      <tr><td>Best-day cap (55% of target)</td><td>$1,650</td><td>$3,300</td><td>$4,950</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>The target-to-floor ratio is the number to check before choosing a tier. On the $50,000 Combine the $3,000 target sits 1.5 times the $2,000 trailing distance away; on the $100,000 and $150,000 tiers the target is twice the trailing distance. What changes as the account grows is the fixed cost per contract as a share of the target: commissions and slippage are the same in dollars whether the account is $50,000 or $150,000, which is why the smallest tier is marginally the hardest per dollar of funding.</p>
+<p>The best-day line is the rule traders forget to translate into dollars before buying. On a $50,000 Combine a single $1,800 session is above the $1,650 cap, and the target then rises to $1,800 ÷ 0.55, or about $3,273, rather than the account failing. A plan that caps its best day at roughly $1,500 on that tier stays clear of the adjustment altogether. The <a href="/blog/apex-trader-funding-challenge-passing.html">Apex challenge passing guide</a> sets the same arithmetic against Apex's intraday floor, and the <a href="/blog/topstep-combine.html">Topstep Combine</a> page covers what passing it looks like when the evaluation is traded for you.</p>
     <h2>Frequently asked about Topstep</h2>
     <details class="faq"><summary>What is the single most important rule in the Combine?</summary><div class="faq-a"><p>The trailing threshold, because it changes every other decision. It sets how much room remains, how size must fall as progress accumulates, and why a flat day costs far less than a day that gives back a peak. Read the daily limit second.</p></div></details>
     <details class="faq"><summary>How easy is it to pass a Topstep Combine?</summary><div class="faq-a"><p>Harder than a static percentage evaluation and easier than an intraday trailing futures account, and hard for mechanical reasons rather than market ones. On a $100,000 account the attempt is a $6,000 target against a $3,000 end-of-day trailing floor, with the best day capped at 55% of the target. Most failures come from giving back a peak in the final third, not from a bad read on the market.</p></div></details>
@@ -202,6 +220,9 @@ priority: 0.8
     <details class="faq"><summary>What happens if I fail the Combine?</summary><div class="faq-a"><p>The firm's reset and purchase options apply. Where a passing service trades the evaluation, a reset on the same firm and account size carries no additional service fee under the flat $220 arrangement — the firm's own reset charge is separate.</p></div></details>
     <details class="faq"><summary>Should I trade every session of the week?</summary><div class="faq-a"><p>No. Four or five planned sessions a week produces a slower pass and a lower breach rate than trading every available window. On a trailing account, every session either moves the floor or consumes budget, so a session with no specific plan costs something and gains nothing.</p></div></details>
     <details class="faq"><summary>How do payouts work after passing?</summary><div class="faq-a"><p>A funded account is issued with a minimum day count, a profit threshold, a consistency check and KYC requirements. Most futures firms also apply a first-payout waiting period. The <a href="/blog/funded-account-payout-process.html">payout guide</a> covers each step.</p></div></details>
+    <details class="faq"><summary>What are the Topstep Combine rules for a $50,000 account?</summary><div class="faq-a"><p>On a $50,000 Combine the target is $3,000 against a $2,000 trailing maximum loss, with an optional $1,000 daily limit bought at checkout and a best-day cap of $1,650. The trailing limit follows the end-of-day balance and locks once it reaches the starting balance.</p></div></details>
+    <details class="faq"><summary>What is the Topstep Combine profit target?</summary><div class="faq-a"><p>$3,000 on the $50,000 account, $6,000 on $100,000 and $9,000 on $150,000. If the best day exceeds 55% of the target, the target rises to the best day divided by 0.55 rather than the account failing.</p></div></details>
+    <details class="faq"><summary>Can you trade news on the Topstep Combine?</summary><div class="faq-a"><p>Scheduled releases fall inside restricted windows and the rule is enforced by pattern review. The safe approach is to be flat around the release and to check the current window definition in Topstep's help centre before the session.</p></div></details>
   </div>
 </section>
 

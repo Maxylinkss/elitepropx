@@ -1,6 +1,6 @@
 ---
-title: "How Much Is One Micro NQ Point Worth? $2 a Point"
-desc: One MNQ point is worth $2 and a tick $0.50, so 40 points is $80 on one contract. The multiplier against NQ and how many points a prop drawdown allows.
+title: "MNQ Point Value 2026: How Much Is One Micro NQ Point Worth?"
+desc: "MNQ point value: one point is $2 and one tick $0.50. MNQ contract size, tick value, trading hours and how many points a prop firm drawdown allows."
 path: /blog/how-much-is-one-micro-nq-point-worth.html
 type: article
 h1: How much is one Micro NQ point worth?
@@ -9,7 +9,7 @@ crumb: Micro NQ point value
 section: Rules
 sectionUrl: /blog/
 date: 2026-11-12
-updated: 2026-12-05
+updated: 2026-12-19
 priority: 0.7
 schemaService: true
 ---
@@ -53,6 +53,7 @@ schemaService: true
         <li><a href="#roll">Contract months and the roll</a></li>
         <li><a href="#futures">Micros on a futures evaluation</a></li>
         <li><a href="#mistakes">Where the arithmetic goes wrong</a></li>
+        <li><a href="#specs">MNQ contract specifications</a></li>
         <li><a href="#questions">Common questions</a></li>
       </ol>
     </div>
@@ -225,6 +226,31 @@ schemaService: true
 <p>A fourth error is subtler: sizing once and leaving the size alone. The point value is constant but the account is not, and a plan that sized six contracts at $500 of risk per trade when the account was $100,000 is risking a larger share of a $40,000 buffer later. Recompute whenever the account balance, the drawdown floor or the stop distance changes — which on a trailing-drawdown evaluation is every session.</p>
 <p>The check that catches all four is to write the stop in points next to the dollar risk before entering. If the two numbers cannot be reconciled in one line of arithmetic, the size is wrong. That is a five-second habit, and on an evaluation it is the difference between a plan that survives a normal losing day and one that breaches a daily limit on the first.</p>
 
+<h2 id="specs">MNQ contract specifications</h2>
+<p>MNQ is CME Group's Micro E-mini Nasdaq-100 futures contract, and its specification sheet is short enough to hold in mind. The multiplier and the tick size are the two lines that matter for sizing; the rest decides when and where the contract trades.</p>
+<div class="table-scroll">
+  <table>
+    <thead>
+      <tr><th>Specification</th><th>MNQ (Micro E-mini Nasdaq-100)</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Product code</td><td>MNQ</td></tr>
+      <tr><td>Exchange</td><td>CME Globex (CME Group)</td></tr>
+      <tr><td>Underlying</td><td>Nasdaq-100 Index</td></tr>
+      <tr><td>Contract multiplier</td><td>$2 × index level</td></tr>
+      <tr><td>Point value</td><td>$2.00</td></tr>
+      <tr><td>Tick size</td><td>0.25 index points</td></tr>
+      <tr><td>Tick value</td><td>$0.50</td></tr>
+      <tr><td>Contract size (notional)</td><td>Index level × $2 — about $40,000 at 20,000</td></tr>
+      <tr><td>Settlement</td><td>Cash-settled, no physical delivery</td></tr>
+      <tr><td>Contract months</td><td>March, June, September, December (quarterly)</td></tr>
+      <tr><td>Trading hours</td><td>Sunday–Friday, 18:00–17:00 New York time, with a daily maintenance break</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>"Contract size" is the line that causes the most confusion. Unlike a stock, where size is a number of shares, an MNQ contract has no fixed unit count: its size is the multiplier applied to the index, so the notional value rises with the market while the point value stays at $2. A trader comparing MNQ with a share position is comparing a leveraged contract with a cash purchase, and the dollar risk per point is the only figure that transfers between the two.</p>
+<p>Trading hours matter on an evaluation for a different reason. Because MNQ trades almost continuously, an overnight gap can move the account before any stop has a chance to work, and several futures firms restrict holding through the daily maintenance break or around scheduled releases. Check the firm's session rules alongside the exchange hours — the <a href="/blog/futures-prop-firm-passing-service.html">futures passing service page</a> covers how contract counts are matched to each firm's thresholds, and the <a href="/blog/best-micro-futures-for-small-accounts.html">best micro futures comparison</a> puts MNQ beside MES, MYM and M2K on the same sheet.</p>
+
 <section class="section tight">
   <div class="wrap narrow">
     <h2 id="questions">Common questions</h2>
@@ -248,6 +274,12 @@ schemaService: true
 <details class="faq"><summary>What does a round turn cost in points?</summary><div class="faq-a"><p>Roughly one point at typical discount commissions, allowing $1.00 of commission and a one-tick spread. A plan targeting a few points a trade therefore gives up a large share of its edge to costs, while a plan targeting tens of points barely notices.</p></div></details>
 
 <details class="faq"><summary>Can I day trade MNQ overnight?</summary><div class="faq-a"><p>MNQ trades nearly around the clock, Sunday evening to Friday afternoon, with a short daily maintenance break. The overnight book is thinner, so spreads widen and gaps through stops are possible at the reopen. Check the firm's overnight and weekend holding rules before assuming a position can be carried.</p></div></details>
+
+<details class="faq"><summary>What is the contract size of MNQ?</summary><div class="faq-a"><p>MNQ has a $2 multiplier rather than a fixed unit size: the contract's value is the Nasdaq-100 index multiplied by $2, roughly $40,000 at an index level of 20,000. Its point value is $2 and its tick value $0.50.</p></div></details>
+
+<details class="faq"><summary>How much is 100 points on MNQ?</summary><div class="faq-a"><p>One hundred points is $200 on a single MNQ contract, $1,000 on five contracts and $2,000 on ten. On a $100,000 futures evaluation with a $5,000 maximum loss, 100 points at ten contracts is 40% of the entire drawdown.</p></div></details>
+
+<details class="faq"><summary>What are the MNQ trading hours?</summary><div class="faq-a"><p>MNQ trades on CME Globex from Sunday evening to Friday afternoon, roughly 18:00 to 17:00 New York time, with a one-hour maintenance break each afternoon. Futures firms often restrict the overnight window or holding through the break, so check the firm's session rules as well as the exchange schedule.</p></div></details>
   </div>
 </section>
 

@@ -9,7 +9,7 @@ crumb: FTMO Challenge Rules 2026
 section: Rules
 sectionUrl: /blog/
 date: 2026-10-19
-updated: 2026-12-13
+updated: 2026-12-19
 priority: 0.7
 sources: ftmo
 schemaService: true
@@ -53,6 +53,7 @@ generator: content-system
   <li><a href="#calendar">Planning without a deadline</a></li>
   <li><a href="#support">Asking support the right questions</a></li>
   <li><a href="#swing">Standard versus swing account types</a></li>
+  <li><a href="#sizes">FTMO challenge rules by account size</a></li>
   <li><a href="#questions">Common questions</a></li>
 </ol>
 </div>
@@ -270,6 +271,25 @@ generator: content-system
 <p>The choice should be made from the method outward. A trader whose average holding period is measured in hours gains nothing from a swing account and gives up position size. A trader whose average holding period is measured in days gains nothing from the higher leverage on a standard account, because the method cannot use it. Writing the average holding period down before choosing the account type is a five-minute exercise that prevents a restart.</p>
 <p>Account type also affects the trading-day count in a subtle way. A weekend-only rule forces trades to be closed on Friday, which means Monday and Friday are always counted days if the trader takes a position at all. That makes the count easier to satisfy and the holding period shorter, which is fine for an intraday method and fatal for a method that needs the weekend move. Two rules, one choice, and the choice is made before the first trade or not at all.</p>
 
+<h2 id="sizes">FTMO challenge rules by account size</h2>
+<p>The percentages do not change with the account size, so every rule scales in a straight line. What changes is the dollar figure attached to each one, and that is the number a trader actually trades against. The table below applies the published structure — 10% phase-one target, 5% phase-two target, 10% static maximum loss and 5% daily loss — to each of the five standard account sizes.</p>
+<div class="table-scroll">
+  <table>
+    <thead>
+      <tr><th>Account size</th><th>Phase one target (10%)</th><th>Phase two target (5%)</th><th>Maximum loss (10%)</th><th>Daily loss (5%)</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>$10,000</td><td>$1,000</td><td>$500</td><td>$1,000</td><td>$500</td></tr>
+      <tr><td>$25,000</td><td>$2,500</td><td>$1,250</td><td>$2,500</td><td>$1,250</td></tr>
+      <tr><td>$50,000</td><td>$5,000</td><td>$2,500</td><td>$5,000</td><td>$2,500</td></tr>
+      <tr><td>$100,000</td><td>$10,000</td><td>$5,000</td><td>$10,000</td><td>$5,000</td></tr>
+      <tr><td>$200,000</td><td>$20,000</td><td>$10,000</td><td>$20,000</td><td>$10,000</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>Two rows are worth reading together. On the $10,000 account the phase-one target and the maximum loss are the same $1,000, so a single full-size loss at 1% risk consumes a tenth of the distance to failure. On the $200,000 account the same 1% is $2,000 a trade and the daily stop absorbs five of them. The percentage rule is identical, but the position that fits it is not, which is why lot sizing has to be recalculated for every size rather than copied from one account to the next.</p>
+<p>The daily loss figure is the one that scales most dangerously. A $10,000 daily limit on a $200,000 account sounds generous until it is divided by the position size the method needs: at 0.5% risk per trade that is twenty losses, and at 2% it is five. A trader moving up a size to reduce the cost per $1,000 of capital should cut risk per trade at the same time, or the larger account simply converts a survivable losing streak into a breach. The <a href="/blog/how-much-does-ftmo-challenge-cost.html">FTMO challenge cost breakdown</a> prices the fee against the same five sizes, and the <a href="/blog/ftmo-challenge-passing.html">FTMO challenge guide</a> works the risk plan through on a $100,000 account.</p>
+
 <section class="section tight">
   <div class="wrap narrow">
     <h2 id="questions">Common questions</h2>
@@ -293,6 +313,14 @@ generator: content-system
 <details class="faq"><summary>Are expert advisors allowed?</summary><div class="faq-a"><p>Automation is generally permitted with conduct limits. Strategies that depend on high-frequency order flow, latency or price-feed differences are excluded, and the account holder must still be the person operating the account. What a compliant automated setup looks like, and how it is tested before purchase, is covered on the <a href="/blog/prop-firm-passing-ea.html">prop firm passing EA</a> page.</p></div></details>
 
 <details class="faq"><summary>What should I risk per trade on a $100,000 challenge?</summary><div class="faq-a"><p>Commonly 0.25% to 0.5%, or $250 to $500. At $500, ten losses consume the daily limit and twenty consume the maximum loss. Above 1% per trade, a normal losing session can breach the daily rule.</p></div></details>
+
+<details class="faq"><summary>What is the FTMO 10% rule?</summary><div class="faq-a"><p>It is the maximum loss: the account fails if equity falls 10% below the starting balance, which is $10,000 on a $100,000 account. The same 10% is also the phase-one profit target, so the first stage asks for $10,000 of profit while allowing $10,000 of loss.</p></div></details>
+
+<details class="faq"><summary>What are the FTMO challenge rules for a $50,000 account?</summary><div class="faq-a"><p>On a $50,000 account the published two-phase structure is a $5,000 phase-one target, a $2,500 phase-two target, a $5,000 static maximum loss and a $2,500 daily loss, with the same four-day minimum. Each figure is the same percentage as on a $100,000 account, halved.</p></div></details>
+
+<details class="faq"><summary>What happens if you breach the daily loss limit on FTMO?</summary><div class="faq-a"><p>The attempt fails and that account is closed for the cycle. The breach is recorded at the worst equity point of the session, so closing the losing trades before the day ends does not undo it. Trading again on the same plan requires a reset or a new purchase.</p></div></details>
+
+<details class="faq"><summary>How many minimum trading days does the FTMO challenge require?</summary><div class="faq-a"><p>Commonly four per phase, so a two-phase evaluation needs eight counted days in total. The count restarts in phase two on most plans, and a day only counts once at least one position has been opened and closed.</p></div></details>
   </div>
 </section>
 
