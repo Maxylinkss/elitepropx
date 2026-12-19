@@ -45,6 +45,9 @@ const site = {
     // Gravatar: profile "ElitePropX" with bio, company and website link
     // (rel="me nofollow"). Verified 19 Dec 2026.
     'https://gravatar.com/okekejenny54',
+    // StockTwits: live profile @elitepropx with bio + website link
+    // (rel="noopener nofollow"). Created 19 Dec 2026.
+    'https://stocktwits.com/elitepropx',
   ],
   themeColor: '#0b1220',
   ogImage: '/assets/img/og/default.svg',
