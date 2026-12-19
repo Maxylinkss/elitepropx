@@ -66,6 +66,9 @@ const site = {
     // Indie Hackers "Jenny Okeke (@elitepropx)" — bio links to elitepropx.com
     // and a Social Links section with website + support email.
     'https://www.indiehackers.com/elitepropx',
+    // Flipboard profile "ElitePropX" (@elitepropx) with bio mentioning
+    // elitepropx.com. Created 19 Dec 2026 (account still unverified).
+    'https://flipboard.com/@elitepropx',
   ],
   themeColor: '#0b1220',
   ogImage: '/assets/img/og/default.svg',
