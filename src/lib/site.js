@@ -51,6 +51,12 @@ const site = {
     // Pinterest business profile "ElitePropX" (@okekejenny54) with bio and
     // website link (rel="noopener noreferrer", no nofollow). Created 19 Dec 2026.
     'https://www.pinterest.com/okekejenny54/',
+    // about.me profile "ElitePropX" (maxwelljohnson) with bio, occupation
+     // and two links to elitepropx.com. Verified 19 Dec 2026.
+    'https://about.me/maxwelljohnson',
+    // Reddit u/GlumCall3382 — display name ElitePropX, bio, social link to
+    // elitepropx.com. Verified 19 Dec 2026.
+    'https://www.reddit.com/user/GlumCall3382/',
   ],
   themeColor: '#0b1220',
   ogImage: '/assets/img/og/default.svg',
