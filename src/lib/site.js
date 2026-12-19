@@ -52,14 +52,20 @@ const site = {
     // website link (rel="noopener noreferrer", no nofollow). Created 19 Dec 2026.
     'https://www.pinterest.com/okekejenny54/',
     // about.me profile "ElitePropX" (maxwelljohnson) with bio, occupation
-     // and two links to elitepropx.com. Verified 19 Dec 2026.
+    // and two links to elitepropx.com. Verified 19 Dec 2026.
     'https://about.me/maxwelljohnson',
     // Reddit u/GlumCall3382 — display name ElitePropX, bio, social link to
     // elitepropx.com. Verified 19 Dec 2026.
     'https://www.reddit.com/user/GlumCall3382/',
     // Forex Factory member "Elitepropx" (Commercial User) — Occupation, bio,
-     // Website + Blog links to elitepropx.com (rel="nofollow noopener").
-     'https://www.forexfactory.com/elitepropx',
+    // Website + Blog links to elitepropx.com (rel="nofollow noopener").
+    'https://www.forexfactory.com/elitepropx',
+    // Myfxbook member "chidozie" — profile bio, trading style and motto
+    // mention elitepropx.com. Verified 19 Dec 2026.
+    'https://www.myfxbook.com/members/chidozie',
+    // Indie Hackers "Jenny Okeke (@elitepropx)" — bio links to elitepropx.com
+    // and a Social Links section with website + support email.
+    'https://www.indiehackers.com/elitepropx',
   ],
   themeColor: '#0b1220',
   ogImage: '/assets/img/og/default.svg',
