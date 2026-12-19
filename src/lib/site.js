@@ -57,6 +57,9 @@ const site = {
     // Reddit u/GlumCall3382 — display name ElitePropX, bio, social link to
     // elitepropx.com. Verified 19 Dec 2026.
     'https://www.reddit.com/user/GlumCall3382/',
+    // Forex Factory member "Elitepropx" (Commercial User) — Occupation, bio,
+     // Website + Blog links to elitepropx.com (rel="nofollow noopener").
+     'https://www.forexfactory.com/elitepropx',
   ],
   themeColor: '#0b1220',
   ogImage: '/assets/img/og/default.svg',
