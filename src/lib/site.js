@@ -75,6 +75,10 @@ const site = {
     // MQL5 profile "Okeke Jenny" (elitepropx) — company/position, About me
     // and Website contact link to elitepropx.com. Verified 19 Dec 2026.
     'https://www.mql5.com/en/users/elitepropx',
+    // Linktree @elitepropx — 7 links pointing at the pages we are ranking
+    // (FTMO challenge, FTMO cost, FundedNext, Apex, Topstep, MNQ point value,
+    // best passing service review). Published 19 Dec 2026.
+    'https://linktr.ee/elitepropx',
   ],
   themeColor: '#0b1220',
   ogImage: '/assets/img/og/default.svg',
