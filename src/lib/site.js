@@ -39,6 +39,9 @@ const site = {
     'https://elitepropx.substack.com/',
     'https://elitepropx.blogspot.com/',
     'https://elitepropx.hashnode.dev/',
+    // Medium: live account @okekejenny54 (display name "Okeke Jenny"), bio + 10
+    // published prop-firm posts linking to elitepropx.com. Verified 19 Dec 2026.
+    'https://medium.com/@okekejenny54',
   ],
   themeColor: '#0b1220',
   ogImage: '/assets/img/og/default.svg',
