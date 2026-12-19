@@ -42,6 +42,9 @@ const site = {
     // Medium: live account @okekejenny54 (display name "Okeke Jenny"), bio + 10
     // published prop-firm posts linking to elitepropx.com. Verified 19 Dec 2026.
     'https://medium.com/@okekejenny54',
+    // Gravatar: profile "ElitePropX" with bio, company and website link
+    // (rel="me nofollow"). Verified 19 Dec 2026.
+    'https://gravatar.com/okekejenny54',
   ],
   themeColor: '#0b1220',
   ogImage: '/assets/img/og/default.svg',
