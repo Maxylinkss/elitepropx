@@ -79,6 +79,9 @@ const site = {
     // (FTMO challenge, FTMO cost, FundedNext, Apex, Topstep, MNQ point value,
     // best passing service review). Published 19 Dec 2026.
     'https://linktr.ee/elitepropx',
+    // GitHub @Maxylinkss — profile bio + website link to elitepropx.com
+    // (rel="nofollow me"); the elitepropx repo About also links the site.
+    'https://github.com/Maxylinkss',
   ],
   themeColor: '#0b1220',
   ogImage: '/assets/img/og/default.svg',
