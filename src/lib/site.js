@@ -82,6 +82,9 @@ const site = {
     // GitHub @Maxylinkss — profile bio + website link to elitepropx.com
     // (rel="nofollow me"); the elitepropx repo About also links the site.
     'https://github.com/Maxylinkss',
+    // Hacker News @elitepropxcom — profile about carries the bio and the
+    // elitepropx.com link. Created 19 Dec 2026.
+    'https://news.ycombinator.com/user?id=elitepropxcom',
   ],
   themeColor: '#0b1220',
   ogImage: '/assets/img/og/default.svg',
