@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="t d">
+  <title id="t">How to size a trade from the daily loss budget</title>
+  <desc id="d">Worked example: $100k account, 5% daily limit, three losses accepted per session, 50-pip stop on EURUSD</desc>
+  <rect width="1200" height="675" rx="18" fill="#ffffff"/>
+  <rect x="1" y="1" width="1198" height="673" rx="17" fill="none" stroke="#e6eaf2"/>
+  <text x="56" y="72" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="700" fill="#0a1020">How to size a trade from the daily loss budget</text>
+  <text x="56" y="106" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="19" fill="#66718a">Worked example: $100k account, 5% daily limit, three losses accepted per session, 50-pip stop on EURUSD</text>
+  <rect x="24" y="190" width="196" height="210" rx="16" fill="#f6f8fb" stroke="#e6eaf2" stroke-width="1"/>
+  <text x="122.0" y="234" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#0a1020">Daily loss limit</text>
+  <text x="122.0" y="302" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="40" font-weight="800" fill="#0a1020">$5,000</text>
+  <text x="122.0" y="340" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#66718a">5% of</text>
+  <text x="122.0" y="362" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#66718a">$100,000</text>
+  <text x="242.0" y="309.0" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="44" font-weight="600" fill="#66718a">÷</text>
+  <rect x="264" y="190" width="196" height="210" rx="16" fill="#f6f8fb" stroke="#e6eaf2" stroke-width="1"/>
+  <text x="362.0" y="234" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#0a1020">Losses per session</text>
+  <text x="362.0" y="302" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="40" font-weight="800" fill="#0a1020">3</text>
+  <text x="362.0" y="340" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#66718a">decide this</text>
+  <text x="362.0" y="362" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#66718a">before trading</text>
+  <text x="482.0" y="309.0" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="44" font-weight="600" fill="#66718a">=</text>
+  <rect x="504" y="190" width="196" height="210" rx="16" fill="#e8f6f0" stroke="#0e9f6e" stroke-width="2"/>
+  <text x="602.0" y="234" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#0a1020">Risk per trade</text>
+  <text x="602.0" y="302" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="40" font-weight="800" fill="#0e9f6e">$1,666</text>
+  <text x="602.0" y="340" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#66718a">the most one</text>
+  <text x="602.0" y="362" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#66718a">loss may cost</text>
+  <text x="722.0" y="309.0" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="44" font-weight="600" fill="#66718a">÷</text>
+  <rect x="744" y="190" width="196" height="210" rx="16" fill="#f6f8fb" stroke="#e6eaf2" stroke-width="1"/>
+  <text x="842.0" y="234" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#0a1020">Risk per lot</text>
+  <text x="842.0" y="302" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="40" font-weight="800" fill="#0a1020">$500</text>
+  <text x="842.0" y="340" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#66718a">50-pip stop,</text>
+  <text x="842.0" y="362" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#66718a">EURUSD</text>
+  <text x="962.0" y="309.0" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="44" font-weight="600" fill="#66718a">=</text>
+  <rect x="984" y="190" width="196" height="210" rx="16" fill="#e8f6f0" stroke="#0e9f6e" stroke-width="2"/>
+  <text x="1082.0" y="234" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#0a1020">Position size</text>
+  <text x="1082.0" y="302" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="40" font-weight="800" fill="#0a7f5b">3.3 lots</text>
+  <text x="1082.0" y="340" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#66718a">risk ÷ risk</text>
+  <text x="1082.0" y="362" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#66718a">per lot</text>
+  <rect x="56" y="452" width="1088" height="170" rx="16" fill="#f6f8fb"/>
+  <text x="84" y="494" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#0a1020">Why the budget and not the balance</text>
+  <text x="84" y="528" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#39435a">On a 5% daily limit, risking 1% of the account balance per trade leaves room for five losses before the day ends — and a normal losing</text>
+  <text x="84" y="556" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#39435a">streak does not need five. Divide the daily budget by the number of losses you are willing to absorb, then convert that risk into lots</text>
+  <text x="84" y="584" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#39435a">using the stop distance. The same arithmetic is built into our free position size calculator.</text>
+</svg>
